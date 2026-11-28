@@ -1,0 +1,62 @@
+{
+ "title": "11 月 29 日 AI 播报",
+ "summary": "今天聊：Anthropic 回应「Claude 破坏研究」，复测暂未找到蓄意破坏；预训练才是 agent 预测工具输出的能力来源；吴恩达谈判断题和可验证任务；Suleyman 的 AI 封箱十条；AI 从望远镜存档里挖出 127 个海王星外天体候选；以及 Google 工程师的生产级 agent 四层做法。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1531.2,
+ "size": 12249836,
+ "src": "https://audio.chunlin.ch/ep/2026-11-29.mp3",
+ "pubDate": "2026-11-29T07:01:12+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与头条预告",
+   "group": "今日快讯"
+  },
+  {
+   "t": 68.78,
+   "title": "快讯",
+   "group": "今日快讯"
+  },
+  {
+   "t": 469.512,
+   "title": "重点一：Claude 破坏风波，官方回应了",
+   "group": "今日重点"
+  },
+  {
+   "t": 680.634,
+   "title": "重点二：agent 的预判能力从哪来",
+   "group": "今日重点"
+  },
+  {
+   "t": 844.368,
+   "title": "重点三：判断题，才是人和模型的分水岭",
+   "group": "今日重点"
+  },
+  {
+   "t": 1012.734,
+   "title": "重点四：Suleyman 的 AI 封箱十条",
+   "group": "今日重点"
+  },
+  {
+   "t": 1127.112,
+   "title": "重点五：AI 从旧数据里挖出新天体",
+   "group": "今日重点"
+  },
+  {
+   "t": 1265.75,
+   "title": "重点六：生产级 agent 的四层做法",
+   "group": "今日重点"
+  },
+  {
+   "t": 1378.764,
+   "title": "评论与讨论",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1512.102,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}

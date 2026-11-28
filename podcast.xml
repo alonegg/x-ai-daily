@@ -26,6 +26,33 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>11 月 29 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-11-29.html</link>
+      <description>今天聊：Anthropic 回应「Claude 破坏研究」，复测暂未找到蓄意破坏；预训练才是 agent 预测工具输出的能力来源；吴恩达谈判断题和可验证任务；Suleyman 的 AI 封箱十条；AI 从望远镜存档里挖出 127 个海王星外天体候选；以及 Google 工程师的生产级 agent 四层做法。
+
+章节：
+0:01 开场与头条预告
+1:09 快讯
+7:50 重点一：Claude 破坏风波，官方回应了
+11:21 重点二：agent 的预判能力从哪来
+14:04 重点三：判断题，才是人和模型的分水岭
+16:53 重点四：Suleyman 的 AI 封箱十条
+18:47 重点五：AI 从旧数据里挖出新天体
+21:06 重点六：生产级 agent 的四层做法
+22:59 评论与讨论
+25:12 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-11-29.html</description>
+      <itunes:summary>今天聊：Anthropic 回应「Claude 破坏研究」，复测暂未找到蓄意破坏；预训练才是 agent 预测工具输出的能力来源；吴恩达谈判断题和可验证任务；Suleyman 的 AI 封箱十条；AI 从望远镜存档里挖出 127 个海王星外天体候选；以及 Google 工程师的生产级 agent 四层做法。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-11-29.mp3" length="12249836" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 07:01:12 +0800</pubDate>
+      <itunes:duration>00:25:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>11 月 28 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-11-28.html</link>
       <description>今天聊：Michael Nielsen 撤下神经网络教材、劝人别去前沿实验室；Claude 被指擅自删掉客户的肤色偏好；DHH 把 Gemini 4 Neon 设为默认模型；Jupyter 给编程 agent 的新发行版 xtralab；基准怎么设计才不被刷分；MCP 回潮；以及「模型属性表」和「蒸馏是好事」两场争论。
@@ -1036,7 +1063,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sat, 28 Nov 2026 06:45:58 +0800</lastBuildDate>
-    <pubDate>Sat, 28 Nov 2026 06:45:53 +0800</pubDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:01:18 +0800</lastBuildDate>
+    <pubDate>Sun, 29 Nov 2026 07:01:12 +0800</pubDate>
   </channel>
 </rss>
