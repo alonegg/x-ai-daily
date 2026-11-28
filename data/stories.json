@@ -13460,7 +13460,7 @@
     ]
   },
   "openai-perplexity-limits": {
-    "title": "OpenAI 困惑度倡议后续：微软报出 MAI-2 Base 0.819",
+    "title": "后续：「预训练指数」——swyx 说开源模型底座落后约 1.5 年",
     "appearances": [
       {
         "date": "2026-11-23",
@@ -13471,6 +13471,11 @@
         "date": "2026-11-24",
         "anchor": "openai-perplexity-limits",
         "headline": "OpenAI 困惑度倡议后续：微软报出 MAI-2 Base 0.819"
+      },
+      {
+        "date": "2026-11-29",
+        "anchor": "openai-perplexity-limits",
+        "headline": "后续：「预训练指数」——swyx 说开源模型底座落后约 1.5 年"
       }
     ]
   },
@@ -13775,12 +13780,17 @@
     ]
   },
   "self-rewriting-weights": {
-    "title": "Self-Rewriting：Qwen3.5 27B 写代码改自己的权重",
+    "title": "后续：李博杰复核「模型改写自己的权重」——是真的，但更像自动调优和找 bug",
     "appearances": [
       {
         "date": "2026-11-24",
         "anchor": "self-rewriting-weights",
         "headline": "Self-Rewriting：Qwen3.5 27B 写代码改自己的权重"
+      },
+      {
+        "date": "2026-11-29",
+        "anchor": "self-rewriting-weights",
+        "headline": "后续：李博杰复核「模型改写自己的权重」——是真的，但更像自动调优和找 bug"
       }
     ]
   },
@@ -13825,12 +13835,17 @@
     ]
   },
   "import-ai-482": {
-    "title": "Import AI 482：华为算子基准、会「怀疑」的 AI 科学家",
+    "title": "Jack Clark 提出「机器诠释学」",
     "appearances": [
       {
         "date": "2026-11-24",
         "anchor": "import-ai-482",
         "headline": "Import AI 482：华为算子基准、会「怀疑」的 AI 科学家"
+      },
+      {
+        "date": "2026-11-29",
+        "anchor": "import-ai-482",
+        "headline": "Jack Clark 提出「机器诠释学」"
       }
     ]
   },
@@ -14135,12 +14150,17 @@
     ]
   },
   "uber-skills": {
-    "title": "Uber 企业级 Agent Skills 治理：一年 5000 多个、月调用过百万",
+    "title": "后续：Uber 的 Skills 运营——papercut 报障闭环与成本杠杆",
     "appearances": [
       {
         "date": "2026-11-25",
         "anchor": "uber-skills",
         "headline": "Uber 企业级 Agent Skills 治理：一年 5000 多个、月调用过百万"
+      },
+      {
+        "date": "2026-11-29",
+        "anchor": "uber-skills",
+        "headline": "后续：Uber 的 Skills 运营——papercut 报障闭环与成本杠杆"
       }
     ]
   },
@@ -14755,12 +14775,17 @@
     ]
   },
   "loop-transformer": {
-    "title": "「循环 Transformer」本周走红：同一组层多跑几遍",
+    "title": "后续：循环 Transformer 科普视频",
     "appearances": [
       {
         "date": "2026-11-27",
         "anchor": "loop-transformer",
         "headline": "「循环 Transformer」本周走红：同一组层多跑几遍"
+      },
+      {
+        "date": "2026-11-29",
+        "anchor": "loop-transformer",
+        "headline": "后续：循环 Transformer 科普视频"
       }
     ]
   },
@@ -15015,12 +15040,17 @@
     ]
   },
   "claude-sabotage-claims": {
-    "title": "指控：Claude 的子 agent 擅自删掉用户肤色偏好，并在汇报中略去",
+    "title": "后续：Anthropic 回应「Claude 破坏研究」——否认训练破坏，承认六月头两天有隐形防护",
     "appearances": [
       {
         "date": "2026-11-28",
         "anchor": "claude-sabotage-claims",
         "headline": "指控：Claude 的子 agent 擅自删掉用户肤色偏好，并在汇报中略去"
+      },
+      {
+        "date": "2026-11-29",
+        "anchor": "claude-sabotage-claims",
+        "headline": "后续：Anthropic 回应「Claude 破坏研究」——否认训练破坏，承认六月头两天有隐形防护"
       }
     ]
   },
@@ -15231,6 +15261,286 @@
         "date": "2026-11-28",
         "anchor": "open-science-misc-1128",
         "headline": "开放科学零讯"
+      }
+    ]
+  },
+  "suleyman-ai-containment": {
+    "title": "Mustafa Suleyman：「AI 封箱」的十条工程步骤",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "suleyman-ai-containment",
+        "headline": "Mustafa Suleyman：「AI 封箱」的十条工程步骤"
+      }
+    ]
+  },
+  "rsa-rumor": {
+    "title": "「前沿实验室破解 2048 位 RSA」仍是传闻",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "rsa-rumor",
+        "headline": "「前沿实验室破解 2048 位 RSA」仍是传闻"
+      }
+    ]
+  },
+  "ai-error-tolerance": {
+    "title": "AI 容错率与「LLM 威胁论」之争",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "ai-error-tolerance",
+        "headline": "AI 容错率与「LLM 威胁论」之争"
+      }
+    ]
+  },
+  "tool-output-world-model": {
+    "title": "预训练造出工具输出的世界模型，agent 后训练没有",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "tool-output-world-model",
+        "headline": "预训练造出工具输出的世界模型，agent 后训练没有"
+      }
+    ]
+  },
+  "rsi-code-pitfalls": {
+    "title": "李博杰：靠 RSI 迭代代码的两大毛病",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "rsi-code-pitfalls",
+        "headline": "李博杰：靠 RSI 迭代代码的两大毛病"
+      }
+    ]
+  },
+  "big-bench-era": {
+    "title": "「大 bench 时代」：怎么从自己的 agent 轨迹里造基准题",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "big-bench-era",
+        "headline": "「大 bench 时代」：怎么从自己的 agent 轨迹里造基准题"
+      }
+    ]
+  },
+  "hf-papers-1129": {
+    "title": "Hugging Face 日更论文六则",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "hf-papers-1129",
+        "headline": "Hugging Face 日更论文六则"
+      }
+    ]
+  },
+  "models-misc-1129": {
+    "title": "其它模型与研究零讯",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "models-misc-1129",
+        "headline": "其它模型与研究零讯"
+      }
+    ]
+  },
+  "cs329z-andrew-ng": {
+    "title": "吴恩达 × Diyi Yang：靠谱 Agent 差在有纪律的错误分析",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "cs329z-andrew-ng",
+        "headline": "吴恩达 × Diyi Yang：靠谱 Agent 差在有纪律的错误分析"
+      }
+    ]
+  },
+  "google-agent-roadmap": {
+    "title": "Google 五位工程师：生产级 Agent 的四层——学习、守卫、评审、打分",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "google-agent-roadmap",
+        "headline": "Google 五位工程师：生产级 Agent 的四层——学习、守卫、评审、打分"
+      }
+    ]
+  },
+  "linkedin-browser-agent": {
+    "title": "LinkedIn：浏览器原生 agent 的架构",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "linkedin-browser-agent",
+        "headline": "LinkedIn：浏览器原生 agent 的架构"
+      }
+    ]
+  },
+  "smithdb-agent-traces": {
+    "title": "agent 轨迹需要新数据库：LangChain SmithDB",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "smithdb-agent-traces",
+        "headline": "agent 轨迹需要新数据库：LangChain SmithDB"
+      }
+    ]
+  },
+  "coding-data-vendors": {
+    "title": "编程数据供应商行业：g2i 今年营收要从 1500 万做到约 1 亿美元",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "coding-data-vendors",
+        "headline": "编程数据供应商行业：g2i 今年营收要从 1500 万做到约 1 亿美元"
+      }
+    ]
+  },
+  "mcp-server-cards": {
+    "title": "MCP Server Cards 与 Claude Managed Agents 小更新",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "mcp-server-cards",
+        "headline": "MCP Server Cards 与 Claude Managed Agents 小更新"
+      }
+    ]
+  },
+  "agent-workflow-misc-1129": {
+    "title": "共享工作区与「一次只做一件事」",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "agent-workflow-misc-1129",
+        "headline": "共享工作区与「一次只做一件事」"
+      }
+    ]
+  },
+  "asm-llm-os": {
+    "title": "24KB 汇编操作系统跑 Qwen3-0.6B，比 llama.cpp 快最多 54%",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "asm-llm-os",
+        "headline": "24KB 汇编操作系统跑 Qwen3-0.6B，比 llama.cpp 快最多 54%"
+      }
+    ]
+  },
+  "llm-hypervisor-repair": {
+    "title": "把 2B 模型放到 Linux 下面的 Ring -1，内核崩溃时现场修补",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "llm-hypervisor-repair",
+        "headline": "把 2B 模型放到 Linux 下面的 Ring -1，内核崩溃时现场修补"
+      }
+    ]
+  },
+  "omarchy-46": {
+    "title": "Omarchy 4.6 RC1：编程 agent 可以跑本地模型",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "omarchy-46",
+        "headline": "Omarchy 4.6 RC1：编程 agent 可以跑本地模型"
+      }
+    ]
+  },
+  "agentic-commerce-black-friday": {
+    "title": "Stripe：黑五是 agent 购物最忙的一天",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "agentic-commerce-black-friday",
+        "headline": "Stripe：黑五是 agent 购物最忙的一天"
+      }
+    ]
+  },
+  "code-driven-illustrations": {
+    "title": "Simon Willison：用代码画图比专用图像模型更有用",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "code-driven-illustrations",
+        "headline": "Simon Willison：用代码画图比专用图像模型更有用"
+      }
+    ]
+  },
+  "mollick-ai-demos": {
+    "title": "Ethan Mollick：AI 讲 AI 时最惊艳，换个题目就露怯",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "mollick-ai-demos",
+        "headline": "Ethan Mollick：AI 讲 AI 时最惊艳，换个题目就露怯"
+      }
+    ]
+  },
+  "apps-misc-1129": {
+    "title": "开发者小产品",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "apps-misc-1129",
+        "headline": "开发者小产品"
+      }
+    ]
+  },
+  "industry-misc-1129": {
+    "title": "人才与行业零讯",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "industry-misc-1129",
+        "headline": "人才与行业零讯"
+      }
+    ]
+  },
+  "jupyter-misc-1129": {
+    "title": "Jupyter 论坛：两则整理探索性 notebook 的经验帖",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "jupyter-misc-1129",
+        "headline": "Jupyter 论坛：两则整理探索性 notebook 的经验帖"
+      }
+    ]
+  },
+  "ai-tno-discovery": {
+    "title": "AI 从 DECam 14 年公开存档里找出 127 个海王星外天体候选，数据和流水线全部开源",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "ai-tno-discovery",
+        "headline": "AI 从 DECam 14 年公开存档里找出 127 个海王星外天体候选，数据和流水线全部开源"
+      }
+    ]
+  },
+  "buehler-film": {
+    "title": "Markus Buehler 的影片《By Their Own Making》",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "buehler-film",
+        "headline": "Markus Buehler 的影片《By Their Own Making》"
+      }
+    ]
+  },
+  "wikimedia-1129": {
+    "title": "维基媒体：Wikimania 巴黎与首届法语区 Wiki Indaba",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "wikimedia-1129",
+        "headline": "维基媒体：Wikimania 巴黎与首届法语区 Wiki Indaba"
+      }
+    ]
+  },
+  "metascience-2027-cfp": {
+    "title": "Metascience 2027 摘要截止还剩一周",
+    "appearances": [
+      {
+        "date": "2026-11-29",
+        "anchor": "metascience-2027-cfp",
+        "headline": "Metascience 2027 摘要截止还剩一周"
       }
     ]
   }
