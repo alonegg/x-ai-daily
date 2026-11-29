@@ -3965,12 +3965,17 @@
     ]
   },
   "tao-openai-math": {
-    "title": "《纽约时报》：陶哲轩与 OpenAI 因 350 多项数学成果决裂",
+    "title": "后续：陶哲轩上 Hard Fork——「没有洞见的答案」与「猎人变主厨」",
     "appearances": [
       {
         "date": "2026-10-23",
         "anchor": "tao-openai-math",
         "headline": "《纽约时报》：陶哲轩与 OpenAI 因 350 多项数学成果决裂"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "tao-openai-math",
+        "headline": "后续：陶哲轩上 Hard Fork——「没有洞见的答案」与「猎人变主厨」"
       }
     ]
   },
@@ -9090,7 +9095,7 @@
     ]
   },
   "ai-reply-bots": {
-    "title": "后续：AI 回复黑名单引发反弹，levelsio 搬出 X 规则",
+    "title": "后续：AI 垃圾回复的新去处——yetone 的「苦役池」，levelsio 开放举报",
     "appearances": [
       {
         "date": "2026-11-06",
@@ -9126,6 +9131,11 @@
         "date": "2026-11-28",
         "anchor": "ai-reply-bots",
         "headline": "后续：AI 回复黑名单引发反弹，levelsio 搬出 X 规则"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "ai-reply-bots",
+        "headline": "后续：AI 垃圾回复的新去处——yetone 的「苦役池」，levelsio 开放举报"
       }
     ]
   },
@@ -13065,7 +13075,7 @@
     ]
   },
   "riemann-hypothesis-claude": {
-    "title": "后续：黎曼猜想 Lean 证明出了约 7.6 万行的新版本",
+    "title": "后续：Maynard 复盘黎曼猜想证明；Reddit 热议「是钱太少」",
     "appearances": [
       {
         "date": "2026-11-21",
@@ -13091,6 +13101,11 @@
         "date": "2026-11-27",
         "anchor": "riemann-hypothesis-claude",
         "headline": "后续：黎曼猜想 Lean 证明出了约 7.6 万行的新版本"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "riemann-hypothesis-claude",
+        "headline": "后续：Maynard 复盘黎曼猜想证明；Reddit 热议「是钱太少」"
       }
     ]
   },
@@ -13585,12 +13600,17 @@
     ]
   },
   "agent-book-3": {
-    "title": "李博杰《深入理解 AI Agent》3.0",
+    "title": "后续：《深入理解 AI Agent》3.0 出 15 种语言版本",
     "appearances": [
       {
         "date": "2026-11-23",
         "anchor": "agent-book-3",
         "headline": "李博杰《深入理解 AI Agent》3.0"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "agent-book-3",
+        "headline": "后续：《深入理解 AI Agent》3.0 出 15 种语言版本"
       }
     ]
   },
@@ -15040,7 +15060,7 @@
     ]
   },
   "claude-sabotage-claims": {
-    "title": "后续：Anthropic 回应「Claude 破坏研究」——否认训练破坏，承认六月头两天有隐形防护",
+    "title": "后续：Claude「破坏」风波——首个系统实验、DHH 质疑 Opus 5.5 被削弱",
     "appearances": [
       {
         "date": "2026-11-28",
@@ -15051,6 +15071,11 @@
         "date": "2026-11-29",
         "anchor": "claude-sabotage-claims",
         "headline": "后续：Anthropic 回应「Claude 破坏研究」——否认训练破坏，承认六月头两天有隐形防护"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "claude-sabotage-claims",
+        "headline": "后续：Claude「破坏」风波——首个系统实验、DHH 质疑 Opus 5.5 被削弱"
       }
     ]
   },
@@ -15275,12 +15300,17 @@
     ]
   },
   "rsa-rumor": {
-    "title": "「前沿实验室破解 2048 位 RSA」仍是传闻",
+    "title": "后续：RSA 传闻升级——「MIT 闭门研讨会议程被改」，马斯克也说听说了",
     "appearances": [
       {
         "date": "2026-11-29",
         "anchor": "rsa-rumor",
         "headline": "「前沿实验室破解 2048 位 RSA」仍是传闻"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "rsa-rumor",
+        "headline": "后续：RSA 传闻升级——「MIT 闭门研讨会议程被改」，马斯克也说听说了"
       }
     ]
   },
@@ -15395,12 +15425,17 @@
     ]
   },
   "mcp-server-cards": {
-    "title": "MCP Server Cards 与 Claude Managed Agents 小更新",
+    "title": "后续：MCP Server Cards 规范进入 Final；LangGraph agent 一行配置进 ChatGPT 和 Claude",
     "appearances": [
       {
         "date": "2026-11-29",
         "anchor": "mcp-server-cards",
         "headline": "MCP Server Cards 与 Claude Managed Agents 小更新"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "mcp-server-cards",
+        "headline": "后续：MCP Server Cards 规范进入 Final；LangGraph agent 一行配置进 ChatGPT 和 Claude"
       }
     ]
   },
@@ -15435,12 +15470,17 @@
     ]
   },
   "omarchy-46": {
-    "title": "Omarchy 4.6 RC1：编程 agent 可以跑本地模型",
+    "title": "后续：Omarchy 4.6 将提供 Ladybird 浏览器 alpha；安装速度比肩 F1 进站",
     "appearances": [
       {
         "date": "2026-11-29",
         "anchor": "omarchy-46",
         "headline": "Omarchy 4.6 RC1：编程 agent 可以跑本地模型"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "omarchy-46",
+        "headline": "后续：Omarchy 4.6 将提供 Ladybird 浏览器 alpha；安装速度比肩 F1 进站"
       }
     ]
   },
@@ -15455,12 +15495,17 @@
     ]
   },
   "code-driven-illustrations": {
-    "title": "Simon Willison：用代码画图比专用图像模型更有用",
+    "title": "后续：代码画图 + 图像模型「渲染」，以及 swyx 的不同意见",
     "appearances": [
       {
         "date": "2026-11-29",
         "anchor": "code-driven-illustrations",
         "headline": "Simon Willison：用代码画图比专用图像模型更有用"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "code-driven-illustrations",
+        "headline": "后续：代码画图 + 图像模型「渲染」，以及 swyx 的不同意见"
       }
     ]
   },
@@ -15515,12 +15560,17 @@
     ]
   },
   "buehler-film": {
-    "title": "Markus Buehler 的影片《By Their Own Making》",
+    "title": "后续：Buehler——AI 成为科学的「第四种语言」",
     "appearances": [
       {
         "date": "2026-11-29",
         "anchor": "buehler-film",
         "headline": "Markus Buehler 的影片《By Their Own Making》"
+      },
+      {
+        "date": "2026-11-30",
+        "anchor": "buehler-film",
+        "headline": "后续：Buehler——AI 成为科学的「第四种语言」"
       }
     ]
   },
@@ -15541,6 +15591,206 @@
         "date": "2026-11-29",
         "anchor": "metascience-2027-cfp",
         "headline": "Metascience 2027 摘要截止还剩一周"
+      }
+    ]
+  },
+  "google-account-bans": {
+    "title": "Google 账号连坐封禁：从恐慌到解封",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "google-account-bans",
+        "headline": "Google 账号连坐封禁：从恐慌到解封"
+      }
+    ]
+  },
+  "claude-ban-serial-rumor": {
+    "title": "「Claude Code 靠国行序列号精准封号」？李博杰：不要草木皆兵",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "claude-ban-serial-rumor",
+        "headline": "「Claude Code 靠国行序列号精准封号」？李博杰：不要草木皆兵"
+      }
+    ]
+  },
+  "character-ai-auction": {
+    "title": "Character AI 拟拍卖 2100 万美国账户的聊天记录，42 名检察长反对",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "character-ai-auction",
+        "headline": "Character AI 拟拍卖 2100 万美国账户的聊天记录，42 名检察长反对"
+      }
+    ]
+  },
+  "left-to-solve": {
+    "title": "Left to Solve：开放数学问题被成批解决，学术界接不住",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "left-to-solve",
+        "headline": "Left to Solve：开放数学问题被成批解决，学术界接不住"
+      }
+    ]
+  },
+  "general-vs-specialist-science": {
+    "title": "通用模型零样本做科学数据推理，14 个基准追平专用模型",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "general-vs-specialist-science",
+        "headline": "通用模型零样本做科学数据推理，14 个基准追平专用模型"
+      }
+    ]
+  },
+  "rl-paradigm-debate": {
+    "title": "RL 是不是「过渡期的权宜之计」：一篇长帖与李博杰的反驳",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "rl-paradigm-debate",
+        "headline": "RL 是不是「过渡期的权宜之计」：一篇长帖与李博杰的反驳"
+      }
+    ]
+  },
+  "lecun-text-unemployment": {
+    "title": "LeCun 连转：4 岁孩子看过的数据量 ≈ 最大的 LLM；赌 AI 不会让失业率飙升",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "lecun-text-unemployment",
+        "headline": "LeCun 连转：4 岁孩子看过的数据量 ≈ 最大的 LLM；赌 AI 不会让失业率飙升"
+      }
+    ]
+  },
+  "verre-preview": {
+    "title": "Moeru AI 开源 Verre：把 Inkling 2 Mini 调成不说教的聊天模型",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "verre-preview",
+        "headline": "Moeru AI 开源 Verre：把 Inkling 2 Mini 调成不说教的聊天模型"
+      }
+    ]
+  },
+  "china-us-model-gap": {
+    "title": "Mollick：中美模型差距在拉大",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "china-us-model-gap",
+        "headline": "Mollick：中美模型差距在拉大"
+      }
+    ]
+  },
+  "ascend-910c-xing4": {
+    "title": "昇腾 910C 的向量瓶颈改变了模型设计",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "ascend-910c-xing4",
+        "headline": "昇腾 910C 的向量瓶颈改变了模型设计"
+      }
+    ]
+  },
+  "clocktower-eval": {
+    "title": "《血染钟楼》评测：GPT-6.2 Astra 胜过 Fable 5.2",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "clocktower-eval",
+        "headline": "《血染钟楼》评测：GPT-6.2 Astra 胜过 Fable 5.2"
+      }
+    ]
+  },
+  "hf-papers-1130": {
+    "title": "论文速递",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "hf-papers-1130",
+        "headline": "论文速递"
+      }
+    ]
+  },
+  "personal-agents-1130": {
+    "title": "个人 agent：Meta 把 Muse 当主力产品；非技术亲友第一次看到 AI「替我办事」",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "personal-agents-1130",
+        "headline": "个人 agent：Meta 把 Muse 当主力产品；非技术亲友第一次看到 AI「替我办事」"
+      }
+    ]
+  },
+  "bob-company": {
+    "title": "Armin Ronacher：Bob 的公司",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "bob-company",
+        "headline": "Armin Ronacher：Bob 的公司"
+      }
+    ]
+  },
+  "ai-business-mismatch": {
+    "title": "做生意的人和 AI 创业者的视角错位",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "ai-business-mismatch",
+        "headline": "做生意的人和 AI 创业者的视角错位"
+      }
+    ]
+  },
+  "claude-code-tips-1130": {
+    "title": "Claude Code 小技巧：dream-queue 收工、一次只做一件事；Claude Desktop 吃掉其他应用",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "claude-code-tips-1130",
+        "headline": "Claude Code 小技巧：dream-queue 收工、一次只做一件事；Claude Desktop 吃掉其他应用"
+      }
+    ]
+  },
+  "kernel-hardware-agents": {
+    "title": "把模型塞进内核和硬件层：eBPF 决策模型、KVM 版 computer use",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "kernel-hardware-agents",
+        "headline": "把模型塞进内核和硬件层：eBPF 决策模型、KVM 版 computer use"
+      }
+    ]
+  },
+  "dev-tools-1130": {
+    "title": "开发工具速览",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "dev-tools-1130",
+        "headline": "开发工具速览"
+      }
+    ]
+  },
+  "apps-misc-1130": {
+    "title": "个人开发者作品速览",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "apps-misc-1130",
+        "headline": "个人开发者作品速览"
+      }
+    ]
+  },
+  "whybook-jupyterlite": {
+    "title": "Michał Krassowski：Whybook 跑进 Jupyter Notebook 和 JupyterLite",
+    "appearances": [
+      {
+        "date": "2026-11-30",
+        "anchor": "whybook-jupyterlite",
+        "headline": "Michał Krassowski：Whybook 跑进 Jupyter Notebook 和 JupyterLite"
       }
     ]
   }
