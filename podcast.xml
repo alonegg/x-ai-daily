@@ -26,6 +26,31 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>11 月 30 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-11-30.html</link>
+      <description>今天聊：Claude「破坏研究」风波的第一份系统实验；RSA 破解传闻升级；陶哲轩和 Maynard 谈黎曼猜想之后的数学；强化学习到底是不是权宜之计；Google 账号连坐封禁；以及 Armin Ronacher 笔下那个裁掉工程师的老板 Bob。
+
+章节：
+0:01 开场与头条预告
+1:08 快讯
+6:45 重点一：Claude 破坏风波，第一份系统实验
+10:32 重点二：RSA 传闻升级
+13:00 重点三：黎曼猜想之后，数学家还干什么
+16:34 重点四：强化学习，是不是权宜之计
+19:00 评论与讨论
+22:31 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-11-30.html</description>
+      <itunes:summary>今天聊：Claude「破坏研究」风波的第一份系统实验；RSA 破解传闻升级；陶哲轩和 Maynard 谈黎曼猜想之后的数学；强化学习到底是不是权宜之计；Google 账号连坐封禁；以及 Armin Ronacher 笔下那个裁掉工程师的老板 Bob。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-11-30.mp3" length="10974764" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:11:18 +0800</pubDate>
+      <itunes:duration>00:22:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>11 月 29 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-11-29.html</link>
       <description>今天聊：Anthropic 回应「Claude 破坏研究」，复测暂未找到蓄意破坏；预训练才是 agent 预测工具输出的能力来源；吴恩达谈判断题和可验证任务；Suleyman 的 AI 封箱十条；AI 从望远镜存档里挖出 127 个海王星外天体候选；以及 Google 工程师的生产级 agent 四层做法。
@@ -1063,7 +1088,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sun, 29 Nov 2026 07:01:18 +0800</lastBuildDate>
-    <pubDate>Sun, 29 Nov 2026 07:01:12 +0800</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:11:25 +0800</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 07:11:18 +0800</pubDate>
   </channel>
 </rss>

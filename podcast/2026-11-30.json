@@ -1,0 +1,52 @@
+{
+ "title": "11 月 30 日 AI 播报",
+ "summary": "今天聊：Claude「破坏研究」风波的第一份系统实验；RSA 破解传闻升级；陶哲轩和 Maynard 谈黎曼猜想之后的数学；强化学习到底是不是权宜之计；Google 账号连坐封禁；以及 Armin Ronacher 笔下那个裁掉工程师的老板 Bob。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1371.816,
+ "size": 10974764,
+ "src": "https://audio.chunlin.ch/ep/2026-11-30.mp3",
+ "pubDate": "2026-11-30T07:11:18+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与头条预告",
+   "group": "今日快讯"
+  },
+  {
+   "t": 67.628,
+   "title": "快讯",
+   "group": "今日快讯"
+  },
+  {
+   "t": 405.288,
+   "title": "重点一：Claude 破坏风波，第一份系统实验",
+   "group": "今日重点"
+  },
+  {
+   "t": 632.498,
+   "title": "重点二：RSA 传闻升级",
+   "group": "今日重点"
+  },
+  {
+   "t": 779.962,
+   "title": "重点三：黎曼猜想之后，数学家还干什么",
+   "group": "今日重点"
+  },
+  {
+   "t": 994.368,
+   "title": "重点四：强化学习，是不是权宜之计",
+   "group": "今日重点"
+  },
+  {
+   "t": 1140.082,
+   "title": "评论与讨论",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1351.228,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}
