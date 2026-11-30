@@ -515,12 +515,17 @@
     ]
   },
   "stanford-cs312": {
-    "title": "斯坦福 CS 312「Deep Learning Alchemy」",
+    "title": "斯坦福新课 CS312「深度学习炼金术」",
     "appearances": [
       {
         "date": "2026-10-14",
         "anchor": "stanford-cs312",
         "headline": "斯坦福 CS 312「Deep Learning Alchemy」"
+      },
+      {
+        "date": "2026-12-01",
+        "anchor": "stanford-cs312",
+        "headline": "斯坦福新课 CS312「深度学习炼金术」"
       }
     ]
   },
@@ -5540,7 +5545,7 @@
     ]
   },
   "awesome-jupyter-ai": {
-    "title": "Awesome Jupyter AI 新增 IPython 专区",
+    "title": "后续：Awesome Jupyter AI 11 月新增 18 个 AI 集成",
     "appearances": [
       {
         "date": "2026-10-27",
@@ -5551,6 +5556,11 @@
         "date": "2026-10-30",
         "anchor": "awesome-jupyter-ai",
         "headline": "Awesome Jupyter AI 新增 IPython 专区"
+      },
+      {
+        "date": "2026-12-01",
+        "anchor": "awesome-jupyter-ai",
+        "headline": "后续：Awesome Jupyter AI 11 月新增 18 个 AI 集成"
       }
     ]
   },
@@ -9600,12 +9610,17 @@
     ]
   },
   "claude-code-projects": {
-    "title": "Conductor 用户迁 Claude Code Projects；Duet 看手机会话",
+    "title": "Claude Code Projects 扩展到 Team 和 Enterprise；Claude Security 插件可作为 GitHub Action 审 PR",
     "appearances": [
       {
         "date": "2026-11-08",
         "anchor": "claude-code-projects",
         "headline": "Conductor 用户迁 Claude Code Projects；Duet 看手机会话"
+      },
+      {
+        "date": "2026-12-01",
+        "anchor": "claude-code-projects",
+        "headline": "Claude Code Projects 扩展到 Team 和 Enterprise；Claude Security 插件可作为 GitHub Action 审 PR"
       }
     ]
   },
@@ -12980,7 +12995,7 @@
     ]
   },
   "jupyter-mcp-cve": {
-    "title": "后续：Jupyter MCP Server 漏洞细节——HTTP 模式缺少 Host 和 Origin 检查",
+    "title": "后续：jupyter-mcp-server 再曝严重漏洞：伪造 Host 头可绕过上次修复，需升级到 2.1.3",
     "appearances": [
       {
         "date": "2026-11-20",
@@ -12996,6 +13011,11 @@
         "date": "2026-11-22",
         "anchor": "jupyter-mcp-cve",
         "headline": "后续：Jupyter MCP Server 漏洞细节——HTTP 模式缺少 Host 和 Origin 检查"
+      },
+      {
+        "date": "2026-12-01",
+        "anchor": "jupyter-mcp-cve",
+        "headline": "后续：jupyter-mcp-server 再曝严重漏洞：伪造 Host 头可绕过上次修复，需升级到 2.1.3"
       }
     ]
   },
@@ -13220,7 +13240,7 @@
     ]
   },
   "harness-adapters": {
-    "title": "Hugging Face「harness 适配器」：给同一模型配不同的 agent 框架",
+    "title": "后续：Hugging Face 发布 Inkling-2-Mini-pi-adapted：同样分数用时从 60 分钟降到 25 分钟",
     "appearances": [
       {
         "date": "2026-11-21",
@@ -13231,6 +13251,11 @@
         "date": "2026-11-25",
         "anchor": "harness-adapters",
         "headline": "Hugging Face「harness 适配器」：给同一模型配不同的 agent 框架"
+      },
+      {
+        "date": "2026-12-01",
+        "anchor": "harness-adapters",
+        "headline": "后续：Hugging Face 发布 Inkling-2-Mini-pi-adapted：同样分数用时从 60 分钟降到 25 分钟"
       }
     ]
   },
@@ -15060,7 +15085,7 @@
     ]
   },
   "claude-sabotage-claims": {
-    "title": "后续：Claude「破坏」风波——首个系统实验、DHH 质疑 Opus 5.5 被削弱",
+    "title": "后续：「Claude 破坏」风波——拒答集中在中国芯片内核，agent 工具把拒答藏起来了",
     "appearances": [
       {
         "date": "2026-11-28",
@@ -15076,6 +15101,11 @@
         "date": "2026-11-30",
         "anchor": "claude-sabotage-claims",
         "headline": "后续：Claude「破坏」风波——首个系统实验、DHH 质疑 Opus 5.5 被削弱"
+      },
+      {
+        "date": "2026-12-01",
+        "anchor": "claude-sabotage-claims",
+        "headline": "后续：「Claude 破坏」风波——拒答集中在中国芯片内核，agent 工具把拒答藏起来了"
       }
     ]
   },
@@ -15300,7 +15330,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "后续：RSA 传闻升级——「MIT 闭门研讨会议程被改」，马斯克也说听说了",
+    "title": "后续：格密码传闻——论文标题与哈希对上，Polymarket 称「24 小时内发布」",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15311,6 +15341,11 @@
         "date": "2026-11-30",
         "anchor": "rsa-rumor",
         "headline": "后续：RSA 传闻升级——「MIT 闭门研讨会议程被改」，马斯克也说听说了"
+      },
+      {
+        "date": "2026-12-01",
+        "anchor": "rsa-rumor",
+        "headline": "后续：格密码传闻——论文标题与哈希对上，Polymarket 称「24 小时内发布」"
       }
     ]
   },
@@ -15595,12 +15630,17 @@
     ]
   },
   "google-account-bans": {
-    "title": "Google 账号连坐封禁：从恐慌到解封",
+    "title": "后续：Google 官方回应封号：AI 服务违规不牵连整个账号",
     "appearances": [
       {
         "date": "2026-11-30",
         "anchor": "google-account-bans",
         "headline": "Google 账号连坐封禁：从恐慌到解封"
+      },
+      {
+        "date": "2026-12-01",
+        "anchor": "google-account-bans",
+        "headline": "后续：Google 官方回应封号：AI 服务违规不牵连整个账号"
       }
     ]
   },
@@ -15791,6 +15831,396 @@
         "date": "2026-11-30",
         "anchor": "whybook-jupyterlite",
         "headline": "Michał Krassowski：Whybook 跑进 Jupyter Notebook 和 JupyterLite"
+      }
+    ]
+  },
+  "pace-the-frontier": {
+    "title": "Dario Amodei《We Must Pace the Frontier》第二部分：五条立法原则，Anthropic 推迟下一代预训练",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "pace-the-frontier",
+        "headline": "Dario Amodei《We Must Pace the Frontier》第二部分：五条立法原则，Anthropic 推迟下一代预训练"
+      }
+    ]
+  },
+  "openai-control-future": {
+    "title": "OpenAI《People must remain in control of the future》：给超级智能设「相对人类」的上限",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "openai-control-future",
+        "headline": "OpenAI《People must remain in control of the future》：给超级智能设「相对人类」的上限"
+      }
+    ]
+  },
+  "openai-anthropic-culture": {
+    "title": "前 OpenAI 研究员 Will DePue 谈两家实验室文化",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "openai-anthropic-culture",
+        "headline": "前 OpenAI 研究员 Will DePue 谈两家实验室文化"
+      }
+    ]
+  },
+  "cursor-grok-build": {
+    "title": "Cursor 更名为 Grok Build，并称从零重写",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "cursor-grok-build",
+        "headline": "Cursor 更名为 Grok Build，并称从零重写"
+      }
+    ]
+  },
+  "anthropic-knowledge-wiki": {
+    "title": "Anthropic 开源 knowledge-wiki：文档读一次蒸馏成带出处的知识库，Haiku 答题接近 Sonnet 搜原文",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "anthropic-knowledge-wiki",
+        "headline": "Anthropic 开源 knowledge-wiki：文档读一次蒸馏成带出处的知识库，Haiku 答题接近 Sonnet 搜原文"
+      }
+    ]
+  },
+  "sentry-autofix": {
+    "title": "Anthropic 开源 sentry-autofix：Sentry 报错由 agent 复现并提最小修复 PR",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "sentry-autofix",
+        "headline": "Anthropic 开源 sentry-autofix：Sentry 报错由 agent 复现并提最小修复 PR"
+      }
+    ]
+  },
+  "docs-for-agents": {
+    "title": "为 agent 写文档、让 agent 找得到搜索：Google AI Studio 与 Cloudflare",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "docs-for-agents",
+        "headline": "为 agent 写文档、让 agent 找得到搜索：Google AI Studio 与 Cloudflare"
+      }
+    ]
+  },
+  "casado-agent-limits": {
+    "title": "Martin Casado：长程通用 agent 的三个根本难题",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "casado-agent-limits",
+        "headline": "Martin Casado：长程通用 agent 的三个根本难题"
+      }
+    ]
+  },
+  "always-on-agents": {
+    "title": "常驻 agent 多数时间在休眠：Anthropic 与 Grok Bot 团队的两场分享",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "always-on-agents",
+        "headline": "常驻 agent 多数时间在休眠：Anthropic 与 Grok Bot 团队的两场分享"
+      }
+    ]
+  },
+  "agent-permissions": {
+    "title": "agent 权限与「持久 agent」",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "agent-permissions",
+        "headline": "agent 权限与「持久 agent」"
+      }
+    ]
+  },
+  "langsmith-1201": {
+    "title": "LangChain 一日多更：Agent Platform、ISO/IEC 42001 认证、按用户追踪成本",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "langsmith-1201",
+        "headline": "LangChain 一日多更：Agent Platform、ISO/IEC 42001 认证、按用户追踪成本"
+      }
+    ]
+  },
+  "dev-workflow-1201": {
+    "title": "开发工作流：AI 处理 PR、九类 Skills、MCP 加说明书、Kata 与 Raft",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "dev-workflow-1201",
+        "headline": "开发工作流：AI 处理 PR、九类 Skills、MCP 加说明书、Kata 与 Raft"
+      }
+    ]
+  },
+  "gemini-notebook-manus": {
+    "title": "Gemini Notebook API 与 MCP；Manus 做 PPT 的两条路线",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "gemini-notebook-manus",
+        "headline": "Gemini Notebook API 与 MCP；Manus 做 PPT 的两条路线"
+      }
+    ]
+  },
+  "olmicro": {
+    "title": "Ai2 发布 Olmicro：五个完全开放的小型混合架构基座模型",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "olmicro",
+        "headline": "Ai2 发布 Olmicro：五个完全开放的小型混合架构基座模型"
+      }
+    ]
+  },
+  "granite-docling-v2": {
+    "title": "Granite Docling V2：2B 和 500M 的端到端文档转换模型",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "granite-docling-v2",
+        "headline": "Granite Docling V2：2B 和 500M 的端到端文档转换模型"
+      }
+    ]
+  },
+  "mistral-clipstral": {
+    "title": "Mistral 开源 1.2B 多模态嵌入模型 Clipstral，并发布高分辨率细节基准",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "mistral-clipstral",
+        "headline": "Mistral 开源 1.2B 多模态嵌入模型 Clipstral，并发布高分辨率细节基准"
+      }
+    ]
+  },
+  "swe-sweep": {
+    "title": "Meta SWE-sweep：不给提示时，最好的 agent 只修好 4.7% 的 bug",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "swe-sweep",
+        "headline": "Meta SWE-sweep：不给提示时，最好的 agent 只修好 4.7% 的 bug"
+      }
+    ]
+  },
+  "memo-vs-rag": {
+    "title": "MeMo：推理时问「记忆模型」而不是搜向量库",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "memo-vs-rag",
+        "headline": "MeMo：推理时问「记忆模型」而不是搜向量库"
+      }
+    ]
+  },
+  "nvidia-autofa": {
+    "title": "NVIDIA 两篇实操：AutoFA 查模型「为什么失败」，用 NeMo RL 后训练电脑操作 agent",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "nvidia-autofa",
+        "headline": "NVIDIA 两篇实操：AutoFA 查模型「为什么失败」，用 NeMo RL 后训练电脑操作 agent"
+      }
+    ]
+  },
+  "import-ai-483": {
+    "title": "Import AI 483：Google 自愈数据中心、真实电学实验室评测",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "import-ai-483",
+        "headline": "Import AI 483：Google 自愈数据中心、真实电学实验室评测"
+      }
+    ]
+  },
+  "interconnects-talks": {
+    "title": "Nathan Lambert 汇总近期演讲：后训练与开放模型",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "interconnects-talks",
+        "headline": "Nathan Lambert 汇总近期演讲：后训练与开放模型"
+      }
+    ]
+  },
+  "models-misc-1201": {
+    "title": "模型与发布速递",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "models-misc-1201",
+        "headline": "模型与发布速递"
+      }
+    ]
+  },
+  "hf-papers-1201": {
+    "title": "论文与基准速递",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "hf-papers-1201",
+        "headline": "论文与基准速递"
+      }
+    ]
+  },
+  "organizational-ai-gap": {
+    "title": "Ethan Mollick《组织 AI 鸿沟》：AI 是单人游戏，企业是多人游戏",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "organizational-ai-gap",
+        "headline": "Ethan Mollick《组织 AI 鸿沟》：AI 是单人游戏，企业是多人游戏"
+      }
+    ]
+  },
+  "simonw-lenny": {
+    "title": "Simon Willison 上 Lenny 播客：98% 的代码由 AI 写，却从没这么累",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "simonw-lenny",
+        "headline": "Simon Willison 上 Lenny 播客：98% 的代码由 AI 写，却从没这么累"
+      }
+    ]
+  },
+  "ai-skill-vs-taste": {
+    "title": "「会用 AI」护城河的保质期：AI 漫剧团队的例子",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "ai-skill-vs-taste",
+        "headline": "「会用 AI」护城河的保质期：AI 漫剧团队的例子"
+      }
+    ]
+  },
+  "adoption-1201": {
+    "title": "增长数据：Muse 下载在加速；生成式 AI 两年覆盖四分之一美国人",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "adoption-1201",
+        "headline": "增长数据：Muse 下载在加速；生成式 AI 两年覆盖四分之一美国人"
+      }
+    ]
+  },
+  "labs-strategy-1201": {
+    "title": "Google 同时研发三代模型；Canva 的 AI 策略",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "labs-strategy-1201",
+        "headline": "Google 同时研发三代模型；Canva 的 AI 策略"
+      }
+    ]
+  },
+  "buehler-self-evolving": {
+    "title": "Markus Buehler：会自我进化权重的四个 8B agent，从原子模拟里写出物理定律",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "buehler-self-evolving",
+        "headline": "Markus Buehler：会自我进化权重的四个 8B agent，从原子模拟里写出物理定律"
+      }
+    ]
+  },
+  "connectomics-latent-space": {
+    "title": "Latent Space × Google 连接组学：果蝇全脑接线图",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "connectomics-latent-space",
+        "headline": "Latent Space × Google 连接组学：果蝇全脑接线图"
+      }
+    ]
+  },
+  "benet-gordian": {
+    "title": "Juan Benet 播客：怎样加速生物医药研发",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "benet-gordian",
+        "headline": "Juan Benet 播客：怎样加速生物医药研发"
+      }
+    ]
+  },
+  "deng-yu-fields": {
+    "title": "邓煜：恐怕自己是「纯人类时代」最后一位菲尔兹奖得主",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "deng-yu-fields",
+        "headline": "邓煜：恐怕自己是「纯人类时代」最后一位菲尔兹奖得主"
+      }
+    ]
+  },
+  "git2cpp-jupyterlite": {
+    "title": "QuantStack git2cpp：在浏览器里的 JupyterLite 终端跑 git",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "git2cpp-jupyterlite",
+        "headline": "QuantStack git2cpp：在浏览器里的 JupyterLite 终端跑 git"
+      }
+    ]
+  },
+  "jupyter-community-1201": {
+    "title": "社区讨论与应用：用邮件交换 notebook、Jupyter4Chem、pyOpenSci 招评审",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "jupyter-community-1201",
+        "headline": "社区讨论与应用：用邮件交换 notebook、Jupyter4Chem、pyOpenSci 招评审"
+      }
+    ]
+  },
+  "okfn-critical-infrastructure": {
+    "title": "OKFN 与维基媒体基金会：把开放知识系统列为关键数字基础设施",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "okfn-critical-infrastructure",
+        "headline": "OKFN 与维基媒体基金会：把开放知识系统列为关键数字基础设施"
+      }
+    ]
+  },
+  "academic-publishing-ai": {
+    "title": "期刊编辑 Daniel Lemire：AI 让「写论文」不再是能力信号",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "academic-publishing-ai",
+        "headline": "期刊编辑 Daniel Lemire：AI 让「写论文」不再是能力信号"
+      }
+    ]
+  },
+  "wikimedia-1201": {
+    "title": "Wikidata 查询服务换上 QLever 引擎；维基百科年度回顾上线",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "wikimedia-1201",
+        "headline": "Wikidata 查询服务换上 QLever 引擎；维基百科年度回顾上线"
+      }
+    ]
+  },
+  "open-science-1201": {
+    "title": "开放科学基础设施与政策速递",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "open-science-1201",
+        "headline": "开放科学基础设施与政策速递"
+      }
+    ]
+  },
+  "pensoft-1201": {
+    "title": "Pensoft：NHCM 期刊被 Scopus 收录，TDWG2026 摘要上线",
+    "appearances": [
+      {
+        "date": "2026-12-01",
+        "anchor": "pensoft-1201",
+        "headline": "Pensoft：NHCM 期刊被 Scopus 收录，TDWG2026 摘要上线"
       }
     ]
   }
