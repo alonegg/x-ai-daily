@@ -26,6 +26,31 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 1 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-01.html</link>
+      <description>今天聊：Anthropic 和 OpenAI 同一天谈给前沿 AI「控速」；「Claude 暗中破坏」也许是 agent 工具把拒答藏起来了；格密码传闻里的论文标题哈希对上了；agent 进组织还缺什么；以及 AI 写论文、AI 漫剧带来的「信号贬值」。
+
+章节：
+0:01 开场与头条预告
+1:06 快讯
+6:14 重点一：Anthropic 和 OpenAI 同一天谈控速
+10:07 重点二：Claude 破坏风波，拒答被藏起来了
+13:13 重点三：格密码传闻，哈希对上了
+15:21 重点四：agent 进公司，还缺什么
+17:49 评论与讨论
+20:58 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-01.html</description>
+      <itunes:summary>今天聊：Anthropic 和 OpenAI 同一天谈给前沿 AI「控速」；「Claude 暗中破坏」也许是 agent 工具把拒答藏起来了；格密码传闻里的论文标题哈希对上了；agent 进组织还缺什么；以及 AI 写论文、AI 漫剧带来的「信号贬值」。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-01.mp3" length="10228652" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:58:54 +0800</pubDate>
+      <itunes:duration>00:21:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>11 月 30 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-11-30.html</link>
       <description>今天聊：Claude「破坏研究」风波的第一份系统实验；RSA 破解传闻升级；陶哲轩和 Maynard 谈黎曼猜想之后的数学；强化学习到底是不是权宜之计；Google 账号连坐封禁；以及 Armin Ronacher 笔下那个裁掉工程师的老板 Bob。
@@ -1088,7 +1113,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Mon, 30 Nov 2026 07:11:25 +0800</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 07:11:18 +0800</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:58:59 +0800</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 06:58:54 +0800</pubDate>
   </channel>
 </rss>

@@ -1,0 +1,52 @@
+{
+ "title": "12 月 1 日 AI 播报",
+ "summary": "今天聊：Anthropic 和 OpenAI 同一天谈给前沿 AI「控速」；「Claude 暗中破坏」也许是 agent 工具把拒答藏起来了；格密码传闻里的论文标题哈希对上了；agent 进组织还缺什么；以及 AI 写论文、AI 漫剧带来的「信号贬值」。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1278.552,
+ "size": 10228652,
+ "src": "https://audio.chunlin.ch/ep/2026-12-01.mp3",
+ "pubDate": "2026-12-01T06:58:54+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与头条预告",
+   "group": "今日快讯"
+  },
+  {
+   "t": 66.476,
+   "title": "快讯",
+   "group": "今日快讯"
+  },
+  {
+   "t": 373.888,
+   "title": "重点一：Anthropic 和 OpenAI 同一天谈控速",
+   "group": "今日重点"
+  },
+  {
+   "t": 606.738,
+   "title": "重点二：Claude 破坏风波，拒答被藏起来了",
+   "group": "今日重点"
+  },
+  {
+   "t": 793.192,
+   "title": "重点三：格密码传闻，哈希对上了",
+   "group": "今日重点"
+  },
+  {
+   "t": 921.322,
+   "title": "重点四：agent 进公司，还缺什么",
+   "group": "今日重点"
+  },
+  {
+   "t": 1068.788,
+   "title": "评论与讨论",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1258.338,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}
