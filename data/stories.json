@@ -6445,12 +6445,17 @@
     ]
   },
   "impetus-longevity-data": {
-    "title": "Juan Benet：为长寿研究众筹关键数据集",
+    "title": "后续：Impetus Grants 第四轮：为 AI 治疗衰老疾病生成数据",
     "appearances": [
       {
         "date": "2026-10-29",
         "anchor": "impetus-longevity-data",
         "headline": "Juan Benet：为长寿研究众筹关键数据集"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "impetus-longevity-data",
+        "headline": "后续：Impetus Grants 第四轮：为 AI 治疗衰老疾病生成数据"
       }
     ]
   },
@@ -7645,12 +7650,17 @@
     ]
   },
   "wikidata-14-dagbani": {
-    "title": "Wikidata 14 岁：达格巴尼维基人在塔马利办生日活动",
+    "title": "后续：Wikidata 14 岁：加纳达格巴尼语词位编辑与「口述知识算不算来源」",
     "appearances": [
       {
         "date": "2026-11-01",
         "anchor": "wikidata-14-dagbani",
         "headline": "Wikidata 14 岁：达格巴尼维基人在塔马利办生日活动"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "wikidata-14-dagbani",
+        "headline": "后续：Wikidata 14 岁：加纳达格巴尼语词位编辑与「口述知识算不算来源」"
       }
     ]
   },
@@ -9610,7 +9620,7 @@
     ]
   },
   "claude-code-projects": {
-    "title": "Claude Code Projects 扩展到 Team 和 Enterprise；Claude Security 插件可作为 GitHub Action 审 PR",
+    "title": "后续：Claude Projects 在 Team、Enterprise 上进入测试；Mollick 用它跑了 2.5 万个 agent",
     "appearances": [
       {
         "date": "2026-11-08",
@@ -9621,6 +9631,11 @@
         "date": "2026-12-01",
         "anchor": "claude-code-projects",
         "headline": "Claude Code Projects 扩展到 Team 和 Enterprise；Claude Security 插件可作为 GitHub Action 审 PR"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "claude-code-projects",
+        "headline": "后续：Claude Projects 在 Team、Enterprise 上进入测试；Mollick 用它跑了 2.5 万个 agent"
       }
     ]
   },
@@ -12560,7 +12575,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "后续：Gemini 4 Neon——DHH 设为默认，Antigravity 桌面端被指压缩过狠",
+    "title": "后续：Gemini 4 Neon 口碑继续走高；Latent Space 请来 Gemini 后训练负责人",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12611,6 +12626,11 @@
         "date": "2026-11-28",
         "anchor": "gemini-4-neon",
         "headline": "后续：Gemini 4 Neon——DHH 设为默认，Antigravity 桌面端被指压缩过狠"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "gemini-4-neon",
+        "headline": "后续：Gemini 4 Neon 口碑继续走高；Latent Space 请来 Gemini 后训练负责人"
       }
     ]
   },
@@ -15065,12 +15085,17 @@
     ]
   },
   "nielsen-takes-down-book": {
-    "title": "Michael Nielsen 撤下《Neural Networks and Deep Learning》，换成一篇批评前沿实验室的文章",
+    "title": "后续：Nielsen 撤书余波：Eric Michaud 写「我不做，别人也会做」",
     "appearances": [
       {
         "date": "2026-11-28",
         "anchor": "nielsen-takes-down-book",
         "headline": "Michael Nielsen 撤下《Neural Networks and Deep Learning》，换成一篇批评前沿实验室的文章"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "nielsen-takes-down-book",
+        "headline": "后续：Nielsen 撤书余波：Eric Michaud 写「我不做，别人也会做」"
       }
     ]
   },
@@ -15085,7 +15110,7 @@
     ]
   },
   "claude-sabotage-claims": {
-    "title": "后续：「Claude 破坏」风波——拒答集中在中国芯片内核，agent 工具把拒答藏起来了",
+    "title": "后续：DHH 再测 Claude 拒绝翻译；家庭安防代码被「悄悄改」的指控",
     "appearances": [
       {
         "date": "2026-11-28",
@@ -15106,6 +15131,11 @@
         "date": "2026-12-01",
         "anchor": "claude-sabotage-claims",
         "headline": "后续：「Claude 破坏」风波——拒答集中在中国芯片内核，agent 工具把拒答藏起来了"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "claude-sabotage-claims",
+        "headline": "后续：DHH 再测 Claude 拒绝翻译；家庭安防代码被「悄悄改」的指控"
       }
     ]
   },
@@ -15280,12 +15310,17 @@
     ]
   },
   "buehler-mrs-2026": {
-    "title": "Markus Buehler 团队将在 MRS 秋季会议做多场报告，并获 Gordon E. Pike 奖",
+    "title": "后续：Markus Buehler 在 MRS 做特邀报告，并谈开放获取",
     "appearances": [
       {
         "date": "2026-11-28",
         "anchor": "buehler-mrs-2026",
         "headline": "Markus Buehler 团队将在 MRS 秋季会议做多场报告，并获 Gordon E. Pike 奖"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "buehler-mrs-2026",
+        "headline": "后续：Markus Buehler 在 MRS 做特邀报告，并谈开放获取"
       }
     ]
   },
@@ -15330,7 +15365,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "后续：格密码传闻——论文标题与哈希对上，Polymarket 称「24 小时内发布」",
+    "title": "后续：Anthropic 公布格密码论文：理论上更快的量子攻击，现网加密依然安全",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15346,6 +15381,11 @@
         "date": "2026-12-01",
         "anchor": "rsa-rumor",
         "headline": "后续：格密码传闻——论文标题与哈希对上，Polymarket 称「24 小时内发布」"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "rsa-rumor",
+        "headline": "后续：Anthropic 公布格密码论文：理论上更快的量子攻击，现网加密依然安全"
       }
     ]
   },
@@ -15630,7 +15670,7 @@
     ]
   },
   "google-account-bans": {
-    "title": "后续：Google 官方回应封号：AI 服务违规不牵连整个账号",
+    "title": "后续：Google 改写 Antigravity 条款：可被别的工具当子智能体调用，违规只停 Antigravity",
     "appearances": [
       {
         "date": "2026-11-30",
@@ -15641,6 +15681,11 @@
         "date": "2026-12-01",
         "anchor": "google-account-bans",
         "headline": "后续：Google 官方回应封号：AI 服务违规不牵连整个账号"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "google-account-bans",
+        "headline": "后续：Google 改写 Antigravity 条款：可被别的工具当子智能体调用，违规只停 Antigravity"
       }
     ]
   },
@@ -15835,12 +15880,17 @@
     ]
   },
   "pace-the-frontier": {
-    "title": "Dario Amodei《We Must Pace the Frontier》第二部分：五条立法原则，Anthropic 推迟下一代预训练",
+    "title": "后续：David Sacks：Anthropic 样板法案把「前沿」定在 10^25 FLOPs",
     "appearances": [
       {
         "date": "2026-12-01",
         "anchor": "pace-the-frontier",
         "headline": "Dario Amodei《We Must Pace the Frontier》第二部分：五条立法原则，Anthropic 推迟下一代预训练"
+      },
+      {
+        "date": "2026-12-02",
+        "anchor": "pace-the-frontier",
+        "headline": "后续：David Sacks：Anthropic 样板法案把「前沿」定在 10^25 FLOPs"
       }
     ]
   },
@@ -16221,6 +16271,346 @@
         "date": "2026-12-01",
         "anchor": "pensoft-1201",
         "headline": "Pensoft：NHCM 期刊被 Scopus 收录，TDWG2026 摘要上线"
+      }
+    ]
+  },
+  "amazon-ergo": {
+    "title": "Amazon Ergo：1.1 万亿参数开放权重模型，主打写代码和跑 agent",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "amazon-ergo",
+        "headline": "Amazon Ergo：1.1 万亿参数开放权重模型，主打写代码和跑 agent"
+      }
+    ]
+  },
+  "nvidia-open-models-1202": {
+    "title": "NVIDIA GTC 华盛顿：Nemotron 4 Super 预告 2027 年初，另有一串行业开放模型",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "nvidia-open-models-1202",
+        "headline": "NVIDIA GTC 华盛顿：Nemotron 4 Super 预告 2027 年初，另有一串行业开放模型"
+      }
+    ]
+  },
+  "hf-state-of-open-source": {
+    "title": "Hugging Face《2026 秋季开源现状》：300 万模型，开源落后前沿几个月、成本约十分之一",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "hf-state-of-open-source",
+        "headline": "Hugging Face《2026 秋季开源现状》：300 万模型，开源落后前沿几个月、成本约十分之一"
+      }
+    ]
+  },
+  "dr-tulu-2": {
+    "title": "Ai2 发布 DR Tulu 2：4B 深度研究 agent，在模拟搜索环境里训出来",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "dr-tulu-2",
+        "headline": "Ai2 发布 DR Tulu 2：4B 深度研究 agent，在模拟搜索环境里训出来"
+      }
+    ]
+  },
+  "stepfun-step5": {
+    "title": "阶跃星辰发布 Step 5：就是匿名模型 Hunger G",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "stepfun-step5",
+        "headline": "阶跃星辰发布 Step 5：就是匿名模型 Hunger G"
+      }
+    ]
+  },
+  "baidu-unlimited-svg": {
+    "title": "百度文心 Unlimited SVG：0.5B 激活参数，用写代码的方式画矢量图",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "baidu-unlimited-svg",
+        "headline": "百度文心 Unlimited SVG：0.5B 激活参数，用写代码的方式画矢量图"
+      }
+    ]
+  },
+  "seed-audio-15": {
+    "title": "即梦 Seed Audio 1.5：一次生成带音效、配乐和多人对白的完整音频",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "seed-audio-15",
+        "headline": "即梦 Seed Audio 1.5：一次生成带音效、配乐和多人对白的完整音频"
+      }
+    ]
+  },
+  "vllm-spec-decoding-1202": {
+    "title": "vLLM：给 Kimi K3.1 Pro 和 Muse Spark Open 配投机解码草稿模型",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "vllm-spec-decoding-1202",
+        "headline": "vLLM：给 Kimi K3.1 Pro 和 Muse Spark Open 配投机解码草稿模型"
+      }
+    ]
+  },
+  "scale-cyber-open-weights": {
+    "title": "Scale AI：同一批 1,849 条网络攻击提示，开放权重模型 44% 给出可执行指导",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "scale-cyber-open-weights",
+        "headline": "Scale AI：同一批 1,849 条网络攻击提示，开放权重模型 44% 给出可执行指导"
+      }
+    ]
+  },
+  "oxford-slopaganda": {
+    "title": "牛津 2026 年度词：slopaganda",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "oxford-slopaganda",
+        "headline": "牛津 2026 年度词：slopaganda"
+      }
+    ]
+  },
+  "trust-misc-1202": {
+    "title": "模型「权威认证」的谣言；Paul Graham：平庸软件都会被黑",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "trust-misc-1202",
+        "headline": "模型「权威认证」的谣言；Paul Graham：平庸软件都会被黑"
+      }
+    ]
+  },
+  "openai-funding-ft": {
+    "title": "FT：OpenAI 降价后的 200 亿美元融资仍没凑齐，上市推迟到明年上半年",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "openai-funding-ft",
+        "headline": "FT：OpenAI 降价后的 200 亿美元融资仍没凑齐，上市推迟到明年上半年"
+      }
+    ]
+  },
+  "funding-1202": {
+    "title": "融资与公司动态速递",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "funding-1202",
+        "headline": "融资与公司动态速递"
+      }
+    ]
+  },
+  "agents-saas-jobs": {
+    "title": "levelsio：agent 会砍掉 SaaS，就业正处在「转型期」",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "agents-saas-jobs",
+        "headline": "levelsio：agent 会砍掉 SaaS，就业正处在「转型期」"
+      }
+    ]
+  },
+  "atproto-spaces": {
+    "title": "AT Protocol 推出 Spaces 公测：Bluesky 生态第一次有私有数据",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "atproto-spaces",
+        "headline": "AT Protocol 推出 Spaces 公测：Bluesky 生态第一次有私有数据"
+      }
+    ]
+  },
+  "claude-auto-connect": {
+    "title": "Claude 自动连接插件正式可用：Claude 自己当「受信任发行方」",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "claude-auto-connect",
+        "headline": "Claude 自动连接插件正式可用：Claude 自己当「受信任发行方」"
+      }
+    ]
+  },
+  "claude-code-review-md": {
+    "title": "Claude Code 的 /code-review 支持 REVIEW.md：只认默认分支上的规则",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "claude-code-review-md",
+        "headline": "Claude Code 的 /code-review 支持 REVIEW.md：只认默认分支上的规则"
+      }
+    ]
+  },
+  "harness-orchestrator-1202": {
+    "title": "四种 agent harness 对比；多 agent 编排器的四层",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "harness-orchestrator-1202",
+        "headline": "四种 agent harness 对比；多 agent 编排器的四层"
+      }
+    ]
+  },
+  "nooa-self-context": {
+    "title": "NVIDIA NOOA：让模型自己管上下文，GPT 在 32K 预算下从 21% 升到 56%",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "nooa-self-context",
+        "headline": "NVIDIA NOOA：让模型自己管上下文，GPT 在 32K 预算下从 21% 升到 56%"
+      }
+    ]
+  },
+  "agent-practice-1202": {
+    "title": "用 agent 的心法：大任务反而更靠谱；Agents.md 写理念而不是指令",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "agent-practice-1202",
+        "headline": "用 agent 的心法：大任务反而更靠谱；Agents.md 写理念而不是指令"
+      }
+    ]
+  },
+  "personal-agents-1202": {
+    "title": "个人 agent 的机会在哪：模型和 harness 够了，数据是孤岛",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "personal-agents-1202",
+        "headline": "个人 agent 的机会在哪：模型和 harness 够了，数据是孤岛"
+      }
+    ]
+  },
+  "agent-platform-1202": {
+    "title": "团队技能库与 agent 平台：Langfuse、LangSmith、IBM CUGA",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "agent-platform-1202",
+        "headline": "团队技能库与 agent 平台：Langfuse、LangSmith、IBM CUGA"
+      }
+    ]
+  },
+  "nvidia-blog-1202": {
+    "title": "NVIDIA 技术博客：用 Groq 3 LPX 跑 agent 安全「看门狗」，以及太空算力",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "nvidia-blog-1202",
+        "headline": "NVIDIA 技术博客：用 Groq 3 LPX 跑 agent 安全「看门狗」，以及太空算力"
+      }
+    ]
+  },
+  "dev-tools-1202": {
+    "title": "开发者工具速递",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "dev-tools-1202",
+        "headline": "开发者工具速递"
+      }
+    ]
+  },
+  "cellgemma": {
+    "title": "DeepMind 开源 CellGemma：预测人类细胞对药物的反应",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "cellgemma",
+        "headline": "DeepMind 开源 CellGemma：预测人类细胞对药物的反应"
+      }
+    ]
+  },
+  "antigravity-sci-lit": {
+    "title": "Antigravity 科学文献插件：从论文里抽数据、核对引文",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "antigravity-sci-lit",
+        "headline": "Antigravity 科学文献插件：从论文里抽数据、核对引文"
+      }
+    ]
+  },
+  "hf-papers-1202": {
+    "title": "论文速递",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "hf-papers-1202",
+        "headline": "论文速递"
+      }
+    ]
+  },
+  "mollick-pre-2026-research": {
+    "title": "Mollick：我们很快会这样看待 2026 年以前的研究",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "mollick-pre-2026-research",
+        "headline": "Mollick：我们很快会这样看待 2026 年以前的研究"
+      }
+    ]
+  },
+  "coconut-kernelspec-cve": {
+    "title": "Coconut 的 Jupyter kernelspec 曝高危漏洞 CVE-2026-141341",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "coconut-kernelspec-cve",
+        "headline": "Coconut 的 Jupyter kernelspec 曝高危漏洞 CVE-2026-141341"
+      }
+    ]
+  },
+  "jupyter-misc-1202": {
+    "title": "社区零讯：Kiln 体渲染进 notebook，SageMaker 上的 Claude 插件",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "jupyter-misc-1202",
+        "headline": "社区零讯：Kiln 体渲染进 notebook，SageMaker 上的 Claude 插件"
+      }
+    ]
+  },
+  "orcid-affiliate-network": {
+    "title": "ORCID 推出「联盟网络」：让小型学者期刊以更低成本接入",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "orcid-affiliate-network",
+        "headline": "ORCID 推出「联盟网络」：让小型学者期刊以更低成本接入"
+      }
+    ]
+  },
+  "openalex-health-funding-cfp": {
+    "title": "OpenAlex 出资 2.5 万美元，征集全球健康研究资助格局分析",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "openalex-health-funding-cfp",
+        "headline": "OpenAlex 出资 2.5 万美元，征集全球健康研究资助格局分析"
+      }
+    ]
+  },
+  "wikimedia-1202": {
+    "title": "维基媒体速递：OFWA 十周年、2027 年社区会议、Diff 关掉编辑器 AI",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "wikimedia-1202",
+        "headline": "维基媒体速递：OFWA 十周年、2027 年社区会议、Diff 关掉编辑器 AI"
+      }
+    ]
+  },
+  "open-science-1202": {
+    "title": "开放科学零讯",
+    "appearances": [
+      {
+        "date": "2026-12-02",
+        "anchor": "open-science-1202",
+        "headline": "开放科学零讯"
       }
     ]
   }
