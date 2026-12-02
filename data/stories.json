@@ -11750,7 +11750,7 @@
     ]
   },
   "nvidia-huang-return": {
-    "title": "后续：黄仁勋风波——美官员称无证据显示涉事高管受中国情报指使",
+    "title": "黄仁勋闭门作证后，众议院民主党人发声明",
     "appearances": [
       {
         "date": "2026-11-16",
@@ -11796,6 +11796,11 @@
         "date": "2026-11-28",
         "anchor": "nvidia-huang-return",
         "headline": "后续：黄仁勋风波——美官员称无证据显示涉事高管受中国情报指使"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "nvidia-huang-return",
+        "headline": "黄仁勋闭门作证后，众议院民主党人发声明"
       }
     ]
   },
@@ -12235,7 +12240,7 @@
     ]
   },
   "jupyterlab-47-beta": {
-    "title": "后续：JupyterLab 4.7 beta 更多细节",
+    "title": "JupyterLab 4.7 与 Notebook 7.7 即将进入候选版",
     "appearances": [
       {
         "date": "2026-11-17",
@@ -12246,6 +12251,11 @@
         "date": "2026-11-18",
         "anchor": "jupyterlab-47-beta",
         "headline": "后续：JupyterLab 4.7 beta 更多细节"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "jupyterlab-47-beta",
+        "headline": "JupyterLab 4.7 与 Notebook 7.7 即将进入候选版"
       }
     ]
   },
@@ -12575,7 +12585,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "后续：Gemini 4 Neon 口碑继续走高；Latent Space 请来 Gemini 后训练负责人",
+    "title": "Gemini 4 Neon 口碑继续发酵",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12631,6 +12641,11 @@
         "date": "2026-12-02",
         "anchor": "gemini-4-neon",
         "headline": "后续：Gemini 4 Neon 口碑继续走高；Latent Space 请来 Gemini 后训练负责人"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "gemini-4-neon",
+        "headline": "Gemini 4 Neon 口碑继续发酵"
       }
     ]
   },
@@ -15365,7 +15380,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "后续：Anthropic 公布格密码论文：理论上更快的量子攻击，现网加密依然安全",
+    "title": "NSA 一天两份新闻稿：一份催迁移后量子密码，一份说没有迫在眉睫的威胁",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15386,6 +15401,11 @@
         "date": "2026-12-02",
         "anchor": "rsa-rumor",
         "headline": "后续：Anthropic 公布格密码论文：理论上更快的量子攻击，现网加密依然安全"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "rsa-rumor",
+        "headline": "NSA 一天两份新闻稿：一份催迁移后量子密码，一份说没有迫在眉睫的威胁"
       }
     ]
   },
@@ -15670,7 +15690,7 @@
     ]
   },
   "google-account-bans": {
-    "title": "后续：Google 改写 Antigravity 条款：可被别的工具当子智能体调用，违规只停 Antigravity",
+    "title": "Antigravity 条款与额度后续",
     "appearances": [
       {
         "date": "2026-11-30",
@@ -15686,6 +15706,11 @@
         "date": "2026-12-02",
         "anchor": "google-account-bans",
         "headline": "后续：Google 改写 Antigravity 条款：可被别的工具当子智能体调用，违规只停 Antigravity"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "google-account-bans",
+        "headline": "Antigravity 条款与额度后续"
       }
     ]
   },
@@ -15880,7 +15905,7 @@
     ]
   },
   "pace-the-frontier": {
-    "title": "后续：David Sacks：Anthropic 样板法案把「前沿」定在 10^25 FLOPs",
+    "title": "前 Anthropic 员工 Shaya Zarkesh 致前同事公开信",
     "appearances": [
       {
         "date": "2026-12-01",
@@ -15891,6 +15916,11 @@
         "date": "2026-12-02",
         "anchor": "pace-the-frontier",
         "headline": "后续：David Sacks：Anthropic 样板法案把「前沿」定在 10^25 FLOPs"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "pace-the-frontier",
+        "headline": "前 Anthropic 员工 Shaya Zarkesh 致前同事公开信"
       }
     ]
   },
@@ -16275,32 +16305,47 @@
     ]
   },
   "amazon-ergo": {
-    "title": "Amazon Ergo：1.1 万亿参数开放权重模型，主打写代码和跑 agent",
+    "title": "Amazon Ergo 后续：美国开放权重「回来了」，但许可证在倒退？",
     "appearances": [
       {
         "date": "2026-12-02",
         "anchor": "amazon-ergo",
         "headline": "Amazon Ergo：1.1 万亿参数开放权重模型，主打写代码和跑 agent"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "amazon-ergo",
+        "headline": "Amazon Ergo 后续：美国开放权重「回来了」，但许可证在倒退？"
       }
     ]
   },
   "nvidia-open-models-1202": {
-    "title": "NVIDIA GTC 华盛顿：Nemotron 4 Super 预告 2027 年初，另有一串行业开放模型",
+    "title": "英伟达在华盛顿 GTC 继续押开放模型",
     "appearances": [
       {
         "date": "2026-12-02",
         "anchor": "nvidia-open-models-1202",
         "headline": "NVIDIA GTC 华盛顿：Nemotron 4 Super 预告 2027 年初，另有一串行业开放模型"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "nvidia-open-models-1202",
+        "headline": "英伟达在华盛顿 GTC 继续押开放模型"
       }
     ]
   },
   "hf-state-of-open-source": {
-    "title": "Hugging Face《2026 秋季开源现状》：300 万模型，开源落后前沿几个月、成本约十分之一",
+    "title": "Hugging Face 开源报告后续：更多数字",
     "appearances": [
       {
         "date": "2026-12-02",
         "anchor": "hf-state-of-open-source",
         "headline": "Hugging Face《2026 秋季开源现状》：300 万模型，开源落后前沿几个月、成本约十分之一"
+      },
+      {
+        "date": "2026-12-03",
+        "anchor": "hf-state-of-open-source",
+        "headline": "Hugging Face 开源报告后续：更多数字"
       }
     ]
   },
@@ -16611,6 +16656,406 @@
         "date": "2026-12-02",
         "anchor": "open-science-1202",
         "headline": "开放科学零讯"
+      }
+    ]
+  },
+  "openai-dots": {
+    "title": "dots 开放给全球 Plus 用户，欧洲也在内",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "openai-dots",
+        "headline": "dots 开放给全球 Plus 用户，欧洲也在内"
+      }
+    ]
+  },
+  "openai-aws-cyber": {
+    "title": "GPT-6.2 Cyber 发布，OpenAI 与 AWS 扩大合作",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "openai-aws-cyber",
+        "headline": "GPT-6.2 Cyber 发布，OpenAI 与 AWS 扩大合作"
+      }
+    ]
+  },
+  "openai-salesforce": {
+    "title": "OpenAI 与 Salesforce 扩大合作",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "openai-salesforce",
+        "headline": "OpenAI 与 Salesforce 扩大合作"
+      }
+    ]
+  },
+  "openai-frontier-demand": {
+    "title": "OpenAI 经济研究：企业用户越来越多地把活交给大型推理模型",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "openai-frontier-demand",
+        "headline": "OpenAI 经济研究：企业用户越来越多地把活交给大型推理模型"
+      }
+    ]
+  },
+  "gemini-4-live": {
+    "title": "Gemini 4 Live 与 Gemini 4 Live Translate 发布",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "gemini-4-live",
+        "headline": "Gemini 4 Live 与 Gemini 4 Live Translate 发布"
+      }
+    ]
+  },
+  "claude-managed-agents-bedrock": {
+    "title": "Claude Managed Agents 在 Amazon Bedrock 公开预览",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "claude-managed-agents-bedrock",
+        "headline": "Claude Managed Agents 在 Amazon Bedrock 公开预览"
+      }
+    ]
+  },
+  "claude-code-autocompact": {
+    "title": "Claude Code 默认 400K 自动压缩",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "claude-code-autocompact",
+        "headline": "Claude Code 默认 400K 自动压缩"
+      }
+    ]
+  },
+  "anthropic-wellbeing-study": {
+    "title": "Anthropic：用多少 AI 和幸福感关系不大，怎么用更重要",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "anthropic-wellbeing-study",
+        "headline": "Anthropic：用多少 AI 和幸福感关系不大，怎么用更重要"
+      }
+    ]
+  },
+  "claude-updates-1203": {
+    "title": "Claude 小更新：Apple Watch 应用、Advent of Claude 93 则技巧",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "claude-updates-1203",
+        "headline": "Claude 小更新：Apple Watch 应用、Advent of Claude 93 则技巧"
+      }
+    ]
+  },
+  "ai-data-sales-china": {
+    "title": "美国数据公司被要求停止向中国实验室卖数据",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "ai-data-sales-china",
+        "headline": "美国数据公司被要求停止向中国实验室卖数据"
+      }
+    ]
+  },
+  "sanders-ai-emergency": {
+    "title": "桑德斯在参议院宣布「AI 是国家紧急状态」",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "sanders-ai-emergency",
+        "headline": "桑德斯在参议院宣布「AI 是国家紧急状态」"
+      }
+    ]
+  },
+  "tao-hearing": {
+    "title": "陶哲轩在国会听证：基础科学被工程甩在后面",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "tao-hearing",
+        "headline": "陶哲轩在国会听证：基础科学被工程甩在后面"
+      }
+    ]
+  },
+  "molmoweb-2": {
+    "title": "Ai2 发布 MolmoWeb 2：开放的视觉网页 agent，加强化学习",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "molmoweb-2",
+        "headline": "Ai2 发布 MolmoWeb 2：开放的视觉网页 agent，加强化学习"
+      }
+    ]
+  },
+  "open-models-1203": {
+    "title": "一组新开放模型",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "open-models-1203",
+        "headline": "一组新开放模型"
+      }
+    ]
+  },
+  "langchain-glm-finetune": {
+    "title": "LangChain 用生产轨迹微调 GLM 5.3 Flash，替下 Gemini 3.5 Flash Lite",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "langchain-glm-finetune",
+        "headline": "LangChain 用生产轨迹微调 GLM 5.3 Flash，替下 Gemini 3.5 Flash Lite"
+      }
+    ]
+  },
+  "model-thinking-levels": {
+    "title": "怎么选模型和思考档位：中档最划算",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "model-thinking-levels",
+        "headline": "怎么选模型和思考档位：中档最划算"
+      }
+    ]
+  },
+  "ambition-bottleneck": {
+    "title": "Addy Osmani：野心才是 agent 的瓶颈",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "ambition-bottleneck",
+        "headline": "Addy Osmani：野心才是 agent 的瓶颈"
+      }
+    ]
+  },
+  "ai-code-review-shift": {
+    "title": "宝玉：不再用 AI 审代码，改成审设计、验结果",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "ai-code-review-shift",
+        "headline": "宝玉：不再用 AI 审代码，改成审设计、验结果"
+      }
+    ]
+  },
+  "agent-evals-1203": {
+    "title": "Anthropic 与社区的 agent 评测经验",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "agent-evals-1203",
+        "headline": "Anthropic 与社区的 agent 评测经验"
+      }
+    ]
+  },
+  "shopify-webmcp": {
+    "title": "Shopify 在店面和结账页铺开 WebMCP",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "shopify-webmcp",
+        "headline": "Shopify 在店面和结账页铺开 WebMCP"
+      }
+    ]
+  },
+  "agent-practice-1203": {
+    "title": "多 agent 编排、个人 agent 与 AI 原生组织",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "agent-practice-1203",
+        "headline": "多 agent 编排、个人 agent 与 AI 原生组织"
+      }
+    ]
+  },
+  "dev-tools-1203": {
+    "title": "开发工具：Xbox CLI、Laravel for Go、Datasette 大文件导入、MCP Events",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "dev-tools-1203",
+        "headline": "开发工具：Xbox CLI、Laravel for Go、Datasette 大文件导入、MCP Events"
+      }
+    ]
+  },
+  "funding-1203": {
+    "title": "融资与新模型：Ora 7500 万美元，SubQ Savant 自称挑战 Transformer",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "funding-1203",
+        "headline": "融资与新模型：Ora 7500 万美元，SubQ Savant 自称挑战 Transformer"
+      }
+    ]
+  },
+  "cn-practice-1203": {
+    "title": "中文圈实践：字幕翻译、Step 5 实测、小工具",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "cn-practice-1203",
+        "headline": "中文圈实践：字幕翻译、Step 5 实测、小工具"
+      }
+    ]
+  },
+  "deepmind-multiverse": {
+    "title": "DeepMind MultiVerse：在 harness 里委托真实任务的工具调用基准",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "deepmind-multiverse",
+        "headline": "DeepMind MultiVerse：在 harness 里委托真实任务的工具调用基准"
+      }
+    ]
+  },
+  "microsoft-agent-papers": {
+    "title": "微软三篇 agent 论文：极简 harness、自动造环境、进化评估器",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "microsoft-agent-papers",
+        "headline": "微软三篇 agent 论文：极简 harness、自动造环境、进化评估器"
+      }
+    ]
+  },
+  "hf-papers-1203": {
+    "title": "零数据自我进化与视频生成新论文",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "hf-papers-1203",
+        "headline": "零数据自我进化与视频生成新论文"
+      }
+    ]
+  },
+  "voice-agent-benchmarks": {
+    "title": "语音 agent 评测：只看词错率不够，只测英语也不够",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "voice-agent-benchmarks",
+        "headline": "语音 agent 评测：只看词错率不够，只测英语也不够"
+      }
+    ]
+  },
+  "nvidia-blog-1203": {
+    "title": "NVIDIA 技术博客三篇：量子纠错解码、科学领域后训练、RNA 基础模型",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "nvidia-blog-1203",
+        "headline": "NVIDIA 技术博客三篇：量子纠错解码、科学领域后训练、RNA 基础模型"
+      }
+    ]
+  },
+  "ai-money-flow": {
+    "title": "软件工资流向 token：levelsio 的「钱去哪了」",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "ai-money-flow",
+        "headline": "软件工资流向 token：levelsio 的「钱去哪了」"
+      }
+    ]
+  },
+  "ai-layoff-case": {
+    "title": "被 AI 接管工作的老员工，和不知如何开口的老板",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "ai-layoff-case",
+        "headline": "被 AI 接管工作的老员工，和不知如何开口的老板"
+      }
+    ]
+  },
+  "industry-views-1203": {
+    "title": "观点与预测",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "industry-views-1203",
+        "headline": "观点与预测"
+      }
+    ]
+  },
+  "nyu-ai-institute": {
+    "title": "纽约大学成立人工智能研究所，LeCun 任科学主任",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "nyu-ai-institute",
+        "headline": "纽约大学成立人工智能研究所，LeCun 任科学主任"
+      }
+    ]
+  },
+  "datalayer-agent-sessions": {
+    "title": "Datalayer：一个 agent 可以同时保持多个会话",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "datalayer-agent-sessions",
+        "headline": "Datalayer：一个 agent 可以同时保持多个会话"
+      }
+    ]
+  },
+  "jupyter-misc-1203": {
+    "title": "社区零讯：Groovy 内核回到 Jupyter",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "jupyter-misc-1203",
+        "headline": "社区零讯：Groovy 内核回到 Jupyter"
+      }
+    ]
+  },
+  "okfn-library-field-guide": {
+    "title": "OKFN 实地指南：让小型文献中心为 AI 准备馆藏",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "okfn-library-field-guide",
+        "headline": "OKFN 实地指南：让小型文献中心为 AI 准备馆藏"
+      }
+    ]
+  },
+  "buehler-crax": {
+    "title": "Markus Buehler 团队开源 CRAX：按「最差情况」优化抗断裂材料",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "buehler-crax",
+        "headline": "Markus Buehler 团队开源 CRAX：按「最差情况」优化抗断裂材料"
+      }
+    ]
+  },
+  "connected-data-1203": {
+    "title": "Connected Data：两种「少用 LLM 抽取」的知识图谱做法",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "connected-data-1203",
+        "headline": "Connected Data：两种「少用 LLM 抽取」的知识图谱做法"
+      }
+    ]
+  },
+  "pensoft-soilchains": {
+    "title": "Pensoft 加入欧盟 SoilChains 项目",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "pensoft-soilchains",
+        "headline": "Pensoft 加入欧盟 SoilChains 项目"
+      }
+    ]
+  },
+  "wikimedia-1203": {
+    "title": "维基媒体速递",
+    "appearances": [
+      {
+        "date": "2026-12-03",
+        "anchor": "wikimedia-1203",
+        "headline": "维基媒体速递"
       }
     ]
   }
