@@ -26,6 +26,32 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 3 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-03.html</link>
+      <description>今天聊：美国数据公司该不该卖数据给中国实验室；OpenAI 用真实用量说明前沿推理模型需求在涨；LangChain 用生产记录微调开放模型；前 Anthropic 员工的公开信；评论环节聊 AI 审代码和桑德斯的「紧急状态」。
+
+章节：
+0:01 开场与头条预告
+1:13 快讯
+6:54 重点一：训练数据该不该管出口
+10:29 重点二：OpenAI 的用量报告，前沿模型越用越多
+13:04 重点三：用自家记录，把开放模型调到接近顶级
+15:51 重点四：前 Anthropic 员工的公开信
+18:28 评论一：别再让 AI「看」代码了
+20:12 评论二：桑德斯的「紧急状态」站不站得住
+21:53 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-03.html</description>
+      <itunes:summary>今天聊：美国数据公司该不该卖数据给中国实验室；OpenAI 用真实用量说明前沿推理模型需求在涨；LangChain 用生产记录微调开放模型；前 Anthropic 员工的公开信；评论环节聊 AI 审代码和桑德斯的「紧急状态」。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-03.mp3" length="10676972" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:54:49 +0800</pubDate>
+      <itunes:duration>00:22:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 2 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-02.html</link>
       <description>今天聊：亚马逊放出万亿参数的开放权重模型 Ergo；Claude 找到的格密码量子算法终于公布；监管门槛定在十的二十五次方还是二十七次方；OpenAI 两百亿融资卡住；Hugging Face 的开源年报；以及「大任务反而更靠谱」和「我不做别人也会做」这两个说法。
@@ -1139,7 +1165,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Wed, 02 Dec 2026 07:01:30 +0800</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 07:01:14 +0800</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:54:55 +0800</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 06:54:49 +0800</pubDate>
   </channel>
 </rss>
