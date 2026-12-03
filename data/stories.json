@@ -11750,7 +11750,7 @@
     ]
   },
   "nvidia-huang-return": {
-    "title": "黄仁勋闭门作证后，众议院民主党人发声明",
+    "title": "Massie：芯片管制「不是为了不让中国拿到，是为了不让你拿到」",
     "appearances": [
       {
         "date": "2026-11-16",
@@ -11801,6 +11801,11 @@
         "date": "2026-12-03",
         "anchor": "nvidia-huang-return",
         "headline": "黄仁勋闭门作证后，众议院民主党人发声明"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "nvidia-huang-return",
+        "headline": "Massie：芯片管制「不是为了不让中国拿到，是为了不让你拿到」"
       }
     ]
   },
@@ -12585,7 +12590,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "Gemini 4 Neon 口碑继续发酵",
+    "title": "Gemini 4 Neon 口碑后续：12 小时跑出 86%，也有人嫌它「手动挡」",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12646,6 +12651,11 @@
         "date": "2026-12-03",
         "anchor": "gemini-4-neon",
         "headline": "Gemini 4 Neon 口碑继续发酵"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "gemini-4-neon",
+        "headline": "Gemini 4 Neon 口碑后续：12 小时跑出 86%，也有人嫌它「手动挡」"
       }
     ]
   },
@@ -15380,7 +15390,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "NSA 一天两份新闻稿：一份催迁移后量子密码，一份说没有迫在眉睫的威胁",
+    "title": "八家科技公司联合声明：尽快迁移到后量子密码",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15406,6 +15416,11 @@
         "date": "2026-12-03",
         "anchor": "rsa-rumor",
         "headline": "NSA 一天两份新闻稿：一份催迁移后量子密码，一份说没有迫在眉睫的威胁"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "rsa-rumor",
+        "headline": "八家科技公司联合声明：尽快迁移到后量子密码"
       }
     ]
   },
@@ -15945,12 +15960,17 @@
     ]
   },
   "cursor-grok-build": {
-    "title": "Cursor 更名为 Grok Build，并称从零重写",
+    "title": "OpenAI 模型重回 Grok Build（原 Cursor）",
     "appearances": [
       {
         "date": "2026-12-01",
         "anchor": "cursor-grok-build",
         "headline": "Cursor 更名为 Grok Build，并称从零重写"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "cursor-grok-build",
+        "headline": "OpenAI 模型重回 Grok Build（原 Cursor）"
       }
     ]
   },
@@ -16255,12 +16275,17 @@
     ]
   },
   "okfn-critical-infrastructure": {
-    "title": "OKFN 与维基媒体基金会：把开放知识系统列为关键数字基础设施",
+    "title": "OKFN 与维基媒体：开放知识系统应被认定为关键数字基础设施",
     "appearances": [
       {
         "date": "2026-12-01",
         "anchor": "okfn-critical-infrastructure",
         "headline": "OKFN 与维基媒体基金会：把开放知识系统列为关键数字基础设施"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "okfn-critical-infrastructure",
+        "headline": "OKFN 与维基媒体：开放知识系统应被认定为关键数字基础设施"
       }
     ]
   },
@@ -16560,12 +16585,17 @@
     ]
   },
   "cellgemma": {
-    "title": "DeepMind 开源 CellGemma：预测人类细胞对药物的反应",
+    "title": "CellGemma 后续：帮实验室找到让 CAR-T 清除耐药甲状腺癌细胞的药物",
     "appearances": [
       {
         "date": "2026-12-02",
         "anchor": "cellgemma",
         "headline": "DeepMind 开源 CellGemma：预测人类细胞对药物的反应"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "cellgemma",
+        "headline": "CellGemma 后续：帮实验室找到让 CAR-T 清除耐药甲状腺癌细胞的药物"
       }
     ]
   },
@@ -16830,12 +16860,17 @@
     ]
   },
   "ai-code-review-shift": {
-    "title": "宝玉：不再用 AI 审代码，改成审设计、验结果",
+    "title": "宝玉后续：测试覆盖是底线，需求文档可倒推「可执行规格」",
     "appearances": [
       {
         "date": "2026-12-03",
         "anchor": "ai-code-review-shift",
         "headline": "宝玉：不再用 AI 审代码，改成审设计、验结果"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "ai-code-review-shift",
+        "headline": "宝玉后续：测试覆盖是底线，需求文档可倒推「可执行规格」"
       }
     ]
   },
@@ -16880,12 +16915,17 @@
     ]
   },
   "funding-1203": {
-    "title": "融资与新模型：Ora 7500 万美元，SubQ Savant 自称挑战 Transformer",
+    "title": "SubQ Savant 后续与 Intent-1",
     "appearances": [
       {
         "date": "2026-12-03",
         "anchor": "funding-1203",
         "headline": "融资与新模型：Ora 7500 万美元，SubQ Savant 自称挑战 Transformer"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "funding-1203",
+        "headline": "SubQ Savant 后续与 Intent-1"
       }
     ]
   },
@@ -17010,12 +17050,17 @@
     ]
   },
   "okfn-library-field-guide": {
-    "title": "OKFN 实地指南：让小型文献中心为 AI 准备馆藏",
+    "title": "OKFN 实地指南推广",
     "appearances": [
       {
         "date": "2026-12-03",
         "anchor": "okfn-library-field-guide",
         "headline": "OKFN 实地指南：让小型文献中心为 AI 准备馆藏"
+      },
+      {
+        "date": "2026-12-04",
+        "anchor": "okfn-library-field-guide",
+        "headline": "OKFN 实地指南推广"
       }
     ]
   },
@@ -17055,6 +17100,296 @@
       {
         "date": "2026-12-03",
         "anchor": "wikimedia-1203",
+        "headline": "维基媒体速递"
+      }
+    ]
+  },
+  "cloudflare-pqc-2027": {
+    "title": "Cloudflare 把全面后量子期限提前到 2027 年；Prince：「这不再是演习」",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "cloudflare-pqc-2027",
+        "headline": "Cloudflare 把全面后量子期限提前到 2027 年；Prince：「这不再是演习」"
+      }
+    ]
+  },
+  "pqc-practice": {
+    "title": "自查清单：Tailscale、SSH、Omarchy 与 Zama",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "pqc-practice",
+        "headline": "自查清单：Tailscale、SSH、Omarchy 与 Zama"
+      }
+    ]
+  },
+  "openai-measure-alignment": {
+    "title": "OpenAI：怎么衡量对齐——静态评测、生产观察、对抗审计",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "openai-measure-alignment",
+        "headline": "OpenAI：怎么衡量对齐——静态评测、生产观察、对抗审计"
+      }
+    ]
+  },
+  "openai-frontier-for-all": {
+    "title": "OpenAI 基金会 1 亿美元「Frontier for All」",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "openai-frontier-for-all",
+        "headline": "OpenAI 基金会 1 亿美元「Frontier for All」"
+      }
+    ]
+  },
+  "claude-aws-ai-factories": {
+    "title": "Claude 可以跑在企业自己的机房：AWS AI Factories",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "claude-aws-ai-factories",
+        "headline": "Claude 可以跑在企业自己的机房：AWS AI Factories"
+      }
+    ]
+  },
+  "claude-updates-1204": {
+    "title": "Claude 统一更新日志、Claude Code 新命令 harness-audit，以及三种集成方式怎么选",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "claude-updates-1204",
+        "headline": "Claude 统一更新日志、Claude Code 新命令 harness-audit，以及三种集成方式怎么选"
+      }
+    ]
+  },
+  "gemini-mid-conversation": {
+    "title": "Gemini API 支持对话中途改系统指令和工具",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "gemini-mid-conversation",
+        "headline": "Gemini API 支持对话中途改系统指令和工具"
+      }
+    ]
+  },
+  "minimax-m4": {
+    "title": "MiniMax M4：2.74 万亿参数，称能在华为昇腾上流畅运行",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "minimax-m4",
+        "headline": "MiniMax M4：2.74 万亿参数，称能在华为昇腾上流畅运行"
+      }
+    ]
+  },
+  "medgemma-2": {
+    "title": "Google MedGemma 2：基于 Gemma 4 的医疗开放模型",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "medgemma-2",
+        "headline": "Google MedGemma 2：基于 Gemma 4 的医疗开放模型"
+      }
+    ]
+  },
+  "molmo-3": {
+    "title": "Ai2 Molmo 3：把 3D 理解和定位放进开放视觉语言模型",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "molmo-3",
+        "headline": "Ai2 Molmo 3：把 3D 理解和定位放进开放视觉语言模型"
+      }
+    ]
+  },
+  "embodied-1204": {
+    "title": "机器人与具身：NVIDIA、腾讯、生数等一批模型和数据",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "embodied-1204",
+        "headline": "机器人与具身：NVIDIA、腾讯、生数等一批模型和数据"
+      }
+    ]
+  },
+  "small-models-1204": {
+    "title": "小模型、嵌入与文档解析",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "small-models-1204",
+        "headline": "小模型、嵌入与文档解析"
+      }
+    ]
+  },
+  "airbnb-coding-evals": {
+    "title": "Airbnb：用 241 项真实任务评编码模型，公开榜单看不出真实花费",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "airbnb-coding-evals",
+        "headline": "Airbnb：用 241 项真实任务评编码模型，公开榜单看不出真实花费"
+      }
+    ]
+  },
+  "subscription-value": {
+    "title": "SemiAnalysis：200 美元订阅按 API 标价能用出 1 万多美元",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "subscription-value",
+        "headline": "SemiAnalysis：200 美元订阅按 API 标价能用出 1 万多美元"
+      }
+    ]
+  },
+  "langsmith-engine-goals": {
+    "title": "LangSmith Engine 推出 Goals：让 agent 朝一个指标持续改进",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "langsmith-engine-goals",
+        "headline": "LangSmith Engine 推出 Goals：让 agent 朝一个指标持续改进"
+      }
+    ]
+  },
+  "agent-evals-1204": {
+    "title": "评测与 harness 教程：先校准 LLM 评委，再学怎么写 harness",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "agent-evals-1204",
+        "headline": "评测与 harness 教程：先校准 LLM 评委，再学怎么写 harness"
+      }
+    ]
+  },
+  "agent-practice-1204": {
+    "title": "团队实践：用批注教 Claude 品味、做内部 Bot、搭垂直 GTM harness",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "agent-practice-1204",
+        "headline": "团队实践：用批注教 Claude 品味、做内部 Bot、搭垂直 GTM harness"
+      }
+    ]
+  },
+  "dev-tools-1204": {
+    "title": "开发工具零讯：Devin 配 GPU、OpenCode 上手机、Unity Spark、Datasette Charts",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "dev-tools-1204",
+        "headline": "开发工具零讯：Devin 配 GPU、OpenCode 上手机、Unity Spark、Datasette Charts"
+      }
+    ]
+  },
+  "discoloop": {
+    "title": "Jeff Dean 等人创办的 DiscoLoop 拿到 12 亿美元种子轮",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "discoloop",
+        "headline": "Jeff Dean 等人创办的 DiscoLoop 拿到 12 亿美元种子轮"
+      }
+    ]
+  },
+  "power-concentration": {
+    "title": "Dwarkesh Patel：智能爆炸默认会把巨大权力集中到领先实验室",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "power-concentration",
+        "headline": "Dwarkesh Patel：智能爆炸默认会把巨大权力集中到领先实验室"
+      }
+    ]
+  },
+  "industry-views-1204": {
+    "title": "观点与零讯",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "industry-views-1204",
+        "headline": "观点与零讯"
+      }
+    ]
+  },
+  "pi-jupyterlite": {
+    "title": "Pi 编程 agent 跑进 Notebook.link 的 JupyterLite 终端",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "pi-jupyterlite",
+        "headline": "Pi 编程 agent 跑进 Notebook.link 的 JupyterLite 终端"
+      }
+    ]
+  },
+  "snake-case-2026": {
+    "title": "pyOpenSci、Posit 与 marimo 合办首届 snake_case 黑客松",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "snake-case-2026",
+        "headline": "pyOpenSci、Posit 与 marimo 合办首届 snake_case 黑客松"
+      }
+    ]
+  },
+  "jupyter-misc-1204": {
+    "title": "社区零讯：SciPy India 的 Jupyter 交互式科学工作坊",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "jupyter-misc-1204",
+        "headline": "社区零讯：SciPy India 的 Jupyter 交互式科学工作坊"
+      }
+    ]
+  },
+  "2i2c-leadership-transition": {
+    "title": "2i2c 领导层交接：Chris Holdgraf 去 Astera 做 The Stacks，April Johnson 任临时执行董事",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "2i2c-leadership-transition",
+        "headline": "2i2c 领导层交接：Chris Holdgraf 去 Astera 做 The Stacks，April Johnson 任临时执行董事"
+      }
+    ]
+  },
+  "futurehouse-ras": {
+    "title": "FutureHouse：工程化蛋白电路识别突变 RAS 并杀死癌细胞（Science）",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "futurehouse-ras",
+        "headline": "FutureHouse：工程化蛋白电路识别突变 RAS 并杀死癌细胞（Science）"
+      }
+    ]
+  },
+  "knowledge-graph-1204": {
+    "title": "知识图谱：Fluree Nakaya 把文本读成链接 RDF 图；企业本体实操教程",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "knowledge-graph-1204",
+        "headline": "知识图谱：Fluree Nakaya 把文本读成链接 RDF 图；企业本体实操教程"
+      }
+    ]
+  },
+  "open-science-misc-1204": {
+    "title": "ORCID、protocols.io 与 Pensoft",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "open-science-misc-1204",
+        "headline": "ORCID、protocols.io 与 Pensoft"
+      }
+    ]
+  },
+  "wikimedia-1204": {
+    "title": "维基媒体速递",
+    "appearances": [
+      {
+        "date": "2026-12-04",
+        "anchor": "wikimedia-1204",
         "headline": "维基媒体速递"
       }
     ]
