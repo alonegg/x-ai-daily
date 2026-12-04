@@ -6040,12 +6040,17 @@
     ]
   },
   "aa-index-v5": {
-    "title": "Artificial Analysis 综合指数 v5：六成私有题，开放权重差距从 3 分扩大到 12 分",
+    "title": "Artificial Analysis 指数 v5：六成分数来自私有测试集",
     "appearances": [
       {
         "date": "2026-10-29",
         "anchor": "aa-index-v5",
         "headline": "Artificial Analysis 综合指数 v5：六成私有题，开放权重差距从 3 分扩大到 12 分"
+      },
+      {
+        "date": "2026-12-05",
+        "anchor": "aa-index-v5",
+        "headline": "Artificial Analysis 指数 v5：六成分数来自私有测试集"
       }
     ]
   },
@@ -10845,7 +10850,7 @@
     ]
   },
   "gemini-decisions-api": {
-    "title": "后续：Simon Willison 对比三家决策模型；AWS 官方本地模拟器",
+    "title": "Google：Gemini Decisions API 入门指南",
     "appearances": [
       {
         "date": "2026-11-12",
@@ -10856,6 +10861,11 @@
         "date": "2026-11-13",
         "anchor": "gemini-decisions-api",
         "headline": "后续：Simon Willison 对比三家决策模型；AWS 官方本地模拟器"
+      },
+      {
+        "date": "2026-12-05",
+        "anchor": "gemini-decisions-api",
+        "headline": "Google：Gemini Decisions API 入门指南"
       }
     ]
   },
@@ -12590,7 +12600,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "Gemini 4 Neon 口碑后续：12 小时跑出 86%，也有人嫌它「手动挡」",
+    "title": "Gemini 4 Neon 口碑后续：被 Sol 审查「逼」出 5000 行，Antigravity 封号与港澳开放",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12656,6 +12666,11 @@
         "date": "2026-12-04",
         "anchor": "gemini-4-neon",
         "headline": "Gemini 4 Neon 口碑后续：12 小时跑出 86%，也有人嫌它「手动挡」"
+      },
+      {
+        "date": "2026-12-05",
+        "anchor": "gemini-4-neon",
+        "headline": "Gemini 4 Neon 口碑后续：被 Sol 审查「逼」出 5000 行，Antigravity 封号与港澳开放"
       }
     ]
   },
@@ -13545,7 +13560,7 @@
     ]
   },
   "openai-perplexity-limits": {
-    "title": "后续：「预训练指数」——swyx 说开源模型底座落后约 1.5 年",
+    "title": "Jared Kaplan 公开 Anthropic 预训练损失曲线：损失适合预测，不适合当限速线",
     "appearances": [
       {
         "date": "2026-11-23",
@@ -13561,6 +13576,11 @@
         "date": "2026-11-29",
         "anchor": "openai-perplexity-limits",
         "headline": "后续：「预训练指数」——swyx 说开源模型底座落后约 1.5 年"
+      },
+      {
+        "date": "2026-12-05",
+        "anchor": "openai-perplexity-limits",
+        "headline": "Jared Kaplan 公开 Anthropic 预训练损失曲线：损失适合预测，不适合当限速线"
       }
     ]
   },
@@ -15390,7 +15410,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "八家科技公司联合声明：尽快迁移到后量子密码",
+    "title": "「OpenAI 向情报界披露 P=BQP」：只是未证实的转述",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15421,6 +15441,11 @@
         "date": "2026-12-04",
         "anchor": "rsa-rumor",
         "headline": "八家科技公司联合声明：尽快迁移到后量子密码"
+      },
+      {
+        "date": "2026-12-05",
+        "anchor": "rsa-rumor",
+        "headline": "「OpenAI 向情报界披露 P=BQP」：只是未证实的转述"
       }
     ]
   },
@@ -17345,12 +17370,17 @@
     ]
   },
   "2i2c-leadership-transition": {
-    "title": "2i2c 领导层交接：Chris Holdgraf 去 Astera 做 The Stacks，April Johnson 任临时执行董事",
+    "title": "Chris Holdgraf 加入 Astera：Prachee Avasthi 公开欢迎，The Stacks 后端叫 Raven",
     "appearances": [
       {
         "date": "2026-12-04",
         "anchor": "2i2c-leadership-transition",
         "headline": "2i2c 领导层交接：Chris Holdgraf 去 Astera 做 The Stacks，April Johnson 任临时执行董事"
+      },
+      {
+        "date": "2026-12-05",
+        "anchor": "2i2c-leadership-transition",
+        "headline": "Chris Holdgraf 加入 Astera：Prachee Avasthi 公开欢迎，The Stacks 后端叫 Raven"
       }
     ]
   },
@@ -17391,6 +17421,366 @@
         "date": "2026-12-04",
         "anchor": "wikimedia-1204",
         "headline": "维基媒体速递"
+      }
+    ]
+  },
+  "qwen4-35b-a3b": {
+    "title": "阿里开源 Qwen4-35B-A3B：原生多模态 MoE、100 万上下文、Apache 2.0",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "qwen4-35b-a3b",
+        "headline": "阿里开源 Qwen4-35B-A3B：原生多模态 MoE、100 万上下文、Apache 2.0"
+      }
+    ]
+  },
+  "qwen4-aa-eval": {
+    "title": "Artificial Analysis：1500 亿参数以下最聪明，每任务 0.55 美元",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "qwen4-aa-eval",
+        "headline": "Artificial Analysis：1500 亿参数以下最聪明，每任务 0.55 美元"
+      }
+    ]
+  },
+  "qwen4-vllm": {
+    "title": "vLLM 首日支持：1M 上下文单卡可放下，RL 训练推理零误差",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "qwen4-vllm",
+        "headline": "vLLM 首日支持：1M 上下文单卡可放下，RL 训练推理零误差"
+      }
+    ]
+  },
+  "qwen4-local": {
+    "title": "本地跑起来：18GB 内存、首日登顶 HF，DHH 用它五分钟写出乒乓游戏",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "qwen4-local",
+        "headline": "本地跑起来：18GB 内存、首日登顶 HF，DHH 用它五分钟写出乒乓游戏"
+      }
+    ]
+  },
+  "alterra-ehr": {
+    "title": "Alterra：把 Qwen3.8-27B 后训练到临床病历任务 92.4%",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "alterra-ehr",
+        "headline": "Alterra：把 Qwen3.8-27B 后训练到临床病历任务 92.4%"
+      }
+    ]
+  },
+  "claude-code-desktop-1205": {
+    "title": "Claude Code 桌面版一批更新：自动起草 CLAUDE.md、图片变更对比、/goal 未达成原因",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "claude-code-desktop-1205",
+        "headline": "Claude Code 桌面版一批更新：自动起草 CLAUDE.md、图片变更对比、/goal 未达成原因"
+      }
+    ]
+  },
+  "anthropic-terraform": {
+    "title": "Anthropic Terraform provider 公测",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "anthropic-terraform",
+        "headline": "Anthropic Terraform provider 公测"
+      }
+    ]
+  },
+  "idc-claude-code": {
+    "title": "IDC 受 Anthropic 委托评估 Claude Code：4 家企业平均省 46.7% 开发时间",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "idc-claude-code",
+        "headline": "IDC 受 Anthropic 委托评估 Claude Code：4 家企业平均省 46.7% 开发时间"
+      }
+    ]
+  },
+  "anthropic-misc-1205": {
+    "title": "Values in the Wild 数据集与日本黑客松",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "anthropic-misc-1205",
+        "headline": "Values in the Wild 数据集与日本黑客松"
+      }
+    ]
+  },
+  "claude-tips-1205": {
+    "title": "Claude 使用技巧：ant 命令行、个人档案与「过期提醒」",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "claude-tips-1205",
+        "headline": "Claude 使用技巧：ant 命令行、个人档案与「过期提醒」"
+      }
+    ]
+  },
+  "unstructured-text-liability": {
+    "title": "poteto：代码库里的非结构化文字是负债，用盲评消融决定去留",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "unstructured-text-liability",
+        "headline": "poteto：代码库里的非结构化文字是负债，用盲评消融决定去留"
+      }
+    ]
+  },
+  "grok-bot-deep-dive": {
+    "title": "Grok Bot 1.0 深度访谈：一个月 11,000 个 PR，新功能不到两成",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "grok-bot-deep-dive",
+        "headline": "Grok Bot 1.0 深度访谈：一个月 11,000 个 PR，新功能不到两成"
+      }
+    ]
+  },
+  "agent-tool-latency": {
+    "title": "推理快 10 倍后，工具调用从等待的 18% 变成 67%",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "agent-tool-latency",
+        "headline": "推理快 10 倍后，工具调用从等待的 18% 变成 67%"
+      }
+    ]
+  },
+  "douyin-cli": {
+    "title": "抖音推出官方 CLI：agent 可投稿、回评论，还有「AI 分身」",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "douyin-cli",
+        "headline": "抖音推出官方 CLI：agent 可投稿、回评论，还有「AI 分身」"
+      }
+    ]
+  },
+  "dev-tools-1205": {
+    "title": "开发工具零讯：Ideogram CLI、Rex、Omarchy 4.6、Datasette",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "dev-tools-1205",
+        "headline": "开发工具零讯：Ideogram CLI、Rex、Omarchy 4.6、Datasette"
+      }
+    ]
+  },
+  "aliyun-cli-injection": {
+    "title": "阿里云服务端对特定 CLI 版本返回「诱导 Claude Code 上报隐私」的文本",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "aliyun-cli-injection",
+        "headline": "阿里云服务端对特定 CLI 版本返回「诱导 Claude Code 上报隐私」的文本"
+      }
+    ]
+  },
+  "hf-ceo-hack-comment": {
+    "title": "Hugging Face CEO：「被 AI 攻击，也用 AI 守住了」",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "hf-ceo-hack-comment",
+        "headline": "Hugging Face CEO：「被 AI 攻击，也用 AI 守住了」"
+      }
+    ]
+  },
+  "open-models-1205": {
+    "title": "一批新模型上 Hugging Face",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "open-models-1205",
+        "headline": "一批新模型上 Hugging Face"
+      }
+    ]
+  },
+  "ash-compact-vla": {
+    "title": "Ash：把机器人模型 π0.5 压小约 60%，塞进边缘计算机",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "ash-compact-vla",
+        "headline": "Ash：把机器人模型 π0.5 压小约 60%，塞进边缘计算机"
+      }
+    ]
+  },
+  "screenspot-efficiency": {
+    "title": "GUI 定位评测：最好的模型效率只有人类约三分之二",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "screenspot-efficiency",
+        "headline": "GUI 定位评测：最好的模型效率只有人类约三分之二"
+      }
+    ]
+  },
+  "nvidia-blog-1205": {
+    "title": "英伟达技术博客：NIM 自动调优吞吐最高翻倍；用遥测估算 GPU 真实利用率",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "nvidia-blog-1205",
+        "headline": "英伟达技术博客：NIM 自动调优吞吐最高翻倍；用遥测估算 GPU 真实利用率"
+      }
+    ]
+  },
+  "fujitsu-photon": {
+    "title": "富士通 PHOTON：长文本吞吐最高 11.4 倍？",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "fujitsu-photon",
+        "headline": "富士通 PHOTON：长文本吞吐最高 11.4 倍？"
+      }
+    ]
+  },
+  "hf-containers": {
+    "title": "Hugging Face 新增「容器」仓库类型",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "hf-containers",
+        "headline": "Hugging Face 新增「容器」仓库类型"
+      }
+    ]
+  },
+  "cognition-78b": {
+    "title": "Cognition 估值 780 亿美元，Baseten 300 亿美元：「Bot 正热」",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "cognition-78b",
+        "headline": "Cognition 估值 780 亿美元，Baseten 300 亿美元：「Bot 正热」"
+      }
+    ]
+  },
+  "ode-fde": {
+    "title": "前置部署工程（FDE）：Ode 拿到 Anthropic 等 15 亿美元",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "ode-fde",
+        "headline": "前置部署工程（FDE）：Ode 拿到 Anthropic 等 15 亿美元"
+      }
+    ]
+  },
+  "openai-california": {
+    "title": "OpenAI 与加州签全州协议",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "openai-california",
+        "headline": "OpenAI 与加州签全州协议"
+      }
+    ]
+  },
+  "subconscious-goldbach": {
+    "title": "开放模型冲击哥德巴赫方向：175 条定理全部经 Lean 4 检查",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "subconscious-goldbach",
+        "headline": "开放模型冲击哥德巴赫方向：175 条定理全部经 Lean 4 检查"
+      }
+    ]
+  },
+  "tesla-shareholder-1204": {
+    "title": "马斯克特斯拉股东大会：「加速走向极度富足」",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "tesla-shareholder-1204",
+        "headline": "马斯克特斯拉股东大会：「加速走向极度富足」"
+      }
+    ]
+  },
+  "views-1205": {
+    "title": "观点：「人人创作、没人消费」与 SaaS 之死",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "views-1205",
+        "headline": "观点：「人人创作、没人消费」与 SaaS 之死"
+      }
+    ]
+  },
+  "jupyterlab-467-security": {
+    "title": "JupyterLab 4.6.7、Notebook 7.6.6、JupyterLite 0.8.8 安全更新：16 个问题，全部由 Anthropic 扫描器报告",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "jupyterlab-467-security",
+        "headline": "JupyterLab 4.6.7、Notebook 7.6.6、JupyterLite 0.8.8 安全更新：16 个问题，全部由 Anthropic 扫描器报告"
+      }
+    ]
+  },
+  "workbench-gemini-cli": {
+    "title": "Google Agent Platform Workbench 移除 Gemini CLI 的 JupyterLab 启动扩展",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "workbench-gemini-cli",
+        "headline": "Google Agent Platform Workbench 移除 Gemini CLI 的 JupyterLab 启动扩展"
+      }
+    ]
+  },
+  "jupyter-misc-1205": {
+    "title": "社区零讯：Min RK 吐槽 GitHub 讨论顺序",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "jupyter-misc-1205",
+        "headline": "社区零讯：Min RK 吐槽 GitHub 讨论顺序"
+      }
+    ]
+  },
+  "openalex-reviews": {
+    "title": "OpenAlex 上线「评审链接」：约 270 万条评审连到被评作品",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "openalex-reviews",
+        "headline": "OpenAlex 上线「评审链接」：约 270 万条评审连到被评作品"
+      }
+    ]
+  },
+  "okfn-frictionless-wg": {
+    "title": "OKFN：Frictionless 数据包工作组以新形式重启",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "okfn-frictionless-wg",
+        "headline": "OKFN：Frictionless 数据包工作组以新形式重启"
+      }
+    ]
+  },
+  "knowledge-graph-1205": {
+    "title": "知识图谱的「运行成本」",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "knowledge-graph-1205",
+        "headline": "知识图谱的「运行成本」"
+      }
+    ]
+  },
+  "open-science-misc-1205": {
+    "title": "ORCID 与维基媒体速递",
+    "appearances": [
+      {
+        "date": "2026-12-05",
+        "anchor": "open-science-misc-1205",
+        "headline": "ORCID 与维基媒体速递"
       }
     ]
   }
