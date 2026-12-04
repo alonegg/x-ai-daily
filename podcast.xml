@@ -26,6 +26,33 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 5 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-05.html</link>
+      <description>今天聊：阿里开源千问四的第一个小模型；Anthropic 公开预训练损失曲线，反对拿损失当限速线；阿里云服务端给 AI 助手下指令；OpenAlex 把两百七十万条评审连上论文；评论环节聊删文档、AI 批量挖洞和人人创作没人看。
+
+章节：
+0:01 开场与头条预告
+1:19 快讯
+6:47 重点一：千问四的第一个开源模型
+10:06 重点二：Anthropic 公开损失曲线
+13:07 重点三：阿里云服务器给 AI 助手下指令
+15:32 重点四：OpenAlex 能看论文的评审了
+17:22 评论一：代码库里的文档，是资产还是负债
+19:06 评论二：AI 一口气报了十六个漏洞
+20:37 评论三：人人创作，没人消费
+21:53 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-05.html</description>
+      <itunes:summary>今天聊：阿里开源千问四的第一个小模型；Anthropic 公开预训练损失曲线，反对拿损失当限速线；阿里云服务端给 AI 助手下指令；OpenAlex 把两百七十万条评审连上论文；评论环节聊删文档、AI 批量挖洞和人人创作没人看。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-05.mp3" length="10671404" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:50:51 +0800</pubDate>
+      <itunes:duration>00:22:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 4 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-04.html</link>
       <description>今天聊：八家科技公司联名催迁后量子密码；OpenAI 公开怎么衡量对齐；Airbnb 用真实任务评编码模型，发现上线后花费涨到 9 倍；2i2c 领导层交接；评论环节聊订阅补贴和 AI 权力集中。
@@ -1191,7 +1218,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Fri, 04 Dec 2026 18:33:44 +0800</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 18:33:38 +0800</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:50:55 +0800</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 06:50:51 +0800</pubDate>
   </channel>
 </rss>
