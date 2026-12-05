@@ -1510,7 +1510,7 @@
     ]
   },
   "t3-code-beta": {
-    "title": "后续：T3 Code 风波之后——移动版 2.4、对手 Mira 拉人、中文圈口水战收尾",
+    "title": "T3 Code 的分叉：Theo 删帖道歉，Ryan Florence 晒出 R3",
     "appearances": [
       {
         "date": "2026-10-17",
@@ -1631,6 +1631,11 @@
         "date": "2026-11-27",
         "anchor": "t3-code-beta",
         "headline": "后续：T3 Code 风波之后——移动版 2.4、对手 Mira 拉人、中文圈口水战收尾"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "t3-code-beta",
+        "headline": "T3 Code 的分叉：Theo 删帖道歉，Ryan Florence 晒出 R3"
       }
     ]
   },
@@ -6040,7 +6045,7 @@
     ]
   },
   "aa-index-v5": {
-    "title": "Artificial Analysis 指数 v5：六成分数来自私有测试集",
+    "title": "Artificial Analysis 指数 v5 播客：私有测试占六成，便宜 token 不等于账单小",
     "appearances": [
       {
         "date": "2026-10-29",
@@ -6051,6 +6056,11 @@
         "date": "2026-12-05",
         "anchor": "aa-index-v5",
         "headline": "Artificial Analysis 指数 v5：六成分数来自私有测试集"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "aa-index-v5",
+        "headline": "Artificial Analysis 指数 v5 播客：私有测试占六成，便宜 token 不等于账单小"
       }
     ]
   },
@@ -11760,7 +11770,7 @@
     ]
   },
   "nvidia-huang-return": {
-    "title": "Massie：芯片管制「不是为了不让中国拿到，是为了不让你拿到」",
+    "title": "芯片管制争论：A800、走私比例与「6 到 18 倍」",
     "appearances": [
       {
         "date": "2026-11-16",
@@ -11816,6 +11826,11 @@
         "date": "2026-12-04",
         "anchor": "nvidia-huang-return",
         "headline": "Massie：芯片管制「不是为了不让中国拿到，是为了不让你拿到」"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "nvidia-huang-return",
+        "headline": "芯片管制争论：A800、走私比例与「6 到 18 倍」"
       }
     ]
   },
@@ -12600,7 +12615,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "Gemini 4 Neon 口碑后续：被 Sol 审查「逼」出 5000 行，Antigravity 封号与港澳开放",
+    "title": "Google：Neon 破 100 万亿 token，Gemini API 即时升配额",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12671,6 +12686,11 @@
         "date": "2026-12-05",
         "anchor": "gemini-4-neon",
         "headline": "Gemini 4 Neon 口碑后续：被 Sol 审查「逼」出 5000 行，Antigravity 封号与港澳开放"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "gemini-4-neon",
+        "headline": "Google：Neon 破 100 万亿 token，Gemini API 即时升配额"
       }
     ]
   },
@@ -13560,7 +13580,7 @@
     ]
   },
   "openai-perplexity-limits": {
-    "title": "Jared Kaplan 公开 Anthropic 预训练损失曲线：损失适合预测，不适合当限速线",
+    "title": "损失曲线后续：Altman 致谢，两家曲线叠起来看出「预训练回归」",
     "appearances": [
       {
         "date": "2026-11-23",
@@ -13581,6 +13601,11 @@
         "date": "2026-12-05",
         "anchor": "openai-perplexity-limits",
         "headline": "Jared Kaplan 公开 Anthropic 预训练损失曲线：损失适合预测，不适合当限速线"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "openai-perplexity-limits",
+        "headline": "损失曲线后续：Altman 致谢，两家曲线叠起来看出「预训练回归」"
       }
     ]
   },
@@ -15410,7 +15435,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "「OpenAI 向情报界披露 P=BQP」：只是未证实的转述",
+    "title": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网密码学的数学弱点，NIST 后量子标准不受影响",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15446,6 +15471,11 @@
         "date": "2026-12-05",
         "anchor": "rsa-rumor",
         "headline": "「OpenAI 向情报界披露 P=BQP」：只是未证实的转述"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "rsa-rumor",
+        "headline": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网密码学的数学弱点，NIST 后量子标准不受影响"
       }
     ]
   },
@@ -16240,12 +16270,17 @@
     ]
   },
   "buehler-self-evolving": {
-    "title": "Markus Buehler：会自我进化权重的四个 8B agent，从原子模拟里写出物理定律",
+    "title": "Buehler 新论文《By Their Own Making》：agent 集群在权重空间里自我分化",
     "appearances": [
       {
         "date": "2026-12-01",
         "anchor": "buehler-self-evolving",
         "headline": "Markus Buehler：会自我进化权重的四个 8B agent，从原子模拟里写出物理定律"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "buehler-self-evolving",
+        "headline": "Buehler 新论文《By Their Own Making》：agent 集群在权重空间里自我分化"
       }
     ]
   },
@@ -17140,12 +17175,17 @@
     ]
   },
   "pqc-practice": {
-    "title": "自查清单：Tailscale、SSH、Omarchy 与 Zama",
+    "title": "自查后量子就绪：一个只读的 Claude Code Skill",
     "appearances": [
       {
         "date": "2026-12-04",
         "anchor": "pqc-practice",
         "headline": "自查清单：Tailscale、SSH、Omarchy 与 Zama"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "pqc-practice",
+        "headline": "自查后量子就绪：一个只读的 Claude Code Skill"
       }
     ]
   },
@@ -17200,12 +17240,17 @@
     ]
   },
   "minimax-m4": {
-    "title": "MiniMax M4：2.74 万亿参数，称能在华为昇腾上流畅运行",
+    "title": "李博杰拆 MiniMax M4 架构：推理效率仅次于 DeepSeek V4.1 Flash",
     "appearances": [
       {
         "date": "2026-12-04",
         "anchor": "minimax-m4",
         "headline": "MiniMax M4：2.74 万亿参数，称能在华为昇腾上流畅运行"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "minimax-m4",
+        "headline": "李博杰拆 MiniMax M4 架构：推理效率仅次于 DeepSeek V4.1 Flash"
       }
     ]
   },
@@ -17425,12 +17470,17 @@
     ]
   },
   "qwen4-35b-a3b": {
-    "title": "阿里开源 Qwen4-35B-A3B：原生多模态 MoE、100 万上下文、Apache 2.0",
+    "title": "Qwen4 后续：思考 token 省 6 到 18 倍，准确率小幅下降",
     "appearances": [
       {
         "date": "2026-12-05",
         "anchor": "qwen4-35b-a3b",
         "headline": "阿里开源 Qwen4-35B-A3B：原生多模态 MoE、100 万上下文、Apache 2.0"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "qwen4-35b-a3b",
+        "headline": "Qwen4 后续：思考 token 省 6 到 18 倍，准确率小幅下降"
       }
     ]
   },
@@ -17505,12 +17555,17 @@
     ]
   },
   "anthropic-misc-1205": {
-    "title": "Values in the Wild 数据集与日本黑客松",
+    "title": "Claude 日本黑客松获奖项目",
     "appearances": [
       {
         "date": "2026-12-05",
         "anchor": "anthropic-misc-1205",
         "headline": "Values in the Wild 数据集与日本黑客松"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "anthropic-misc-1205",
+        "headline": "Claude 日本黑客松获奖项目"
       }
     ]
   },
@@ -17555,12 +17610,17 @@
     ]
   },
   "douyin-cli": {
-    "title": "抖音推出官方 CLI：agent 可投稿、回评论，还有「AI 分身」",
+    "title": "抖音官方 CLI 一天后大砍：47 个命令剩 9 个",
     "appearances": [
       {
         "date": "2026-12-05",
         "anchor": "douyin-cli",
         "headline": "抖音推出官方 CLI：agent 可投稿、回评论，还有「AI 分身」"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "douyin-cli",
+        "headline": "抖音官方 CLI 一天后大砍：47 个命令剩 9 个"
       }
     ]
   },
@@ -17585,12 +17645,17 @@
     ]
   },
   "hf-ceo-hack-comment": {
-    "title": "Hugging Face CEO：「被 AI 攻击，也用 AI 守住了」",
+    "title": "Clem Delangue：被攻击时闭源护栏挡住防守方，三家公司各握一个中国的算力",
     "appearances": [
       {
         "date": "2026-12-05",
         "anchor": "hf-ceo-hack-comment",
         "headline": "Hugging Face CEO：「被 AI 攻击，也用 AI 守住了」"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "hf-ceo-hack-comment",
+        "headline": "Clem Delangue：被攻击时闭源护栏挡住防守方，三家公司各握一个中国的算力"
       }
     ]
   },
@@ -17745,12 +17810,17 @@
     ]
   },
   "openalex-reviews": {
-    "title": "OpenAlex 上线「评审链接」：约 270 万条评审连到被评作品",
+    "title": "OpenAlex 标注「谁写的、谁审的」：人类、机构还是软件 agent",
     "appearances": [
       {
         "date": "2026-12-05",
         "anchor": "openalex-reviews",
         "headline": "OpenAlex 上线「评审链接」：约 270 万条评审连到被评作品"
+      },
+      {
+        "date": "2026-12-06",
+        "anchor": "openalex-reviews",
+        "headline": "OpenAlex 标注「谁写的、谁审的」：人类、机构还是软件 agent"
       }
     ]
   },
@@ -17781,6 +17851,266 @@
         "date": "2026-12-05",
         "anchor": "open-science-misc-1205",
         "headline": "ORCID 与维基媒体速递"
+      }
+    ]
+  },
+  "mi6-ai-hotline": {
+    "title": "英国军情六处局长呼吁中西方建立 AI 危机热线",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "mi6-ai-hotline",
+        "headline": "英国军情六处局长呼吁中西方建立 AI 危机热线"
+      }
+    ]
+  },
+  "frontier-training-cost": {
+    "title": "1e26 FLOPs 能买到什么：一次训练 1.1 亿到 1.57 亿美元，研发总账另算",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "frontier-training-cost",
+        "headline": "1e26 FLOPs 能买到什么：一次训练 1.1 亿到 1.57 亿美元，研发总账另算"
+      }
+    ]
+  },
+  "strata-qwen4-3090": {
+    "title": "一张 RTX 3090 把 Qwen4-35B-A3B 跑到近 300 token/s",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "strata-qwen4-3090",
+        "headline": "一张 RTX 3090 把 Qwen4-35B-A3B 跑到近 300 token/s"
+      }
+    ]
+  },
+  "haru-122b": {
+    "title": "Haru-122B-A10B：开源全双工实时语音模型",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "haru-122b",
+        "headline": "Haru-122B-A10B：开源全双工实时语音模型"
+      }
+    ]
+  },
+  "atlantic-cc": {
+    "title": "Atlantic-CC：斯坦福开源 17.1 万亿 token 预训练语料，用大模型而不是规则做网页筛选",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "atlantic-cc",
+        "headline": "Atlantic-CC：斯坦福开源 17.1 万亿 token 预训练语料，用大模型而不是规则做网页筛选"
+      }
+    ]
+  },
+  "phantom-self-id": {
+    "title": "「幻影迁移」：用 Claude 生成的数据微调，Qwen 四成概率自称 Claude",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "phantom-self-id",
+        "headline": "「幻影迁移」：用 Claude 生成的数据微调，Qwen 四成概率自称 Claude"
+      }
+    ]
+  },
+  "c-mopd": {
+    "title": "ICLR 满分论文 C-MOPD：在线蒸馏连 KL 散度都不需要",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "c-mopd",
+        "headline": "ICLR 满分论文 C-MOPD：在线蒸馏连 KL 散度都不需要"
+      }
+    ]
+  },
+  "vision-papers-1206": {
+    "title": "视觉与视频论文：模型「看见」了吗",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "vision-papers-1206",
+        "headline": "视觉与视频论文：模型「看见」了吗"
+      }
+    ]
+  },
+  "open-releases-1206": {
+    "title": "护栏、天气与自动驾驶：三个开放发布",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "open-releases-1206",
+        "headline": "护栏、天气与自动驾驶：三个开放发布"
+      }
+    ]
+  },
+  "vllm-from-scratch": {
+    "title": "从零写一个推理引擎：RTX 3060 上从 150 到 2143 token/s",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "vllm-from-scratch",
+        "headline": "从零写一个推理引擎：RTX 3060 上从 150 到 2143 token/s"
+      }
+    ]
+  },
+  "agent-ticketing": {
+    "title": "Harrison Chase：工单系统对 agent「出奇地有效」",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "agent-ticketing",
+        "headline": "Harrison Chase：工单系统对 agent「出奇地有效」"
+      }
+    ]
+  },
+  "factory-work-streams": {
+    "title": "Factory Work Streams：对 orchestrator 说话，让 10 到 40 个 agent 干活",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "factory-work-streams",
+        "headline": "Factory Work Streams：对 orchestrator 说话，让 10 到 40 个 agent 干活"
+      }
+    ]
+  },
+  "kuaishou-conan": {
+    "title": "快手「柯南」：排障 agent 难在基础设施，不在模型",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "kuaishou-conan",
+        "headline": "快手「柯南」：排障 agent 难在基础设施，不在模型"
+      }
+    ]
+  },
+  "anthropic-ai-native-sdlc": {
+    "title": "宝玉读 Anthropic 的 AI 原生软件生命周期",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "anthropic-ai-native-sdlc",
+        "headline": "宝玉读 Anthropic 的 AI 原生软件生命周期"
+      }
+    ]
+  },
+  "codex-skill-evals": {
+    "title": "OpenAI 工程师复盘：怎么给一条 Codex Skill 做评测",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "codex-skill-evals",
+        "headline": "OpenAI 工程师复盘：怎么给一条 Codex Skill 做评测"
+      }
+    ]
+  },
+  "dev-tools-1206": {
+    "title": "工具零讯：Devin /cloud-setup、Claude Code 自动模式、Codex 操控 iPhone",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "dev-tools-1206",
+        "headline": "工具零讯：Devin /cloud-setup、Claude Code 自动模式、Codex 操控 iPhone"
+      }
+    ]
+  },
+  "agent-views-1206": {
+    "title": "观点：agent 架构的单线程之争与系统人的思维定式",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "agent-views-1206",
+        "headline": "观点：agent 架构的单线程之争与系统人的思维定式"
+      }
+    ]
+  },
+  "felix-ai-editor": {
+    "title": "Anthropic 的 Felix Rieseberg：把 AI 当编辑，不当代笔",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "felix-ai-editor",
+        "headline": "Anthropic 的 Felix Rieseberg：把 AI 当编辑，不当代笔"
+      }
+    ]
+  },
+  "ai-writing-shaming": {
+    "title": "「反 AI 羞辱」与检测器误判",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "ai-writing-shaming",
+        "headline": "「反 AI 羞辱」与检测器误判"
+      }
+    ]
+  },
+  "openrouter-old-models": {
+    "title": "复现旧论文更难了：OpenRouter 的「GPT-4」实际路由到新模型",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "openrouter-old-models",
+        "headline": "复现旧论文更难了：OpenRouter 的「GPT-4」实际路由到新模型"
+      }
+    ]
+  },
+  "intellectual-debt": {
+    "title": "智力债：AI 让人只问「好不好使」",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "intellectual-debt",
+        "headline": "智力债：AI 让人只问「好不好使」"
+      }
+    ]
+  },
+  "meta-twin-whatsapp": {
+    "title": "Meta 限 Twin 30 天内在全球大部分地区撤出 WhatsApp",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "meta-twin-whatsapp",
+        "headline": "Meta 限 Twin 30 天内在全球大部分地区撤出 WhatsApp"
+      }
+    ]
+  },
+  "muse-charm": {
+    "title": "Meta 的 Muse Charm：Mollick 说是第一款「懂新工作方式」的设备",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "muse-charm",
+        "headline": "Meta 的 Muse Charm：Mollick 说是第一款「懂新工作方式」的设备"
+      }
+    ]
+  },
+  "make-me-a-million": {
+    "title": "Make Me a Million-Bench：给 agent 1.5 万美元真钱创业",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "make-me-a-million",
+        "headline": "Make Me a Million-Bench：给 agent 1.5 万美元真钱创业"
+      }
+    ]
+  },
+  "industry-views-1206": {
+    "title": "零讯：YouTube 停付「低质 AI 音乐」版税；软件走向娱乐；简中技术帖为何变少",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "industry-views-1206",
+        "headline": "零讯：YouTube 停付「低质 AI 音乐」版税；软件走向娱乐；简中技术帖为何变少"
+      }
+    ]
+  },
+  "wikimedia-1206": {
+    "title": "维基媒体速递：语言大使招募、课堂里的维基百科与非洲女性",
+    "appearances": [
+      {
+        "date": "2026-12-06",
+        "anchor": "wikimedia-1206",
+        "headline": "维基媒体速递：语言大使招募、课堂里的维基百科与非洲女性"
       }
     ]
   }
