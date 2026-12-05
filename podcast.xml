@@ -26,6 +26,33 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 6 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-06.html</link>
+      <description>今天聊：OpenAI 与 Anthropic 联合披露密码学弱点；前沿模型一次训练到底花多少钱；工单系统为什么适合管 agent；千问四省下大量思考 token。评论环节聊安全护栏挡住防守方、AI 当编辑不当代笔，以及 OpenAlex 给论文标出 AI 作者。
+
+章节：
+0:01 开场与头条预告
+1:11 快讯
+3:19 重点一：两家实验室的密码学声明
+6:27 重点二：一次训练一亿多美元？
+9:17 重点三：工单系统管 agent
+12:24 重点四：千问四省下的思考 token
+14:49 评论一：护栏挡住了防守方
+16:29 评论二：AI 当编辑，不当代笔
+18:25 评论三：论文作者标上 AI
+19:55 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-06.html</description>
+      <itunes:summary>今天聊：OpenAI 与 Anthropic 联合披露密码学弱点；前沿模型一次训练到底花多少钱；工单系统为什么适合管 agent；千问四省下大量思考 token。评论环节聊安全护栏挡住防守方、AI 当编辑不当代笔，以及 OpenAlex 给论文标出 AI 作者。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-06.mp3" length="9719468" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 06:48:40 +0800</pubDate>
+      <itunes:duration>00:20:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 5 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-05.html</link>
       <description>今天聊：阿里开源千问四的第一个小模型；Anthropic 公开预训练损失曲线，反对拿损失当限速线；阿里云服务端给 AI 助手下指令；OpenAlex 把两百七十万条评审连上论文；评论环节聊删文档、AI 批量挖洞和人人创作没人看。
@@ -1218,7 +1245,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sat, 05 Dec 2026 06:50:55 +0800</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 06:50:51 +0800</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:48:47 +0800</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 06:48:40 +0800</pubDate>
   </channel>
 </rss>
