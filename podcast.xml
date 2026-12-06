@@ -26,6 +26,33 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 7 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-07.html</link>
+      <description>今天聊：AI 找到的密码学弱点到底多严重；循环适配器在千问四上复现失败；Opus 五点五悄悄改合同条款；工单系统怎么管 agent。评论环节聊数学发现的速度、美中算力差十倍，以及两百美元的订阅到底值多少。
+
+章节：
+0:01 开场与头条预告
+1:04 快讯
+5:28 重点一：密码学弱点的第二天
+8:33 重点二：循环适配器复现失败
+11:06 重点三：Opus 五点五悄悄改条款
+12:59 重点四：工单系统后续
+14:47 评论一：数学发现的速度
+16:24 评论二：美中算力差十倍
+17:59 评论三：两百美元值一百万吗
+19:38 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-07.html</description>
+      <itunes:summary>今天聊：AI 找到的密码学弱点到底多严重；循环适配器在千问四上复现失败；Opus 五点五悄悄改合同条款；工单系统怎么管 agent。评论环节聊数学发现的速度、美中算力差十倍，以及两百美元的订阅到底值多少。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-07.mp3" length="9582572" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:48:20 +0800</pubDate>
+      <itunes:duration>00:19:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 6 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-06.html</link>
       <description>今天聊：OpenAI 与 Anthropic 联合披露密码学弱点；前沿模型一次训练到底花多少钱；工单系统为什么适合管 agent；千问四省下大量思考 token。评论环节聊安全护栏挡住防守方、AI 当编辑不当代笔，以及 OpenAlex 给论文标出 AI 作者。
@@ -1245,7 +1272,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sun, 06 Dec 2026 06:48:47 +0800</lastBuildDate>
-    <pubDate>Sun, 06 Dec 2026 06:48:40 +0800</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:48:26 +0800</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 06:48:20 +0800</pubDate>
   </channel>
 </rss>
