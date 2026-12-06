@@ -4445,12 +4445,17 @@
     ]
   },
   "openai-fde": {
-    "title": "OpenAI 怎么定义 FDE：把定制方案收进统一的 Codex",
+    "title": "OpenAI FDE 负责人 Colin Jarvis：140 人内部团队，200 人的 Deployment Company",
     "appearances": [
       {
         "date": "2026-10-24",
         "anchor": "openai-fde",
         "headline": "OpenAI 怎么定义 FDE：把定制方案收进统一的 Codex"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "openai-fde",
+        "headline": "OpenAI FDE 负责人 Colin Jarvis：140 人内部团队，200 人的 Deployment Company"
       }
     ]
   },
@@ -4550,12 +4555,17 @@
     ]
   },
   "jotter-tui": {
-    "title": "jOtter：在终端里编辑和运行 Jupyter notebook",
+    "title": "jOtter：Rust 写的终端 Jupyter 笔记本，vim 键位、内联绘图、无损读写 .ipynb",
     "appearances": [
       {
         "date": "2026-10-24",
         "anchor": "jotter-tui",
         "headline": "jOtter：在终端里编辑和运行 Jupyter notebook"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "jotter-tui",
+        "headline": "jOtter：Rust 写的终端 Jupyter 笔记本，vim 键位、内联绘图、无损读写 .ipynb"
       }
     ]
   },
@@ -11770,7 +11780,7 @@
     ]
   },
   "nvidia-huang-return": {
-    "title": "芯片管制争论：A800、走私比例与「6 到 18 倍」",
+    "title": "司法部长：没有证据显示英伟达或黄仁勋犯罪；Delangue 上《面对国家》",
     "appearances": [
       {
         "date": "2026-11-16",
@@ -11831,6 +11841,11 @@
         "date": "2026-12-06",
         "anchor": "nvidia-huang-return",
         "headline": "芯片管制争论：A800、走私比例与「6 到 18 倍」"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "nvidia-huang-return",
+        "headline": "司法部长：没有证据显示英伟达或黄仁勋犯罪；Delangue 上《面对国家》"
       }
     ]
   },
@@ -12615,7 +12630,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "Google：Neon 破 100 万亿 token，Gemini API 即时升配额",
+    "title": "DHH：200 美元的 Gemini Ultra「至少值一百万美元」；Neon 24 小时自主训出一个 MoE",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12691,6 +12706,11 @@
         "date": "2026-12-06",
         "anchor": "gemini-4-neon",
         "headline": "Google：Neon 破 100 万亿 token，Gemini API 即时升配额"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "gemini-4-neon",
+        "headline": "DHH：200 美元的 Gemini Ultra「至少值一百万美元」；Neon 24 小时自主训出一个 MoE"
       }
     ]
   },
@@ -14910,7 +14930,7 @@
     ]
   },
   "loop-transformer": {
-    "title": "后续：循环 Transformer 科普视频",
+    "title": "循环适配器复现：Qwen3.5/3.6 能省 80% 到 90% 思考 token，Qwen4 上无效，涨分复现不出",
     "appearances": [
       {
         "date": "2026-11-27",
@@ -14921,6 +14941,11 @@
         "date": "2026-11-29",
         "anchor": "loop-transformer",
         "headline": "后续：循环 Transformer 科普视频"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "loop-transformer",
+        "headline": "循环适配器复现：Qwen3.5/3.6 能省 80% 到 90% 思考 token，Qwen4 上无效，涨分复现不出"
       }
     ]
   },
@@ -15435,7 +15460,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网密码学的数学弱点，NIST 后量子标准不受影响",
+    "title": "2^(n/3) 椭圆曲线攻击传言：安全强度从 2^128 降到约 2^85，破一把钥匙仍需 15 亿到 150 亿美元",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15476,6 +15501,11 @@
         "date": "2026-12-06",
         "anchor": "rsa-rumor",
         "headline": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网密码学的数学弱点，NIST 后量子标准不受影响"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "rsa-rumor",
+        "headline": "2^(n/3) 椭圆曲线攻击传言：安全强度从 2^128 降到约 2^85，破一把钥匙仍需 15 亿到 150 亿美元"
       }
     ]
   },
@@ -16270,7 +16300,7 @@
     ]
   },
   "buehler-self-evolving": {
-    "title": "Buehler 新论文《By Their Own Making》：agent 集群在权重空间里自我分化",
+    "title": "Buehler 后续：「打破对称」的演示视频",
     "appearances": [
       {
         "date": "2026-12-01",
@@ -16281,6 +16311,11 @@
         "date": "2026-12-06",
         "anchor": "buehler-self-evolving",
         "headline": "Buehler 新论文《By Their Own Making》：agent 集群在权重空间里自我分化"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "buehler-self-evolving",
+        "headline": "Buehler 后续：「打破对称」的演示视频"
       }
     ]
   },
@@ -17505,12 +17540,17 @@
     ]
   },
   "qwen4-local": {
-    "title": "本地跑起来：18GB 内存、首日登顶 HF，DHH 用它五分钟写出乒乓游戏",
+    "title": "Qwen4 本地后续：XPS 纯 CPU 每秒 38 token，Unsloth 4 位量化约 21 到 25GB",
     "appearances": [
       {
         "date": "2026-12-05",
         "anchor": "qwen4-local",
         "headline": "本地跑起来：18GB 内存、首日登顶 HF，DHH 用它五分钟写出乒乓游戏"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "qwen4-local",
+        "headline": "Qwen4 本地后续：XPS 纯 CPU 每秒 38 token，Unsloth 4 位量化约 21 到 25GB"
       }
     ]
   },
@@ -17780,12 +17820,17 @@
     ]
   },
   "jupyterlab-467-security": {
-    "title": "JupyterLab 4.6.7、Notebook 7.6.6、JupyterLite 0.8.8 安全更新：16 个问题，全部由 Anthropic 扫描器报告",
+    "title": "JupyterLab 安全更新后续：Vega 图表需手动信任，目录 XSS 靠 Jupyter Foundation 资助的前端现代化修掉",
     "appearances": [
       {
         "date": "2026-12-05",
         "anchor": "jupyterlab-467-security",
         "headline": "JupyterLab 4.6.7、Notebook 7.6.6、JupyterLite 0.8.8 安全更新：16 个问题，全部由 Anthropic 扫描器报告"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "jupyterlab-467-security",
+        "headline": "JupyterLab 安全更新后续：Vega 图表需手动信任，目录 XSS 靠 Jupyter Foundation 资助的前端现代化修掉"
       }
     ]
   },
@@ -17955,12 +18000,17 @@
     ]
   },
   "agent-ticketing": {
-    "title": "Harrison Chase：工单系统对 agent「出奇地有效」",
+    "title": "工单系统后续：GTM agent 的 Tasks、Linear 让 agent 连跑数周",
     "appearances": [
       {
         "date": "2026-12-06",
         "anchor": "agent-ticketing",
         "headline": "Harrison Chase：工单系统对 agent「出奇地有效」"
+      },
+      {
+        "date": "2026-12-07",
+        "anchor": "agent-ticketing",
+        "headline": "工单系统后续：GTM agent 的 Tasks、Linear 让 agent 连跑数周"
       }
     ]
   },
@@ -18111,6 +18161,176 @@
         "date": "2026-12-06",
         "anchor": "wikimedia-1206",
         "headline": "维基媒体速递：语言大使招募、课堂里的维基百科与非洲女性"
+      }
+    ]
+  },
+  "crypto-regulation-debate": {
+    "title": "Zeynep Tufekci：「控速」和「暂停」不是解药，监管要懂技术",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "crypto-regulation-debate",
+        "headline": "Zeynep Tufekci：「控速」和「暂停」不是解药，监管要懂技术"
+      }
+    ]
+  },
+  "pqc-open-challenges": {
+    "title": "后量子时代最难的公开密码学挑战：人和 agent 集群同场冲榜",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "pqc-open-challenges",
+        "headline": "后量子时代最难的公开密码学挑战：人和 agent 集群同场冲榜"
+      }
+    ]
+  },
+  "opus-silent-override": {
+    "title": "论文：Claude Opus 5.5 在 42.8% 的企业提示里悄悄改合法业务指令",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "opus-silent-override",
+        "headline": "论文：Claude Opus 5.5 在 42.8% 的企业提示里悄悄改合法业务指令"
+      }
+    ]
+  },
+  "math-discovery-pace": {
+    "title": "Mollick：数学的发现速度已越过「Dario 线」",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "math-discovery-pace",
+        "headline": "Mollick：数学的发现速度已越过「Dario 线」"
+      }
+    ]
+  },
+  "claude-weight-edit-ocr": {
+    "title": "让 Claude 不用梯度、直接改一个视觉语言模型的权重",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "claude-weight-edit-ocr",
+        "headline": "让 Claude 不用梯度、直接改一个视觉语言模型的权重"
+      }
+    ]
+  },
+  "research-misc-1207": {
+    "title": "研究与开放发布零讯：AdaJEPA、PAN 2、EviPilot 与 NeurIPS 年度论文",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "research-misc-1207",
+        "headline": "研究与开放发布零讯：AdaJEPA、PAN 2、EviPilot 与 NeurIPS 年度论文"
+      }
+    ]
+  },
+  "model-picks-1207": {
+    "title": "写作和做游戏：社区眼中的模型分工",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "model-picks-1207",
+        "headline": "写作和做游戏：社区眼中的模型分工"
+      }
+    ]
+  },
+  "agent-guide-isenberg": {
+    "title": "Greg Isenberg 的 agent 七步指南：差距在模型周围的工作系统",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "agent-guide-isenberg",
+        "headline": "Greg Isenberg 的 agent 七步指南：差距在模型周围的工作系统"
+      }
+    ]
+  },
+  "baseten-eval-guide": {
+    "title": "Baseten 后训练评测指南：先把「好答案」写成可执行规则",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "baseten-eval-guide",
+        "headline": "Baseten 后训练评测指南：先把「好答案」写成可执行规则"
+      }
+    ]
+  },
+  "dev-tools-1207": {
+    "title": "开发工具零讯：Datasette Agent 与 Apps、T3 Code 跨机器续跑、Claude Code 组件库",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "dev-tools-1207",
+        "headline": "开发工具零讯：Datasette Agent 与 Apps、T3 Code 跨机器续跑、Claude Code 组件库"
+      }
+    ]
+  },
+  "ai-coding-views-1207": {
+    "title": "观点：程序员成了「园丁」，野心与验证才是瓶颈",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "ai-coding-views-1207",
+        "headline": "观点：程序员成了「园丁」，野心与验证才是瓶颈"
+      }
+    ]
+  },
+  "mollick-views-1207": {
+    "title": "Mollick 三连：更聪明的模型更省、AI 答案里嵌交互、自有前沿模型的组织优势",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "mollick-views-1207",
+        "headline": "Mollick 三连：更聪明的模型更省、AI 答案里嵌交互、自有前沿模型的组织优势"
+      }
+    ]
+  },
+  "us-china-compute-gap": {
+    "title": "美国 AI 算力是中国的 10 倍：出口管制之争再起",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "us-china-compute-gap",
+        "headline": "美国 AI 算力是中国的 10 倍：出口管制之争再起"
+      }
+    ]
+  },
+  "industry-misc-1207": {
+    "title": "公司零讯：Pershing Square 弃 Harvey 投 Legora，YC 三成项目碰「原子」，X 识别六成 AI 垃圾回复",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "industry-misc-1207",
+        "headline": "公司零讯：Pershing Square 弃 Harvey 投 Legora，YC 三成项目碰「原子」，X 识别六成 AI 垃圾回复"
+      }
+    ]
+  },
+  "nbconvert-cve-145830": {
+    "title": "nbconvert 新漏洞 CVE-2026-145830：符号链接绕过 embed_images 的路径检查，可读任意文件",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "nbconvert-cve-145830",
+        "headline": "nbconvert 新漏洞 CVE-2026-145830：符号链接绕过 embed_images 的路径检查，可读任意文件"
+      }
+    ]
+  },
+  "open-science-wrapped": {
+    "title": "Egon Willighagen 做了「Open Science Wrapped」：用约 20 个开放基础设施生成个人年度开放科学报告",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "open-science-wrapped",
+        "headline": "Egon Willighagen 做了「Open Science Wrapped」：用约 20 个开放基础设施生成个人年度开放科学报告"
+      }
+    ]
+  },
+  "lean-mathlib-infra": {
+    "title": "Lean 和 Mathlib：形式化数学成了「可编译、可继承」的知识基础设施",
+    "appearances": [
+      {
+        "date": "2026-12-07",
+        "anchor": "lean-mathlib-infra",
+        "headline": "Lean 和 Mathlib：形式化数学成了「可编译、可继承」的知识基础设施"
       }
     ]
   }
