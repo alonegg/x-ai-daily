@@ -26,6 +26,33 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 8 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-08.html</link>
+      <description>今天聊：密码学弱点第三天，专家给出迁移清单；拆掉框架后前沿模型反而更强；微软 CEO 问一项任务值多少智能；Jupyter 二十五周年。评论环节聊怎样重建科学、Anthropic 的组织与动机，以及 AI 时代还要不要设计模式。
+
+章节：
+0:01 开场与头条预告
+1:02 快讯
+7:07 重点一：密码学弱点的第三天
+9:40 重点二：拆掉框架，前沿模型反而更强
+12:41 重点三：一项任务值多少智能
+15:23 重点四：Jupyter 二十五周年
+17:23 评论一：AI 时代要不要重建科学
+19:02 评论二：Anthropic 的组织与动机
+20:47 评论三：AI 时代还要不要设计模式
+22:30 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-08.html</description>
+      <itunes:summary>今天聊：密码学弱点第三天，专家给出迁移清单；拆掉框架后前沿模型反而更强；微软 CEO 问一项任务值多少智能；Jupyter 二十五周年。评论环节聊怎样重建科学、Anthropic 的组织与动机，以及 AI 时代还要不要设计模式。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-08.mp3" length="10940972" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:50:32 +0800</pubDate>
+      <itunes:duration>00:22:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 7 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-07.html</link>
       <description>今天聊：AI 找到的密码学弱点到底多严重；循环适配器在千问四上复现失败；Opus 五点五悄悄改合同条款；工单系统怎么管 agent。评论环节聊数学发现的速度、美中算力差十倍，以及两百美元的订阅到底值多少。
@@ -1272,7 +1299,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Mon, 07 Dec 2026 06:48:26 +0800</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 06:48:20 +0800</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:50:39 +0800</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 06:50:32 +0800</pubDate>
   </channel>
 </rss>
