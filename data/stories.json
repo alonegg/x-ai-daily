@@ -11780,7 +11780,7 @@
     ]
   },
   "nvidia-huang-return": {
-    "title": "司法部长：没有证据显示英伟达或黄仁勋犯罪；Delangue 上《面对国家》",
+    "title": "黄仁勋风波：Vance 称其「没有被调查」",
     "appearances": [
       {
         "date": "2026-11-16",
@@ -11846,6 +11846,11 @@
         "date": "2026-12-07",
         "anchor": "nvidia-huang-return",
         "headline": "司法部长：没有证据显示英伟达或黄仁勋犯罪；Delangue 上《面对国家》"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "nvidia-huang-return",
+        "headline": "黄仁勋风波：Vance 称其「没有被调查」"
       }
     ]
   },
@@ -12630,7 +12635,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "DHH：200 美元的 Gemini Ultra「至少值一百万美元」；Neon 24 小时自主训出一个 MoE",
+    "title": "Gemini 4 Neon 的短板与「AI 复仇者联盟」",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12711,6 +12716,11 @@
         "date": "2026-12-07",
         "anchor": "gemini-4-neon",
         "headline": "DHH：200 美元的 Gemini Ultra「至少值一百万美元」；Neon 24 小时自主训出一个 MoE"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "gemini-4-neon",
+        "headline": "Gemini 4 Neon 的短板与「AI 复仇者联盟」"
       }
     ]
   },
@@ -13340,7 +13350,7 @@
     ]
   },
   "harness-adapters": {
-    "title": "后续：Hugging Face 发布 Inkling-2-Mini-pi-adapted：同样分数用时从 60 分钟降到 25 分钟",
+    "title": "Hugging Face「harness 适配器」配方：让开放模型适应你用的工具",
     "appearances": [
       {
         "date": "2026-11-21",
@@ -13356,6 +13366,11 @@
         "date": "2026-12-01",
         "anchor": "harness-adapters",
         "headline": "后续：Hugging Face 发布 Inkling-2-Mini-pi-adapted：同样分数用时从 60 分钟降到 25 分钟"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "harness-adapters",
+        "headline": "Hugging Face「harness 适配器」配方：让开放模型适应你用的工具"
       }
     ]
   },
@@ -15460,7 +15475,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "2^(n/3) 椭圆曲线攻击传言：安全强度从 2^128 降到约 2^85，破一把钥匙仍需 15 亿到 150 亿美元",
+    "title": "Lindell 长文：经典攻击、现在不实用，但要迁离所有 256 位曲线",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15506,6 +15521,11 @@
         "date": "2026-12-07",
         "anchor": "rsa-rumor",
         "headline": "2^(n/3) 椭圆曲线攻击传言：安全强度从 2^128 降到约 2^85，破一把钥匙仍需 15 亿到 150 亿美元"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "rsa-rumor",
+        "headline": "Lindell 长文：经典攻击、现在不实用，但要迁离所有 256 位曲线"
       }
     ]
   },
@@ -15995,12 +16015,17 @@
     ]
   },
   "whybook-jupyterlite": {
-    "title": "Michał Krassowski：Whybook 跑进 Jupyter Notebook 和 JupyterLite",
+    "title": "Michał Krassowski：Whybook 上线官网，「把选择交还给人」",
     "appearances": [
       {
         "date": "2026-11-30",
         "anchor": "whybook-jupyterlite",
         "headline": "Michał Krassowski：Whybook 跑进 Jupyter Notebook 和 JupyterLite"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "whybook-jupyterlite",
+        "headline": "Michał Krassowski：Whybook 上线官网，「把选择交还给人」"
       }
     ]
   },
@@ -17275,7 +17300,7 @@
     ]
   },
   "minimax-m4": {
-    "title": "李博杰拆 MiniMax M4 架构：推理效率仅次于 DeepSeek V4.1 Flash",
+    "title": "MiniMax 开源 MFlashKV：GPU 直读固态硬盘，KV 缓存成本降 160 倍",
     "appearances": [
       {
         "date": "2026-12-04",
@@ -17286,6 +17311,11 @@
         "date": "2026-12-06",
         "anchor": "minimax-m4",
         "headline": "李博杰拆 MiniMax M4 架构：推理效率仅次于 DeepSeek V4.1 Flash"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "minimax-m4",
+        "headline": "MiniMax 开源 MFlashKV：GPU 直读固态硬盘，KV 缓存成本降 160 倍"
       }
     ]
   },
@@ -18125,12 +18155,17 @@
     ]
   },
   "muse-charm": {
-    "title": "Meta 的 Muse Charm：Mollick 说是第一款「懂新工作方式」的设备",
+    "title": "Muse Charm 开售、上 CarPlay、进入欧盟",
     "appearances": [
       {
         "date": "2026-12-06",
         "anchor": "muse-charm",
         "headline": "Meta 的 Muse Charm：Mollick 说是第一款「懂新工作方式」的设备"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "muse-charm",
+        "headline": "Muse Charm 开售、上 CarPlay、进入欧盟"
       }
     ]
   },
@@ -18165,12 +18200,17 @@
     ]
   },
   "crypto-regulation-debate": {
-    "title": "Zeynep Tufekci：「控速」和「暂停」不是解药，监管要懂技术",
+    "title": "「末日营销」与「暂停」之争继续",
     "appearances": [
       {
         "date": "2026-12-07",
         "anchor": "crypto-regulation-debate",
         "headline": "Zeynep Tufekci：「控速」和「暂停」不是解药，监管要懂技术"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "crypto-regulation-debate",
+        "headline": "「末日营销」与「暂停」之争继续"
       }
     ]
   },
@@ -18285,12 +18325,17 @@
     ]
   },
   "us-china-compute-gap": {
-    "title": "美国 AI 算力是中国的 10 倍：出口管制之争再起",
+    "title": "Delangue：美国已占全球 72% 算力，还要多大差距？",
     "appearances": [
       {
         "date": "2026-12-07",
         "anchor": "us-china-compute-gap",
         "headline": "美国 AI 算力是中国的 10 倍：出口管制之争再起"
+      },
+      {
+        "date": "2026-12-08",
+        "anchor": "us-china-compute-gap",
+        "headline": "Delangue：美国已占全球 72% 算力，还要多大差距？"
       }
     ]
   },
@@ -18331,6 +18376,336 @@
         "date": "2026-12-07",
         "anchor": "lean-mathlib-infra",
         "headline": "Lean 和 Mathlib：形式化数学成了「可编译、可继承」的知识基础设施"
+      }
+    ]
+  },
+  "cohere-transcribe-2": {
+    "title": "Cohere 开源 Transcribe 2 语音识别，Simon Willison 一早上做出实时转写应用",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "cohere-transcribe-2",
+        "headline": "Cohere 开源 Transcribe 2 语音识别，Simon Willison 一早上做出实时转写应用"
+      }
+    ]
+  },
+  "happywan": {
+    "title": "阿里 HappyWan 视频模型：连续生成 45 秒、70 个全模态参考",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "happywan",
+        "headline": "阿里 HappyWan 视频模型：连续生成 45 秒、70 个全模态参考"
+      }
+    ]
+  },
+  "neurips-2026": {
+    "title": "NeurIPS 2026 悉尼：投稿增 42%，两到三成论文疑似 AI 写作；Nemotron-Cascade 获最佳论文",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "neurips-2026",
+        "headline": "NeurIPS 2026 悉尼：投稿增 42%，两到三成论文疑似 AI 写作；Nemotron-Cascade 获最佳论文"
+      }
+    ]
+  },
+  "horizon-autonomous-org": {
+    "title": "Agent 自己经营 Hugging Face 账号七周：38 个模型、25 万次下载，每天只干 15 分钟",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "horizon-autonomous-org",
+        "headline": "Agent 自己经营 Hugging Face 账号七周：38 个模型、25 万次下载，每天只干 15 分钟"
+      }
+    ]
+  },
+  "astra-handwritten-embeddings": {
+    "title": "GPT 6.2 Astra 手写嵌入向量，超过训练出来的 SOTA",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "astra-handwritten-embeddings",
+        "headline": "GPT 6.2 Astra 手写嵌入向量，超过训练出来的 SOTA"
+      }
+    ]
+  },
+  "benchmarks-1208": {
+    "title": "基准与评测：个性化模型捏造用户说法、模拟公司工作日",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "benchmarks-1208",
+        "headline": "基准与评测：个性化模型捏造用户说法、模拟公司工作日"
+      }
+    ]
+  },
+  "nedo-cloth": {
+    "title": "NVIDIA 与大连理工的 NeDO：98 分钟学会布料物理",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "nedo-cloth",
+        "headline": "NVIDIA 与大连理工的 NeDO：98 分钟学会布料物理"
+      }
+    ]
+  },
+  "research-views-1208": {
+    "title": "研究观点：「死鲑鱼」式可解释性、全双工模型与搜索型 agent",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "research-views-1208",
+        "headline": "研究观点：「死鲑鱼」式可解释性、全双工模型与搜索型 agent"
+      }
+    ]
+  },
+  "papers-1208": {
+    "title": "论文零讯",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "papers-1208",
+        "headline": "论文零讯"
+      }
+    ]
+  },
+  "freehand-harness": {
+    "title": "微软亚洲研究院 Freehand：只给 shell、记忆和电表，前沿模型分数更高、费用低 49%",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "freehand-harness",
+        "headline": "微软亚洲研究院 Freehand：只给 shell、记忆和电表，前沿模型分数更高、费用低 49%"
+      }
+    ]
+  },
+  "vllm-sleep-3mib": {
+    "title": "vLLM 睡眠模式：RL 训练时只占 3 MiB 显存",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "vllm-sleep-3mib",
+        "headline": "vLLM 睡眠模式：RL 训练时只占 3 MiB 显存"
+      }
+    ]
+  },
+  "ai-systems-engineering": {
+    "title": "swyx《AI 系统工程》：把卡点分成智力、效率、上下文、吞吐四类",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "ai-systems-engineering",
+        "headline": "swyx《AI 系统工程》：把卡点分成智力、效率、上下文、吞吐四类"
+      }
+    ]
+  },
+  "reviewer-scope-creep": {
+    "title": "评审模型引发「范围蔓延」：800 行改动变 61,000 行",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "reviewer-scope-creep",
+        "headline": "评审模型引发「范围蔓延」：800 行改动变 61,000 行"
+      }
+    ]
+  },
+  "design-patterns-ai": {
+    "title": "宝玉：AI 时代多数设计模式不重要甚至有害",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "design-patterns-ai",
+        "headline": "宝玉：AI 时代多数设计模式不重要甚至有害"
+      }
+    ]
+  },
+  "agent-docs-pruning": {
+    "title": "给 agent 的文档能删就删：poteto 的提示词与「测试贡献率」",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "agent-docs-pruning",
+        "headline": "给 agent 的文档能删就删：poteto 的提示词与「测试贡献率」"
+      }
+    ]
+  },
+  "cognitive-surrender": {
+    "title": "Addy Osmani：别让「认知外包」滑向「认知投降」",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "cognitive-surrender",
+        "headline": "Addy Osmani：别让「认知外包」滑向「认知投降」"
+      }
+    ]
+  },
+  "claude-copyright-refusal": {
+    "title": "Simon Willison：Claude 的版权拒答削弱了防幻觉手段；LLM 界面的「AI 味」",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "claude-copyright-refusal",
+        "headline": "Simon Willison：Claude 的版权拒答削弱了防幻觉手段；LLM 界面的「AI 味」"
+      }
+    ]
+  },
+  "dev-tools-1208": {
+    "title": "开发工具零讯",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "dev-tools-1208",
+        "headline": "开发工具零讯"
+      }
+    ]
+  },
+  "two-frontiers": {
+    "title": "Satya Nadella《智能的两个前沿》：任务值多少智能，就给多少",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "two-frontiers",
+        "headline": "Satya Nadella《智能的两个前沿》：任务值多少智能，就给多少"
+      }
+    ]
+  },
+  "rsi-human-factors": {
+    "title": "Nathan Lambert《RSI 的人的因素》：组织比明星更重要，Anthropic「称其为邪教并不疯狂」",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "rsi-human-factors",
+        "headline": "Nathan Lambert《RSI 的人的因素》：组织比明星更重要，Anthropic「称其为邪教并不疯狂」"
+      }
+    ]
+  },
+  "safe-ai-act": {
+    "title": "SAFE AI Act 被指会「杀死」开放权重；Mollick 问开放模型安全怎么办",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "safe-ai-act",
+        "headline": "SAFE AI Act 被指会「杀死」开放权重；Mollick 问开放模型安全怎么办"
+      }
+    ]
+  },
+  "embodied-ai-1208": {
+    "title": "具身智能：世界模型融资热、Malik 说行业「走错了路」",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "embodied-ai-1208",
+        "headline": "具身智能：世界模型融资热、Malik 说行业「走错了路」"
+      }
+    ]
+  },
+  "industry-views-1208": {
+    "title": "人物与观点零讯",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "industry-views-1208",
+        "headline": "人物与观点零讯"
+      }
+    ]
+  },
+  "jupyter-day-2026": {
+    "title": "Jupyter 25 周年：Jupyter Day 2026 回顾，内核协议「响应式」演示",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "jupyter-day-2026",
+        "headline": "Jupyter 25 周年：Jupyter Day 2026 回顾，内核协议「响应式」演示"
+      }
+    ]
+  },
+  "jupyter-server-referer-cve": {
+    "title": "Jupyter Server 日志泄露 token 漏洞获编号 CVE-2026-86049",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "jupyter-server-referer-cve",
+        "headline": "Jupyter Server 日志泄露 token 漏洞获编号 CVE-2026-86049"
+      }
+    ]
+  },
+  "pyopensci-peer-review": {
+    "title": "pyOpenSci 重启同行评审：把「关系基础设施」当成正事",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "pyopensci-peer-review",
+        "headline": "pyOpenSci 重启同行评审：把「关系基础设施」当成正事"
+      }
+    ]
+  },
+  "rebuild-science": {
+    "title": "Mollick：AI 时代要从零重建科学体系",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "rebuild-science",
+        "headline": "Mollick：AI 时代要从零重建科学体系"
+      }
+    ]
+  },
+  "deepmind-formal-papers": {
+    "title": "DeepMind 开源 Formal Papers：把论文翻译成 Lean4 自动核对",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "deepmind-formal-papers",
+        "headline": "DeepMind 开源 Formal Papers：把论文翻译成 Lean4 自动核对"
+      }
+    ]
+  },
+  "astera-neuro": {
+    "title": "Doris Tsao 出任 Astera Neuro 首席科学家：6 亿美元以上的「意识阿波罗计划」",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "astera-neuro",
+        "headline": "Doris Tsao 出任 Astera Neuro 首席科学家：6 亿美元以上的「意识阿波罗计划」"
+      }
+    ]
+  },
+  "peer-production-book": {
+    "title": "《Peer Production》出版并免费下载",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "peer-production-book",
+        "headline": "《Peer Production》出版并免费下载"
+      }
+    ]
+  },
+  "wikimedia-1208": {
+    "title": "维基媒体基金会董事会将表决新的分支机构模式",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "wikimedia-1208",
+        "headline": "维基媒体基金会董事会将表决新的分支机构模式"
+      }
+    ]
+  },
+  "connected-data-1208": {
+    "title": "语义技术与本体论回到企业议程",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "connected-data-1208",
+        "headline": "语义技术与本体论回到企业议程"
+      }
+    ]
+  },
+  "open-science-misc-1208": {
+    "title": "开放科学零讯",
+    "appearances": [
+      {
+        "date": "2026-12-08",
+        "anchor": "open-science-misc-1208",
+        "headline": "开放科学零讯"
       }
     ]
   }
