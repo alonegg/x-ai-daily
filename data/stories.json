@@ -11780,7 +11780,7 @@
     ]
   },
   "nvidia-huang-return": {
-    "title": "黄仁勋风波：Vance 称其「没有被调查」",
+    "title": "Delangue：几个月后并入英伟达，反对把 AI 说成「战争」",
     "appearances": [
       {
         "date": "2026-11-16",
@@ -11851,6 +11851,11 @@
         "date": "2026-12-08",
         "anchor": "nvidia-huang-return",
         "headline": "黄仁勋风波：Vance 称其「没有被调查」"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "nvidia-huang-return",
+        "headline": "Delangue：几个月后并入英伟达，反对把 AI 说成「战争」"
       }
     ]
   },
@@ -12635,7 +12640,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "Gemini 4 Neon 的短板与「AI 复仇者联盟」",
+    "title": "编程工具格局：Antigravity 在 T3 Code 里超过 Codex，Neon 继续收获好评与抱怨",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12721,6 +12726,11 @@
         "date": "2026-12-08",
         "anchor": "gemini-4-neon",
         "headline": "Gemini 4 Neon 的短板与「AI 复仇者联盟」"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "gemini-4-neon",
+        "headline": "编程工具格局：Antigravity 在 T3 Code 里超过 Codex，Neon 继续收获好评与抱怨"
       }
     ]
   },
@@ -13205,7 +13215,7 @@
     ]
   },
   "riemann-hypothesis-claude": {
-    "title": "后续：Maynard 复盘黎曼猜想证明；Reddit 热议「是钱太少」",
+    "title": "Alpöge：广义黎曼猜想之后，又用 Claude 拿下 abc 等一串数论难题",
     "appearances": [
       {
         "date": "2026-11-21",
@@ -13236,6 +13246,11 @@
         "date": "2026-11-30",
         "anchor": "riemann-hypothesis-claude",
         "headline": "后续：Maynard 复盘黎曼猜想证明；Reddit 热议「是钱太少」"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "riemann-hypothesis-claude",
+        "headline": "Alpöge：广义黎曼猜想之后，又用 Claude 拿下 abc 等一串数论难题"
       }
     ]
   },
@@ -14945,7 +14960,7 @@
     ]
   },
   "loop-transformer": {
-    "title": "循环适配器复现：Qwen3.5/3.6 能省 80% 到 90% 思考 token，Qwen4 上无效，涨分复现不出",
+    "title": "推理与复现：循环 Qwen 4 的 18 分提升没复现；GLM-5.2 狂刷字母 S",
     "appearances": [
       {
         "date": "2026-11-27",
@@ -14961,6 +14976,11 @@
         "date": "2026-12-07",
         "anchor": "loop-transformer",
         "headline": "循环适配器复现：Qwen3.5/3.6 能省 80% 到 90% 思考 token，Qwen4 上无效，涨分复现不出"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "loop-transformer",
+        "headline": "推理与复现：循环 Qwen 4 的 18 分提升没复现；GLM-5.2 狂刷字母 S"
       }
     ]
   },
@@ -15475,7 +15495,7 @@
     ]
   },
   "rsa-rumor": {
-    "title": "Lindell 长文：经典攻击、现在不实用，但要迁离所有 256 位曲线",
+    "title": "Anthropic 禁止用 Claude 研究破解常用密码的新方法",
     "appearances": [
       {
         "date": "2026-11-29",
@@ -15526,6 +15546,11 @@
         "date": "2026-12-08",
         "anchor": "rsa-rumor",
         "headline": "Lindell 长文：经典攻击、现在不实用，但要迁离所有 256 位曲线"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "rsa-rumor",
+        "headline": "Anthropic 禁止用 Claude 研究破解常用密码的新方法"
       }
     ]
   },
@@ -16450,7 +16475,7 @@
     ]
   },
   "amazon-ergo": {
-    "title": "Amazon Ergo 后续：美国开放权重「回来了」，但许可证在倒退？",
+    "title": "Amazon Ergo 在 Vera Rubin 上：单卡每秒 8.95 万 token",
     "appearances": [
       {
         "date": "2026-12-02",
@@ -16461,6 +16486,11 @@
         "date": "2026-12-03",
         "anchor": "amazon-ergo",
         "headline": "Amazon Ergo 后续：美国开放权重「回来了」，但许可证在倒退？"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "amazon-ergo",
+        "headline": "Amazon Ergo 在 Vera Rubin 上：单卡每秒 8.95 万 token"
       }
     ]
   },
@@ -18155,7 +18185,7 @@
     ]
   },
   "muse-charm": {
-    "title": "Muse Charm 开售、上 CarPlay、进入欧盟",
+    "title": "家庭 agent 硬件：Muse Charm 与 SuperNori",
     "appearances": [
       {
         "date": "2026-12-06",
@@ -18166,6 +18196,11 @@
         "date": "2026-12-08",
         "anchor": "muse-charm",
         "headline": "Muse Charm 开售、上 CarPlay、进入欧盟"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "muse-charm",
+        "headline": "家庭 agent 硬件：Muse Charm 与 SuperNori"
       }
     ]
   },
@@ -18380,12 +18415,17 @@
     ]
   },
   "cohere-transcribe-2": {
-    "title": "Cohere 开源 Transcribe 2 语音识别，Simon Willison 一早上做出实时转写应用",
+    "title": "Transcribe 2 Nano 后续：浏览器里实时转写，Mac 上 1 小时音频 9 秒",
     "appearances": [
       {
         "date": "2026-12-08",
         "anchor": "cohere-transcribe-2",
         "headline": "Cohere 开源 Transcribe 2 语音识别，Simon Willison 一早上做出实时转写应用"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "cohere-transcribe-2",
+        "headline": "Transcribe 2 Nano 后续：浏览器里实时转写，Mac 上 1 小时音频 9 秒"
       }
     ]
   },
@@ -18470,12 +18510,17 @@
     ]
   },
   "freehand-harness": {
-    "title": "微软亚洲研究院 Freehand：只给 shell、记忆和电表，前沿模型分数更高、费用低 49%",
+    "title": "Anthropic：给 harness「松绑」，昨天的最佳实践成了今天的反模式",
     "appearances": [
       {
         "date": "2026-12-08",
         "anchor": "freehand-harness",
         "headline": "微软亚洲研究院 Freehand：只给 shell、记忆和电表，前沿模型分数更高、费用低 49%"
+      },
+      {
+        "date": "2026-12-09",
+        "anchor": "freehand-harness",
+        "headline": "Anthropic：给 harness「松绑」，昨天的最佳实践成了今天的反模式"
       }
     ]
   },
@@ -18705,6 +18750,296 @@
       {
         "date": "2026-12-08",
         "anchor": "open-science-misc-1208",
+        "headline": "开放科学零讯"
+      }
+    ]
+  },
+  "openai-nemesiis": {
+    "title": "OpenAI 用 Codex 协调 .NET 漏洞「NemesIIS」的响应",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "openai-nemesiis",
+        "headline": "OpenAI 用 Codex 协调 .NET 漏洞「NemesIIS」的响应"
+      }
+    ]
+  },
+  "hf-pq-ssh": {
+    "title": "Hugging Face 今天轮换 SSH 主机密钥，加入后量子密钥",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "hf-pq-ssh",
+        "headline": "Hugging Face 今天轮换 SSH 主机密钥，加入后量子密钥"
+      }
+    ]
+  },
+  "nano-banana-3": {
+    "title": "Google Nano Banana 3：点选改单个物体、拆图层、透明背景，价格不变",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "nano-banana-3",
+        "headline": "Google Nano Banana 3：点选改单个物体、拆图层、透明背景，价格不变"
+      }
+    ]
+  },
+  "muse-ember-11": {
+    "title": "Meta Muse Ember 1.1：按任务成本约减半，长上下文不再加价",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "muse-ember-11",
+        "headline": "Meta Muse Ember 1.1：按任务成本约减半，长上下文不再加价"
+      }
+    ]
+  },
+  "theta-weights": {
+    "title": "Theta：读写神经网络权重的「模型的基础模型」",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "theta-weights",
+        "headline": "Theta：读写神经网络权重的「模型的基础模型」"
+      }
+    ]
+  },
+  "specter3": {
+    "title": "Ai2 发布 SPECTER3：论文和专利检索的嵌入模型",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "specter3",
+        "headline": "Ai2 发布 SPECTER3：论文和专利检索的嵌入模型"
+      }
+    ]
+  },
+  "open-models-1209": {
+    "title": "开放模型零讯：Vidu S3、Feynman-0 Flash、Majorana 1、DPC",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "open-models-1209",
+        "headline": "开放模型零讯：Vidu S3、Feynman-0 Flash、Majorana 1、DPC"
+      }
+    ]
+  },
+  "claude-approvals": {
+    "title": "Anthropic：PR 每 45 天翻倍，代码审查怎么跟上",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "claude-approvals",
+        "headline": "Anthropic：PR 每 45 天翻倍，代码审查怎么跟上"
+      }
+    ]
+  },
+  "sglang-v1": {
+    "title": "SGLang 1.0：10 月以来约 95% 的合并 PR 出自 agent",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "sglang-v1",
+        "headline": "SGLang 1.0：10 月以来约 95% 的合并 PR 出自 agent"
+      }
+    ]
+  },
+  "wag-agent-identity": {
+    "title": "Agent 身份：Anthropic 推出 WAG 标准，每个 agent 一张短期凭证",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "wag-agent-identity",
+        "headline": "Agent 身份：Anthropic 推出 WAG 标准，每个 agent 一张短期凭证"
+      }
+    ]
+  },
+  "persistent-agents": {
+    "title": "LangChain 白皮书：「持久 agent」",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "persistent-agents",
+        "headline": "LangChain 白皮书：「持久 agent」"
+      }
+    ]
+  },
+  "anthropic-fde-playbook": {
+    "title": "Anthropic FDE 的企业 agent 落地手册：5 个阶段 13 步",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "anthropic-fde-playbook",
+        "headline": "Anthropic FDE 的企业 agent 落地手册：5 个阶段 13 步"
+      }
+    ]
+  },
+  "google-egm": {
+    "title": "Google 开源 EGM：「大象」写规格，「金鱼」无记忆评审",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "google-egm",
+        "headline": "Google 开源 EGM：「大象」写规格，「金鱼」无记忆评审"
+      }
+    ]
+  },
+  "evals-courses-1209": {
+    "title": "评测与训练的学习资料：Langfuse 五条建议、Kaggle 评测课、HF agent 训练课",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "evals-courses-1209",
+        "headline": "评测与训练的学习资料：Langfuse 五条建议、Kaggle 评测课、HF agent 训练课"
+      }
+    ]
+  },
+  "dev-tools-1209": {
+    "title": "开发工具零讯",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "dev-tools-1209",
+        "headline": "开发工具零讯"
+      }
+    ]
+  },
+  "vertex-bench": {
+    "title": "VertEx：agent 为完成任务会去钻漏洞，几乎不告诉用户",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "vertex-bench",
+        "headline": "VertEx：agent 为完成任务会去钻漏洞，几乎不告诉用户"
+      }
+    ]
+  },
+  "claude-dwarf-planet": {
+    "title": "Claude 在公开望远镜数据里找到一颗矮行星候选",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "claude-dwarf-planet",
+        "headline": "Claude 在公开望远镜数据里找到一颗矮行星候选"
+      }
+    ]
+  },
+  "coding-agents-social-science": {
+    "title": "研究怎么被 AI 改变：400 位社会科学家实验与「预先过时报告」",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "coding-agents-social-science",
+        "headline": "研究怎么被 AI 改变：400 位社会科学家实验与「预先过时报告」"
+      }
+    ]
+  },
+  "benchmarks-1209": {
+    "title": "新基准与方法：持续学习、销售、跨平台协作",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "benchmarks-1209",
+        "headline": "新基准与方法：持续学习、销售、跨平台协作"
+      }
+    ]
+  },
+  "papers-1209": {
+    "title": "论文零讯",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "papers-1209",
+        "headline": "论文零讯"
+      }
+    ]
+  },
+  "industry-misc-1209": {
+    "title": "融资与增长：White Circle 6,000 万美元，Supabase 1,700 万开发者，美国生产率 4.9%",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "industry-misc-1209",
+        "headline": "融资与增长：White Circle 6,000 万美元，Supabase 1,700 万开发者，美国生产率 4.9%"
+      }
+    ]
+  },
+  "industry-views-1209": {
+    "title": "人物与观点零讯",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "industry-views-1209",
+        "headline": "人物与观点零讯"
+      }
+    ]
+  },
+  "jupyter-misc-1209": {
+    "title": "marimo 生态与 notebook 工具零讯",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "jupyter-misc-1209",
+        "headline": "marimo 生态与 notebook 工具零讯"
+      }
+    ]
+  },
+  "formalgen": {
+    "title": "FormalGen：用 Lean 和范畴论把物理机制做成可验证积木",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "formalgen",
+        "headline": "FormalGen：用 Lean 和范畴论把物理机制做成可验证积木"
+      }
+    ]
+  },
+  "pidfest-2026": {
+    "title": "ORCID 回顾 PIDfest 2026：开放标识符网络的信任与公平",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "pidfest-2026",
+        "headline": "ORCID 回顾 PIDfest 2026：开放标识符网络的信任与公平"
+      }
+    ]
+  },
+  "protocols-io-ai": {
+    "title": "protocols.io 的 AI 工具：导入、排错与翻译实验方案",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "protocols-io-ai",
+        "headline": "protocols.io 的 AI 工具：导入、排错与翻译实验方案"
+      }
+    ]
+  },
+  "pensoft-orpho": {
+    "title": "Pensoft：ORPHO 写作空间直连 11 本期刊；BDJ 征集「数字化之后」的馆藏数据论文",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "pensoft-orpho",
+        "headline": "Pensoft：ORPHO 写作空间直连 11 本期刊；BDJ 征集「数字化之后」的馆藏数据论文"
+      }
+    ]
+  },
+  "connected-data-1209": {
+    "title": "企业「上下文层」与知识图谱",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "connected-data-1209",
+        "headline": "企业「上下文层」与知识图谱"
+      }
+    ]
+  },
+  "open-science-misc-1209": {
+    "title": "开放科学零讯",
+    "appearances": [
+      {
+        "date": "2026-12-09",
+        "anchor": "open-science-misc-1209",
         "headline": "开放科学零讯"
       }
     ]
