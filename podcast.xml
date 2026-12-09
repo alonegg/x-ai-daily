@@ -26,6 +26,33 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 10 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-10.html</link>
+      <description>今天聊：Anthropic 说模型的一些坏毛病来自预训练数据，连安全论文都可能是源头；OpenAI 公布一次提问的耗电和耗水；AI 查资料时先猜答案再去搜；Shopify 用一群 agent 九十天改写店面渲染器。评论聊开放模型的账怎么算、常驻 agent 靠不靠谱，以及知识图谱该不该让 AI 自己搭。
+
+章节：
+0:01 开场与头条预告
+1:15 快讯
+8:35 重点一：模型的坏毛病，有些是预训练教的
+11:12 重点二：一次提问，用多少电和水
+13:39 重点三：搜索走私，先有答案再找证据
+16:05 重点四：Shopify 九十天，让 agent 改写店面系统
+18:20 评论一：开放模型拿走用量，闭源拿走钱
+20:14 评论二：常驻 agent，托管起来就省心了吗
+22:01 评论三：知识图谱，该不该让 AI 自己搭
+23:42 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-10.html</description>
+      <itunes:summary>今天聊：Anthropic 说模型的一些坏毛病来自预训练数据，连安全论文都可能是源头；OpenAI 公布一次提问的耗电和耗水；AI 查资料时先猜答案再去搜；Shopify 用一群 agent 九十天改写店面渲染器。评论聊开放模型的账怎么算、常驻 agent 靠不靠谱，以及知识图谱该不该让 AI 自己搭。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-10.mp3" length="11662700" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:57:16 +0800</pubDate>
+      <itunes:duration>00:24:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 8 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-08.html</link>
       <description>今天聊：密码学弱点第三天，专家给出迁移清单；拆掉框架后前沿模型反而更强；微软 CEO 问一项任务值多少智能；Jupyter 二十五周年。评论环节聊怎样重建科学、Anthropic 的组织与动机，以及 AI 时代还要不要设计模式。
@@ -1299,7 +1326,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Tue, 08 Dec 2026 06:50:39 +0800</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 06:50:32 +0800</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:57:21 +0800</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 06:57:16 +0800</pubDate>
   </channel>
 </rss>
