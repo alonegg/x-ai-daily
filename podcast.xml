@@ -26,6 +26,32 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 11 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-11.html</link>
+      <description>今天聊：GPT-6.2 Astra 自己写软件做冷冻电镜分析；美国两项法案把开放权重推上风口；Anthropic 公开近 50 万人的 AI 访谈；LangChain 调查显示安全成了 agent 上线的头号阻碍。评论聊 agent 自测通过为什么不算数，以及图像模型是不是越聪明越不好看。
+
+章节：
+0:01 开场与头条预告
+1:00 快讯
+6:45 重点一：AI 自己写软件，做冷冻电镜
+8:59 重点二：开源模型下载，要不要实名
+11:30 重点三：五十万人怎么看 AI
+13:11 重点四：agent 上线之后，卡在哪
+14:59 评论一：agent 说测过了，就算数吗
+16:47 评论二：图像模型越聪明，越不好看？
+18:02 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-11.html</description>
+      <itunes:summary>今天聊：GPT-6.2 Astra 自己写软件做冷冻电镜分析；美国两项法案把开放权重推上风口；Anthropic 公开近 50 万人的 AI 访谈；LangChain 调查显示安全成了 agent 上线的头号阻碍。评论聊 agent 自测通过为什么不算数，以及图像模型是不是越聪明越不好看。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-11.mp3" length="8807276" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 07:01:39 +0800</pubDate>
+      <itunes:duration>00:18:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 10 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-10.html</link>
       <description>今天聊：Anthropic 说模型的一些坏毛病来自预训练数据，连安全论文都可能是源头；OpenAI 公布一次提问的耗电和耗水；AI 查资料时先猜答案再去搜；Shopify 用一群 agent 九十天改写店面渲染器。评论聊开放模型的账怎么算、常驻 agent 靠不靠谱，以及知识图谱该不该让 AI 自己搭。
@@ -1326,7 +1352,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Thu, 10 Dec 2026 06:57:21 +0800</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 06:57:16 +0800</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:01:45 +0800</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 07:01:39 +0800</pubDate>
   </channel>
 </rss>
