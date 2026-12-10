@@ -3305,7 +3305,7 @@
     ]
   },
   "claude-duet": {
-    "title": "新版 Devin Desktop 与 Claude Duet 上手评价",
+    "title": "Claude Duet 结束研究预览，面向 150 多个国家开放",
     "appearances": [
       {
         "date": "2026-10-22",
@@ -3316,6 +3316,11 @@
         "date": "2026-10-25",
         "anchor": "claude-duet",
         "headline": "新版 Devin Desktop 与 Claude Duet 上手评价"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "claude-duet",
+        "headline": "Claude Duet 结束研究预览，面向 150 多个国家开放"
       }
     ]
   },
@@ -11780,7 +11785,7 @@
     ]
   },
   "nvidia-huang-return": {
-    "title": "Delangue：几个月后并入英伟达，反对把 AI 说成「战争」",
+    "title": "英伟达 8-K：CFO 代理 CEO 11 天获 2,000 万美元股票",
     "appearances": [
       {
         "date": "2026-11-16",
@@ -11856,6 +11861,11 @@
         "date": "2026-12-09",
         "anchor": "nvidia-huang-return",
         "headline": "Delangue：几个月后并入英伟达，反对把 AI 说成「战争」"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "nvidia-huang-return",
+        "headline": "英伟达 8-K：CFO 代理 CEO 11 天获 2,000 万美元股票"
       }
     ]
   },
@@ -12640,7 +12650,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "Google AI Ultra 订阅可在第三方 harness 里用 Neon，试点 30 天",
+    "title": "Google AI Ultra 接入第三方编程工具后续：额度不透明，订阅另含 API 赠金",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12736,6 +12746,11 @@
         "date": "2026-12-10",
         "anchor": "gemini-4-neon",
         "headline": "Google AI Ultra 订阅可在第三方 harness 里用 Neon，试点 30 天"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "gemini-4-neon",
+        "headline": "Google AI Ultra 接入第三方编程工具后续：额度不透明，订阅另含 API 赠金"
       }
     ]
   },
@@ -16110,7 +16125,7 @@
     ]
   },
   "cursor-grok-build": {
-    "title": "OpenAI 模型重回 Grok Build（原 Cursor）",
+    "title": "Grok Build 秋季开发者习惯报告：一人同时指挥多个 agent",
     "appearances": [
       {
         "date": "2026-12-01",
@@ -16121,6 +16136,11 @@
         "date": "2026-12-04",
         "anchor": "cursor-grok-build",
         "headline": "OpenAI 模型重回 Grok Build（原 Cursor）"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "cursor-grok-build",
+        "headline": "Grok Build 秋季开发者习惯报告：一人同时指挥多个 agent"
       }
     ]
   },
@@ -18460,12 +18480,17 @@
     ]
   },
   "neurips-2026": {
-    "title": "NeurIPS 2026 悉尼：投稿增 42%，两到三成论文疑似 AI 写作；Nemotron-Cascade 获最佳论文",
+    "title": "NeurIPS 后续：一位数据供应商讲前沿实验室怎么买数据",
     "appearances": [
       {
         "date": "2026-12-08",
         "anchor": "neurips-2026",
         "headline": "NeurIPS 2026 悉尼：投稿增 42%，两到三成论文疑似 AI 写作；Nemotron-Cascade 获最佳论文"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "neurips-2026",
+        "headline": "NeurIPS 后续：一位数据供应商讲前沿实验室怎么买数据"
       }
     ]
   },
@@ -18650,12 +18675,17 @@
     ]
   },
   "safe-ai-act": {
-    "title": "SAFE AI Act 被指会「杀死」开放权重；Mollick 问开放模型安全怎么办",
+    "title": "TRACE Act 与 SAFE AI Act：开放权重被两面夹击",
     "appearances": [
       {
         "date": "2026-12-08",
         "anchor": "safe-ai-act",
         "headline": "SAFE AI Act 被指会「杀死」开放权重；Mollick 问开放模型安全怎么办"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "safe-ai-act",
+        "headline": "TRACE Act 与 SAFE AI Act：开放权重被两面夹击"
       }
     ]
   },
@@ -18800,7 +18830,7 @@
     ]
   },
   "nano-banana-3": {
-    "title": "Nano Banana 3 后续：输出 SVG、做视觉感知，还能「看图改音频」",
+    "title": "Nano Banana 3 后续：一张立绘自动拆成 Live2D，一张海报写下整场《哈姆雷特》",
     "appearances": [
       {
         "date": "2026-12-09",
@@ -18811,11 +18841,16 @@
         "date": "2026-12-10",
         "anchor": "nano-banana-3",
         "headline": "Nano Banana 3 后续：输出 SVG、做视觉感知，还能「看图改音频」"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "nano-banana-3",
+        "headline": "Nano Banana 3 后续：一张立绘自动拆成 Live2D，一张海报写下整场《哈姆雷特》"
       }
     ]
   },
   "muse-ember-11": {
-    "title": "Muse Ember 1.1 后续：第三方测试和价格",
+    "title": "Muse Ember 1.1 后续：OpenRouter 第二，浏览器操作测试便宜五倍",
     "appearances": [
       {
         "date": "2026-12-09",
@@ -18826,6 +18861,11 @@
         "date": "2026-12-10",
         "anchor": "muse-ember-11",
         "headline": "Muse Ember 1.1 后续：第三方测试和价格"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "muse-ember-11",
+        "headline": "Muse Ember 1.1 后续：OpenRouter 第二，浏览器操作测试便宜五倍"
       }
     ]
   },
@@ -18860,12 +18900,17 @@
     ]
   },
   "claude-approvals": {
-    "title": "Anthropic：PR 每 45 天翻倍，代码审查怎么跟上",
+    "title": "Claude Approvals 怎么配；Managed Agents 自动审查扩到自定义工具",
     "appearances": [
       {
         "date": "2026-12-09",
         "anchor": "claude-approvals",
         "headline": "Anthropic：PR 每 45 天翻倍，代码审查怎么跟上"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "claude-approvals",
+        "headline": "Claude Approvals 怎么配；Managed Agents 自动审查扩到自定义工具"
       }
     ]
   },
@@ -18890,7 +18935,7 @@
     ]
   },
   "persistent-agents": {
-    "title": "LangSmith Managed Agents 上线：持久 agent 的托管运行时",
+    "title": "持久 agent 后续：选平台的三根支柱，LangChain 被指在「微转向」",
     "appearances": [
       {
         "date": "2026-12-09",
@@ -18901,6 +18946,11 @@
         "date": "2026-12-10",
         "anchor": "persistent-agents",
         "headline": "LangSmith Managed Agents 上线：持久 agent 的托管运行时"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "persistent-agents",
+        "headline": "持久 agent 后续：选平台的三根支柱，LangChain 被指在「微转向」"
       }
     ]
   },
@@ -19085,12 +19135,17 @@
     ]
   },
   "pretraining-misalignment": {
-    "title": "Anthropic：预训练数据会让模型学到错位行为，后训练去不干净",
+    "title": "预训练错位后续：Simon 摘录「Claude Model 4」切换到自造语言",
     "appearances": [
       {
         "date": "2026-12-10",
         "anchor": "pretraining-misalignment",
         "headline": "Anthropic：预训练数据会让模型学到错位行为，后训练去不干净"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "pretraining-misalignment",
+        "headline": "预训练错位后续：Simon 摘录「Claude Model 4」切换到自造语言"
       }
     ]
   },
@@ -19135,22 +19190,32 @@
     ]
   },
   "image-video-models-1210": {
-    "title": "两天里的图像和视频模型：Midjourney V9、FLUX 3.1 Video",
+    "title": "Midjourney V9 后续：「功能越多，审美越差」之争",
     "appearances": [
       {
         "date": "2026-12-10",
         "anchor": "image-video-models-1210",
         "headline": "两天里的图像和视频模型：Midjourney V9、FLUX 3.1 Video"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "image-video-models-1210",
+        "headline": "Midjourney V9 后续：「功能越多，审美越差」之争"
       }
     ]
   },
   "brain-models-1210": {
-    "title": "Meta 发布 Universal Brain Model；Kaon 拿到 2.65 亿美元做植入式脑机接口",
+    "title": "Meta MSL 发布 Brain Perception Decoder：从脑扫描重建所看的视频",
     "appearances": [
       {
         "date": "2026-12-10",
         "anchor": "brain-models-1210",
         "headline": "Meta 发布 Universal Brain Model；Kaon 拿到 2.65 亿美元做植入式脑机接口"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "brain-models-1210",
+        "headline": "Meta MSL 发布 Brain Perception Decoder：从脑扫描重建所看的视频"
       }
     ]
   },
@@ -19205,12 +19270,17 @@
     ]
   },
   "gpt-62-code-bloat": {
-    "title": "Theo：GPT-6.2 会把代码写坏，800 行膨胀到 6.1 万行",
+    "title": "GPT-6.2 写代码争议后续：Wes McKinney 的团队 24 小时内退回 6.1",
     "appearances": [
       {
         "date": "2026-12-10",
         "anchor": "gpt-62-code-bloat",
         "headline": "Theo：GPT-6.2 会把代码写坏，800 行膨胀到 6.1 万行"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "gpt-62-code-bloat",
+        "headline": "GPT-6.2 写代码争议后续：Wes McKinney 的团队 24 小时内退回 6.1"
       }
     ]
   },
@@ -19245,12 +19315,17 @@
     ]
   },
   "search-smuggling": {
-    "title": "「搜索走私」：agent 把自己的猜测写进搜索词",
+    "title": "「搜索走私」后续：Simon 强调 agent 要把自己的动作摊开给人看",
     "appearances": [
       {
         "date": "2026-12-10",
         "anchor": "search-smuggling",
         "headline": "「搜索走私」：agent 把自己的猜测写进搜索词"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "search-smuggling",
+        "headline": "「搜索走私」后续：Simon 强调 agent 要把自己的动作摊开给人看"
       }
     ]
   },
@@ -19395,12 +19470,17 @@
     ]
   },
   "okfn-igf-2026": {
-    "title": "OKFN 赴 IGF 2026：把卫星、海缆和知识基础设施放上治理议程",
+    "title": "OKFN 在 IGF 2026 推出 SkyCommons Observatory",
     "appearances": [
       {
         "date": "2026-12-10",
         "anchor": "okfn-igf-2026",
         "headline": "OKFN 赴 IGF 2026：把卫星、海缆和知识基础设施放上治理议程"
+      },
+      {
+        "date": "2026-12-11",
+        "anchor": "okfn-igf-2026",
+        "headline": "OKFN 在 IGF 2026 推出 SkyCommons Observatory"
       }
     ]
   },
@@ -19411,6 +19491,276 @@
         "date": "2026-12-10",
         "anchor": "open-science-misc-1210",
         "headline": "开放科学零讯"
+      }
+    ]
+  },
+  "openai-cryoanalysisbench": {
+    "title": "OpenAI：GPT-6.2 Astra 自己写代码做冷冻电镜结构重建，发布 CryoAnalysisBench",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "openai-cryoanalysisbench",
+        "headline": "OpenAI：GPT-6.2 Astra 自己写代码做冷冻电镜结构重建，发布 CryoAnalysisBench"
+      }
+    ]
+  },
+  "alphafold-kinome": {
+    "title": "DeepMind 发布 AlphaFold Kinome：预测哪个激酶给哪个蛋白「拨开关」",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "alphafold-kinome",
+        "headline": "DeepMind 发布 AlphaFold Kinome：预测哪个激酶给哪个蛋白「拨开关」"
+      }
+    ]
+  },
+  "ai-stem-cell-swarm": {
+    "title": "MIT「AI 干细胞群」：同一份权重分化成不同的科学家",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "ai-stem-cell-swarm",
+        "headline": "MIT「AI 干细胞群」：同一份权重分化成不同的科学家"
+      }
+    ]
+  },
+  "gemini-transcribe-1": {
+    "title": "Google 发布 Gemini Transcribe 1 与 Transcribe Live 1",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "gemini-transcribe-1",
+        "headline": "Google 发布 Gemini Transcribe 1 与 Transcribe Live 1"
+      }
+    ]
+  },
+  "wemm-embedding-omni": {
+    "title": "微信开源 WeMM-Embedding-Omni：带声音的视频也能和文字、图片进同一个向量空间",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "wemm-embedding-omni",
+        "headline": "微信开源 WeMM-Embedding-Omni：带声音的视频也能和文字、图片进同一个向量空间"
+      }
+    ]
+  },
+  "ideogram-46-dev": {
+    "title": "Ideogram 4.6 Dev 开放权重：90 亿参数的图像编辑模型",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "ideogram-46-dev",
+        "headline": "Ideogram 4.6 Dev 开放权重：90 亿参数的图像编辑模型"
+      }
+    ]
+  },
+  "open-speech-models-1211": {
+    "title": "开放语音模型一批：Phonon 支持 15 种语言、Tether 出 ASR、全双工 Sophon",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "open-speech-models-1211",
+        "headline": "开放语音模型一批：Phonon 支持 15 种语言、Tether 出 ASR、全双工 Sophon"
+      }
+    ]
+  },
+  "nemotron-open-data": {
+    "title": "英伟达公开 Nemotron 训练数据；Nemotron 成 OpenRouter 上用得最多的美国开放模型",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "nemotron-open-data",
+        "headline": "英伟达公开 Nemotron 训练数据；Nemotron 成 OpenRouter 上用得最多的美国开放模型"
+      }
+    ]
+  },
+  "open-models-infra-1211": {
+    "title": "下一代 Olmo 在 3,072 块 TPU 上完成预训练；vLLM 首日支持扩散语言模型 ZAYA1.5",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "open-models-infra-1211",
+        "headline": "下一代 Olmo 在 3,072 块 TPU 上完成预训练；vLLM 首日支持扩散语言模型 ZAYA1.5"
+      }
+    ]
+  },
+  "langchain-state-of-agents-2027": {
+    "title": "LangChain《2027 Agent 工程现状》：安全首次超过质量成为头号阻碍",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "langchain-state-of-agents-2027",
+        "headline": "LangChain《2027 Agent 工程现状》：安全首次超过质量成为头号阻碍"
+      }
+    ]
+  },
+  "uber-software-factory": {
+    "title": "Uber 的「AI 软件工厂」：15% 的 PR 来自 agent，合并队列成了新瓶颈",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "uber-software-factory",
+        "headline": "Uber 的「AI 软件工厂」：15% 的 PR 来自 agent，合并队列成了新瓶颈"
+      }
+    ]
+  },
+  "lobsterai-3": {
+    "title": "网易 LobsterAI 3.0 把底座从 OpenClaw 换成 DeepSeek Harness",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "lobsterai-3",
+        "headline": "网易 LobsterAI 3.0 把底座从 OpenClaw 换成 DeepSeek Harness"
+      }
+    ]
+  },
+  "agent-infra-1211": {
+    "title": "agent 生意的几组数字：Mintlify 文档流量八成来自 agent，Runlayer 融 9,000 万美元",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "agent-infra-1211",
+        "headline": "agent 生意的几组数字：Mintlify 文档流量八成来自 agent，Runlayer 融 9,000 万美元"
+      }
+    ]
+  },
+  "dev-tools-1211": {
+    "title": "开发者工具与观点",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "dev-tools-1211",
+        "headline": "开发者工具与观点"
+      }
+    ]
+  },
+  "papers-1211": {
+    "title": "新基准一批：自测通过不等于做对，GUI agent 不知道何时不点",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "papers-1211",
+        "headline": "新基准一批：自测通过不等于做对，GUI agent 不知道何时不点"
+      }
+    ]
+  },
+  "anthropic-interviews-2026": {
+    "title": "Anthropic 公开近 50 万人的 AI 访谈结果和 18.7 万份记录",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "anthropic-interviews-2026",
+        "headline": "Anthropic 公开近 50 万人的 AI 访谈结果和 18.7 万份记录"
+      }
+    ]
+  },
+  "anthropic-dario-1211": {
+    "title": "Dario Amodei 当选《时代》年度人物；他谈英伟达投资和财富集中",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "anthropic-dario-1211",
+        "headline": "Dario Amodei 当选《时代》年度人物；他谈英伟达投资和财富集中"
+      }
+    ]
+  },
+  "openai-brockman-ft": {
+    "title": "FT：Brockman 管着 OpenAI 一半以上部门，被视为最可能的接班人",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "openai-brockman-ft",
+        "headline": "FT：Brockman 管着 OpenAI 一半以上部门，被视为最可能的接班人"
+      }
+    ]
+  },
+  "waymo-swiss-re": {
+    "title": "Swiss Re：Waymo 的理赔频率比人类基准低八成多",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "waymo-swiss-re",
+        "headline": "Swiss Re：Waymo 的理赔频率比人类基准低八成多"
+      }
+    ]
+  },
+  "openai-misc-1211": {
+    "title": "OpenAI 两则公司新闻：最高 1 亿美元贷款支持旧金山住房；给人权捍卫者的资源",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "openai-misc-1211",
+        "headline": "OpenAI 两则公司新闻：最高 1 亿美元贷款支持旧金山住房；给人权捍卫者的资源"
+      }
+    ]
+  },
+  "industry-misc-1211": {
+    "title": "行业观点与零散动态",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "industry-misc-1211",
+        "headline": "行业观点与零散动态"
+      }
+    ]
+  },
+  "dataproc-jupyterlab4": {
+    "title": "Google Cloud 托管 Spark 镜像：JupyterLab 从 3.6 升到 4.5.11",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "dataproc-jupyterlab4",
+        "headline": "Google Cloud 托管 Spark 镜像：JupyterLab 从 3.6 升到 4.5.11"
+      }
+    ]
+  },
+  "jupyter-bsky-1211": {
+    "title": "社区零散",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "jupyter-bsky-1211",
+        "headline": "社区零散"
+      }
+    ]
+  },
+  "wikimedia-gni-2026": {
+    "title": "维基媒体基金会首次通过全球网络倡议（GNI）独立评估",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "wikimedia-gni-2026",
+        "headline": "维基媒体基金会首次通过全球网络倡议（GNI）独立评估"
+      }
+    ]
+  },
+  "wikimedia-1211": {
+    "title": "维基媒体社区：小语种、手稿转录和一次安全回滚",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "wikimedia-1211",
+        "headline": "维基媒体社区：小语种、手稿转录和一次安全回滚"
+      }
+    ]
+  },
+  "connected-data-1211": {
+    "title": "Connected Data：agent 需要本体层，还是更好的 schema？",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "connected-data-1211",
+        "headline": "Connected Data：agent 需要本体层，还是更好的 schema？"
+      }
+    ]
+  },
+  "open-science-bsky-1211": {
+    "title": "开放科学零散",
+    "appearances": [
+      {
+        "date": "2026-12-11",
+        "anchor": "open-science-bsky-1211",
+        "headline": "开放科学零散"
       }
     ]
   }
