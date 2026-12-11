@@ -11785,7 +11785,7 @@
     ]
   },
   "nvidia-huang-return": {
-    "title": "英伟达 8-K：CFO 代理 CEO 11 天获 2,000 万美元股票",
+    "title": "黄仁勋国会闭门作证后，投资人和老同事出来辩护",
     "appearances": [
       {
         "date": "2026-11-16",
@@ -11866,6 +11866,11 @@
         "date": "2026-12-11",
         "anchor": "nvidia-huang-return",
         "headline": "英伟达 8-K：CFO 代理 CEO 11 天获 2,000 万美元股票"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "nvidia-huang-return",
+        "headline": "黄仁勋国会闭门作证后，投资人和老同事出来辩护"
       }
     ]
   },
@@ -12650,7 +12655,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "Google AI Ultra 接入第三方编程工具后续：额度不透明，订阅另含 API 赠金",
+    "title": "Gemini 4 Neon 登顶 Agents on Rails，按花费成编程模型第一",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12751,6 +12756,11 @@
         "date": "2026-12-11",
         "anchor": "gemini-4-neon",
         "headline": "Google AI Ultra 接入第三方编程工具后续：额度不透明，订阅另含 API 赠金"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "gemini-4-neon",
+        "headline": "Gemini 4 Neon 登顶 Agents on Rails，按花费成编程模型第一"
       }
     ]
   },
@@ -18220,7 +18230,7 @@
     ]
   },
   "muse-charm": {
-    "title": "Muse 应用扩张：进入 Facebook、Messenger，上线韩国、台湾、新西兰",
+    "title": "Meta Muse 登顶欧盟 27 国 App Store 免费榜",
     "appearances": [
       {
         "date": "2026-12-06",
@@ -18241,6 +18251,11 @@
         "date": "2026-12-10",
         "anchor": "muse-charm",
         "headline": "Muse 应用扩张：进入 Facebook、Messenger，上线韩国、台湾、新西兰"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "muse-charm",
+        "headline": "Meta Muse 登顶欧盟 27 国 App Store 免费榜"
       }
     ]
   },
@@ -18480,7 +18495,7 @@
     ]
   },
   "neurips-2026": {
-    "title": "NeurIPS 后续：一位数据供应商讲前沿实验室怎么买数据",
+    "title": "NeurIPS 2026 后续：投稿涨 42%，两三成论文疑似 AI 写",
     "appearances": [
       {
         "date": "2026-12-08",
@@ -18491,6 +18506,11 @@
         "date": "2026-12-11",
         "anchor": "neurips-2026",
         "headline": "NeurIPS 后续：一位数据供应商讲前沿实验室怎么买数据"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "neurips-2026",
+        "headline": "NeurIPS 2026 后续：投稿涨 42%，两三成论文疑似 AI 写"
       }
     ]
   },
@@ -18675,7 +18695,7 @@
     ]
   },
   "safe-ai-act": {
-    "title": "TRACE Act 与 SAFE AI Act：开放权重被两面夹击",
+    "title": "SAFE AI Act 被指变相禁止开放权重，反对声音扩大",
     "appearances": [
       {
         "date": "2026-12-08",
@@ -18686,6 +18706,11 @@
         "date": "2026-12-11",
         "anchor": "safe-ai-act",
         "headline": "TRACE Act 与 SAFE AI Act：开放权重被两面夹击"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "safe-ai-act",
+        "headline": "SAFE AI Act 被指变相禁止开放权重，反对声音扩大"
       }
     ]
   },
@@ -19390,12 +19415,17 @@
     ]
   },
   "openrouter-state-of-ai-2026": {
-    "title": "OpenRouter《State of AI 2026》：agent 用掉 79% 的 token，开放权重占 78% 的用量",
+    "title": "OpenRouter State of AI：agent 的 token 是人类的 10 倍",
     "appearances": [
       {
         "date": "2026-12-10",
         "anchor": "openrouter-state-of-ai-2026",
         "headline": "OpenRouter《State of AI 2026》：agent 用掉 79% 的 token，开放权重占 78% 的用量"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "openrouter-state-of-ai-2026",
+        "headline": "OpenRouter State of AI：agent 的 token 是人类的 10 倍"
       }
     ]
   },
@@ -19470,7 +19500,7 @@
     ]
   },
   "okfn-igf-2026": {
-    "title": "OKFN 在 IGF 2026 推出 SkyCommons Observatory",
+    "title": "OKFN、ORCID 与 Pensoft",
     "appearances": [
       {
         "date": "2026-12-10",
@@ -19481,6 +19511,11 @@
         "date": "2026-12-11",
         "anchor": "okfn-igf-2026",
         "headline": "OKFN 在 IGF 2026 推出 SkyCommons Observatory"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "okfn-igf-2026",
+        "headline": "OKFN、ORCID 与 Pensoft"
       }
     ]
   },
@@ -19585,12 +19620,17 @@
     ]
   },
   "langchain-state-of-agents-2027": {
-    "title": "LangChain《2027 Agent 工程现状》：安全首次超过质量成为头号阻碍",
+    "title": "LangChain 年度调查后续：安全成大公司的头号顾虑",
     "appearances": [
       {
         "date": "2026-12-11",
         "anchor": "langchain-state-of-agents-2027",
         "headline": "LangChain《2027 Agent 工程现状》：安全首次超过质量成为头号阻碍"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "langchain-state-of-agents-2027",
+        "headline": "LangChain 年度调查后续：安全成大公司的头号顾虑"
       }
     ]
   },
@@ -19655,12 +19695,17 @@
     ]
   },
   "anthropic-dario-1211": {
-    "title": "Dario Amodei 当选《时代》年度人物；他谈英伟达投资和财富集中",
+    "title": "Dario 谈「传统科技人不懂 AI」，TIME 年度人物遭利益质疑",
     "appearances": [
       {
         "date": "2026-12-11",
         "anchor": "anthropic-dario-1211",
         "headline": "Dario Amodei 当选《时代》年度人物；他谈英伟达投资和财富集中"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "anthropic-dario-1211",
+        "headline": "Dario 谈「传统科技人不懂 AI」，TIME 年度人物遭利益质疑"
       }
     ]
   },
@@ -19675,12 +19720,17 @@
     ]
   },
   "waymo-swiss-re": {
-    "title": "Swiss Re：Waymo 的理赔频率比人类基准低八成多",
+    "title": "Waymo 安全数据：2.2 亿英里，人身伤害理赔少 95%",
     "appearances": [
       {
         "date": "2026-12-11",
         "anchor": "waymo-swiss-re",
         "headline": "Swiss Re：Waymo 的理赔频率比人类基准低八成多"
+      },
+      {
+        "date": "2026-12-12",
+        "anchor": "waymo-swiss-re",
+        "headline": "Waymo 安全数据：2.2 亿英里，人身伤害理赔少 95%"
       }
     ]
   },
@@ -19761,6 +19811,336 @@
         "date": "2026-12-11",
         "anchor": "open-science-bsky-1211",
         "headline": "开放科学零散"
+      }
+    ]
+  },
+  "gpt-63-astra": {
+    "title": "OpenAI 发布 GPT-6.3 Astra：直接听音频看视频，新增持久模式",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "gpt-63-astra",
+        "headline": "OpenAI 发布 GPT-6.3 Astra：直接听音频看视频，新增持久模式"
+      }
+    ]
+  },
+  "gpt-63-astra-reactions": {
+    "title": "GPT-6.3 Astra 第三方评测与反应",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "gpt-63-astra-reactions",
+        "headline": "GPT-6.3 Astra 第三方评测与反应"
+      }
+    ]
+  },
+  "image-tools-1212": {
+    "title": "图像与设计工具：Midjourney V9、Gemini Flow 拆图层",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "image-tools-1212",
+        "headline": "图像与设计工具：Midjourney V9、Gemini Flow 拆图层"
+      }
+    ]
+  },
+  "audio-models-1212": {
+    "title": "语音与音乐模型",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "audio-models-1212",
+        "headline": "语音与音乐模型"
+      }
+    ]
+  },
+  "anthropic-risk-update-1211": {
+    "title": "Anthropic 更新风险报告：Model 7 让对齐风险上升，下一代预训练推迟",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "anthropic-risk-update-1211",
+        "headline": "Anthropic 更新风险报告：Model 7 让对齐风险上升，下一代预训练推迟"
+      }
+    ]
+  },
+  "anthropic-art-discovery": {
+    "title": "Claude agent 团队在基因库里找到新逆转录酶家族",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "anthropic-art-discovery",
+        "headline": "Claude agent 团队在基因库里找到新逆转录酶家族"
+      }
+    ]
+  },
+  "claude-status-uptime": {
+    "title": "Claude 状态页改按请求成功率计算可用性",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "claude-status-uptime",
+        "headline": "Claude 状态页改按请求成功率计算可用性"
+      }
+    ]
+  },
+  "claude-code-sandbox-docs": {
+    "title": "Claude Code 沙箱「是安全网，不是安全边界」",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "claude-code-sandbox-docs",
+        "headline": "Claude Code 沙箱「是安全网，不是安全边界」"
+      }
+    ]
+  },
+  "tom-brown-share-gift": {
+    "title": "Tom Brown 夫妇把 Anthropic 股份赠给近 2,000 万美国儿童",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "tom-brown-share-gift",
+        "headline": "Tom Brown 夫妇把 Anthropic 股份赠给近 2,000 万美国儿童"
+      }
+    ]
+  },
+  "stop-csam-ndaa": {
+    "title": "STOP CSAM 法案被塞进国防授权法",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "stop-csam-ndaa",
+        "headline": "STOP CSAM 法案被塞进国防授权法"
+      }
+    ]
+  },
+  "china-robotics-testimony": {
+    "title": "国会听证：中国机器人产业的规模与数据飞轮",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "china-robotics-testimony",
+        "headline": "国会听证：中国机器人产业的规模与数据飞轮"
+      }
+    ]
+  },
+  "spotify-half-migration": {
+    "title": "Spotify：半迁移的代码让 agent 83% 违反规则",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "spotify-half-migration",
+        "headline": "Spotify：半迁移的代码让 agent 83% 违反规则"
+      }
+    ]
+  },
+  "openai-it-agent-evals": {
+    "title": "OpenAI 内部怎么做 evals：先读轨迹，再修 harness",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "openai-it-agent-evals",
+        "headline": "OpenAI 内部怎么做 evals：先读轨迹，再修 harness"
+      }
+    ]
+  },
+  "meta-asea": {
+    "title": "Meta 广告推理效率 agent ASEA：瓶颈在验证",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "meta-asea",
+        "headline": "Meta 广告推理效率 agent ASEA：瓶颈在验证"
+      }
+    ]
+  },
+  "uber-vibe": {
+    "title": "Uber 内部平台 Vibe：3 万多个员工自建应用",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "uber-vibe",
+        "headline": "Uber 内部平台 Vibe：3 万多个员工自建应用"
+      }
+    ]
+  },
+  "agents-collab-layer": {
+    "title": "人与 agent 的协作层：Shannon Shen 的三次尝试",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "agents-collab-layer",
+        "headline": "人与 agent 的协作层：Shannon Shen 的三次尝试"
+      }
+    ]
+  },
+  "orjson-vuln": {
+    "title": "orjson 曝出未修补的严重漏洞",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "orjson-vuln",
+        "headline": "orjson 曝出未修补的严重漏洞"
+      }
+    ]
+  },
+  "dev-tools-1212": {
+    "title": "开发者工具与观点",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "dev-tools-1212",
+        "headline": "开发者工具与观点"
+      }
+    ]
+  },
+  "buehler-supersonic-fracture": {
+    "title": "AI 辅助、Lean 全程验证：从原子动力学证明超音速断裂存在",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "buehler-supersonic-fracture",
+        "headline": "AI 辅助、Lean 全程验证：从原子动力学证明超音速断裂存在"
+      }
+    ]
+  },
+  "deepmind-canos-grid": {
+    "title": "DeepMind CANOS-PST 与 CANOS-Switch：毫秒级缓解电网拥堵",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "deepmind-canos-grid",
+        "headline": "DeepMind CANOS-PST 与 CANOS-Switch：毫秒级缓解电网拥堵"
+      }
+    ]
+  },
+  "hf-swarms-part2": {
+    "title": "多 agent 什么时候值得「开会」：Hugging Face 的同预算对照",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "hf-swarms-part2",
+        "headline": "多 agent 什么时候值得「开会」：Hugging Face 的同预算对照"
+      }
+    ]
+  },
+  "lilian-weng-rsi": {
+    "title": "Lilian Weng 谈递归自我改进：提问和评估仍是瓶颈",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "lilian-weng-rsi",
+        "headline": "Lilian Weng 谈递归自我改进：提问和评估仍是瓶颈"
+      }
+    ]
+  },
+  "papers-1212": {
+    "title": "论文与模型",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "papers-1212",
+        "headline": "论文与模型"
+      }
+    ]
+  },
+  "netholabs-brain-emulation": {
+    "title": "Netholabs：用行为数据训练「虚拟小鼠」",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "netholabs-brain-emulation",
+        "headline": "Netholabs：用行为数据训练「虚拟小鼠」"
+      }
+    ]
+  },
+  "learnvector": {
+    "title": "吴恩达创办 LearnVector：「让人借 AI 变聪明」",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "learnvector",
+        "headline": "吴恩达创办 LearnVector：「让人借 AI 变聪明」"
+      }
+    ]
+  },
+  "industry-misc-1212": {
+    "title": "公司动态零散",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "industry-misc-1212",
+        "headline": "公司动态零散"
+      }
+    ]
+  },
+  "jupyter-ai-330": {
+    "title": "Jupyter AI 3.3.0 发布：拆出 jupyter-ai-core",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "jupyter-ai-330",
+        "headline": "Jupyter AI 3.3.0 发布：拆出 jupyter-ai-core"
+      }
+    ]
+  },
+  "jupyter-bsky-1212": {
+    "title": "Bluesky 上的 Jupyter 动态",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "jupyter-bsky-1212",
+        "headline": "Bluesky 上的 Jupyter 动态"
+      }
+    ]
+  },
+  "wikimedia-hardware-2027": {
+    "title": "维基媒体硬件成本一年涨到三倍，AI 爬虫还在加压",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "wikimedia-hardware-2027",
+        "headline": "维基媒体硬件成本一年涨到三倍，AI 爬虫还在加压"
+      }
+    ]
+  },
+  "ontology-agent-checkers": {
+    "title": "本体当 agent 的裁判，可靠吗？",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "ontology-agent-checkers",
+        "headline": "本体当 agent 的裁判，可靠吗？"
+      }
+    ]
+  },
+  "connected-data-1212": {
+    "title": "自动生成的语义层不等于本体工程",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "connected-data-1212",
+        "headline": "自动生成的语义层不等于本体工程"
+      }
+    ]
+  },
+  "blacklight-numpy-papers": {
+    "title": "500 篇已发表论文把 NumPy 随机数当实验数据",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "blacklight-numpy-papers",
+        "headline": "500 篇已发表论文把 NumPy 随机数当实验数据"
+      }
+    ]
+  },
+  "wikimedia-1212": {
+    "title": "维基媒体社区：研究会议、本土语言与实时编辑流",
+    "appearances": [
+      {
+        "date": "2026-12-12",
+        "anchor": "wikimedia-1212",
+        "headline": "维基媒体社区：研究会议、本土语言与实时编辑流"
       }
     ]
   }
