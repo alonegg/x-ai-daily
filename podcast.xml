@@ -26,6 +26,32 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 12 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-12.html</link>
+      <description>今天聊：OpenAI 发布 GPT-6.3 Astra，能直接听音频看视频；Anthropic 更新风险报告，推迟下一代模型预训练；开放权重法案之争继续升温；维基媒体说硬件成本一年涨到三倍。评论聊本体能不能给 agent 当裁判，以及 agent 为什么总照抄旧代码。
+
+章节：
+0:01 开场与头条预告
+1:03 快讯
+4:55 重点一：GPT 六点三 Astra，强在哪，险在哪
+8:15 重点二：Anthropic 主动踩刹车
+11:05 重点三：开放权重，要不要为别人的微调负责
+13:44 重点四：维基百科的服务器，被 AI 挤贵了
+15:48 评论一：本体能给 agent 当裁判吗
+18:08 评论二：agent 为什么总照抄旧代码
+20:18 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-12.html</description>
+      <itunes:summary>今天聊：OpenAI 发布 GPT-6.3 Astra，能直接听音频看视频；Anthropic 更新风险报告，推迟下一代模型预训练；开放权重法案之争继续升温；维基媒体说硬件成本一年涨到三倍。评论聊本体能不能给 agent 当裁判，以及 agent 为什么总照抄旧代码。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-12.mp3" length="9889388" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:56:54 +0800</pubDate>
+      <itunes:duration>00:20:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 11 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-11.html</link>
       <description>今天聊：GPT-6.2 Astra 自己写软件做冷冻电镜分析；美国两项法案把开放权重推上风口；Anthropic 公开近 50 万人的 AI 访谈；LangChain 调查显示安全成了 agent 上线的头号阻碍。评论聊 agent 自测通过为什么不算数，以及图像模型是不是越聪明越不好看。
@@ -1352,7 +1378,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Fri, 11 Dec 2026 07:01:45 +0800</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 07:01:39 +0800</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:57:00 +0800</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 06:56:54 +0800</pubDate>
   </channel>
 </rss>
