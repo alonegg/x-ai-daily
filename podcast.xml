@@ -26,6 +26,32 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 13 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-13.html</link>
+      <description>今天聊：OpenAI 在数学仓库放出一批冲击数论顶级猜想的手稿；GPT-6.3 Astra 发布第二天，增长空前也开始降温；LangChain 用一个问题给 agent 分流，成本降了四成；开放权重之争出现新说法。评论聊 AI 能力的「悬垂」和收益怎么分，以及视频模型会不会被大模型吃掉。
+
+章节：
+0:01 开场与头条预告
+1:00 快讯
+6:07 重点一：OpenAI 的数学手稿，到底证明了什么
+9:13 重点二：Astra 第二天，热度和冷静
+12:08 重点三：LangChain 的一个问题，省下四成成本
+14:33 重点四：开放权重之争，故事被改写了
+17:05 评论一：AI 的收益，该分给谁
+19:19 评论二：视频模型，会被大模型吃掉吗
+21:00 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-13.html</description>
+      <itunes:summary>今天聊：OpenAI 在数学仓库放出一批冲击数论顶级猜想的手稿；GPT-6.3 Astra 发布第二天，增长空前也开始降温；LangChain 用一个问题给 agent 分流，成本降了四成；开放权重之争出现新说法。评论聊 AI 能力的「悬垂」和收益怎么分，以及视频模型会不会被大模型吃掉。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-13.mp3" length="10179692" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:52:26 +0800</pubDate>
+      <itunes:duration>00:21:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 12 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-12.html</link>
       <description>今天聊：OpenAI 发布 GPT-6.3 Astra，能直接听音频看视频；Anthropic 更新风险报告，推迟下一代模型预训练；开放权重法案之争继续升温；维基媒体说硬件成本一年涨到三倍。评论聊本体能不能给 agent 当裁判，以及 agent 为什么总照抄旧代码。
@@ -1378,7 +1404,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sat, 12 Dec 2026 06:57:00 +0800</lastBuildDate>
-    <pubDate>Sat, 12 Dec 2026 06:56:54 +0800</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:52:31 +0800</lastBuildDate>
+    <pubDate>Sun, 13 Dec 2026 06:52:26 +0800</pubDate>
   </channel>
 </rss>
