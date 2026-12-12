@@ -13345,7 +13345,7 @@
     ]
   },
   "inkling-2-mini": {
-    "title": "Inkling 2 Mini：笔记本上省下八成内存",
+    "title": "Thinking Machines 开放 Inkling 2 Mini Base 基座模型",
     "appearances": [
       {
         "date": "2026-11-21",
@@ -13371,6 +13371,11 @@
         "date": "2026-11-25",
         "anchor": "inkling-2-mini",
         "headline": "Inkling 2 Mini：笔记本上省下八成内存"
+      },
+      {
+        "date": "2026-12-13",
+        "anchor": "inkling-2-mini",
+        "headline": "Thinking Machines 开放 Inkling 2 Mini Base 基座模型"
       }
     ]
   },
@@ -16975,12 +16980,17 @@
     ]
   },
   "ai-data-sales-china": {
-    "title": "美国数据公司被要求停止向中国实验室卖数据",
+    "title": "数据供应商之争：micro1 点名中国实验室，Mercor 旧账被翻出",
     "appearances": [
       {
         "date": "2026-12-03",
         "anchor": "ai-data-sales-china",
         "headline": "美国数据公司被要求停止向中国实验室卖数据"
+      },
+      {
+        "date": "2026-12-13",
+        "anchor": "ai-data-sales-china",
+        "headline": "数据供应商之争：micro1 点名中国实验室，Mercor 旧账被翻出"
       }
     ]
   },
@@ -17375,7 +17385,7 @@
     ]
   },
   "minimax-m4": {
-    "title": "MiniMax 开源 MFlashKV：GPU 直读固态硬盘，KV 缓存成本降 160 倍",
+    "title": "把 KV 缓存放到 SSD 上为什么可行：李博杰拆解 MiniMax M4",
     "appearances": [
       {
         "date": "2026-12-04",
@@ -17391,6 +17401,11 @@
         "date": "2026-12-08",
         "anchor": "minimax-m4",
         "headline": "MiniMax 开源 MFlashKV：GPU 直读固态硬盘，KV 缓存成本降 160 倍"
+      },
+      {
+        "date": "2026-12-13",
+        "anchor": "minimax-m4",
+        "headline": "把 KV 缓存放到 SSD 上为什么可行：李博杰拆解 MiniMax M4"
       }
     ]
   },
@@ -18450,12 +18465,17 @@
     ]
   },
   "open-science-wrapped": {
-    "title": "Egon Willighagen 做了「Open Science Wrapped」：用约 20 个开放基础设施生成个人年度开放科学报告",
+    "title": "Open Science Wrapped 新功能",
     "appearances": [
       {
         "date": "2026-12-07",
         "anchor": "open-science-wrapped",
         "headline": "Egon Willighagen 做了「Open Science Wrapped」：用约 20 个开放基础设施生成个人年度开放科学报告"
+      },
+      {
+        "date": "2026-12-13",
+        "anchor": "open-science-wrapped",
+        "headline": "Open Science Wrapped 新功能"
       }
     ]
   },
@@ -18695,7 +18715,7 @@
     ]
   },
   "safe-ai-act": {
-    "title": "SAFE AI Act 被指变相禁止开放权重，反对声音扩大",
+    "title": "开放权重之争：Sacks 改写「Hugging Face 事件」，社区开始囤模型",
     "appearances": [
       {
         "date": "2026-12-08",
@@ -18711,6 +18731,11 @@
         "date": "2026-12-12",
         "anchor": "safe-ai-act",
         "headline": "SAFE AI Act 被指变相禁止开放权重，反对声音扩大"
+      },
+      {
+        "date": "2026-12-13",
+        "anchor": "safe-ai-act",
+        "headline": "开放权重之争：Sacks 改写「Hugging Face 事件」，社区开始囤模型"
       }
     ]
   },
@@ -19825,12 +19850,17 @@
     ]
   },
   "gpt-63-astra-reactions": {
-    "title": "GPT-6.3 Astra 第三方评测与反应",
+    "title": "GPT-6.3 Astra 第二天：增长空前、速度略降，评价开始分化",
     "appearances": [
       {
         "date": "2026-12-12",
         "anchor": "gpt-63-astra-reactions",
         "headline": "GPT-6.3 Astra 第三方评测与反应"
+      },
+      {
+        "date": "2026-12-13",
+        "anchor": "gpt-63-astra-reactions",
+        "headline": "GPT-6.3 Astra 第二天：增长空前、速度略降，评价开始分化"
       }
     ]
   },
@@ -19995,12 +20025,17 @@
     ]
   },
   "buehler-supersonic-fracture": {
-    "title": "AI 辅助、Lean 全程验证：从原子动力学证明超音速断裂存在",
+    "title": "Buehler 超音速裂纹证明后续：4,489 条定理、单人作者",
     "appearances": [
       {
         "date": "2026-12-12",
         "anchor": "buehler-supersonic-fracture",
         "headline": "AI 辅助、Lean 全程验证：从原子动力学证明超音速断裂存在"
+      },
+      {
+        "date": "2026-12-13",
+        "anchor": "buehler-supersonic-fracture",
+        "headline": "Buehler 超音速裂纹证明后续：4,489 条定理、单人作者"
       }
     ]
   },
@@ -20141,6 +20176,256 @@
         "date": "2026-12-12",
         "anchor": "wikimedia-1212",
         "headline": "维基媒体社区：研究会议、本土语言与实时编辑流"
+      }
+    ]
+  },
+  "openai-math-1212": {
+    "title": "OpenAI 数学仓库新增 12 篇手稿：abc 猜想、扩展黎曼假设、Schanuel 猜想",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "openai-math-1212",
+        "headline": "OpenAI 数学仓库新增 12 篇手稿：abc 猜想、扩展黎曼假设、Schanuel 猜想"
+      }
+    ]
+  },
+  "astra-persistent-mode": {
+    "title": "持久模式怎么用：官方文档、API 写法与踩坑",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "astra-persistent-mode",
+        "headline": "持久模式怎么用：官方文档、API 写法与踩坑"
+      }
+    ]
+  },
+  "astra-3d-video-1213": {
+    "title": "用 Astra 做 3D 与视频：从苏特罗浴场到《清明上河图》",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "astra-3d-video-1213",
+        "headline": "用 Astra 做 3D 与视频：从苏特罗浴场到《清明上河图》"
+      }
+    ]
+  },
+  "astra-video-debate": {
+    "title": "「AI 手绘过程」视频多是假的，视频模型会被大模型吃掉吗",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "astra-video-debate",
+        "headline": "「AI 手绘过程」视频多是假的，视频模型会被大模型吃掉吗"
+      }
+    ]
+  },
+  "langchain-robin-routing": {
+    "title": "LangChain：按「请求说没说清楚」分流，agent 成本降 42%",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "langchain-robin-routing",
+        "headline": "LangChain：按「请求说没说清楚」分流，agent 成本降 42%"
+      }
+    ]
+  },
+  "t3-code-0116": {
+    "title": "T3 Code 0.1.16：4 天 1,306 处改动，Astra 成默认 Codex 模型",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "t3-code-0116",
+        "headline": "T3 Code 0.1.16：4 天 1,306 处改动，Astra 成默认 Codex 模型"
+      }
+    ]
+  },
+  "claude-tools-1213": {
+    "title": "Claude 生态工具：Wrapped 年度统计、组件库近 3.5 万星、HashiCorp 事件处理",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "claude-tools-1213",
+        "headline": "Claude 生态工具：Wrapped 年度统计、组件库近 3.5 万星、HashiCorp 事件处理"
+      }
+    ]
+  },
+  "agent-platform-1213": {
+    "title": "agent 平台零讯：Devin 连上你的设备、LangSmith 托管模板、Claude Tag 进 Slack",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "agent-platform-1213",
+        "headline": "agent 平台零讯：Devin 连上你的设备、LangSmith 托管模板、Claude Tag 进 Slack"
+      }
+    ]
+  },
+  "multi-agent-debate-1213": {
+    "title": "多 agent 该像公司一样「发消息开会」吗",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "multi-agent-debate-1213",
+        "headline": "多 agent 该像公司一样「发消息开会」吗"
+      }
+    ]
+  },
+  "lovable-vite-rewrite": {
+    "title": "Lovable 一周重写 Vite：AI 让公司按需「改造」开源软件",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "lovable-vite-rewrite",
+        "headline": "Lovable 一周重写 Vite：AI 让公司按需「改造」开源软件"
+      }
+    ]
+  },
+  "nvidia-retail-blueprint": {
+    "title": "NVIDIA 零售导购 agent 蓝图：前缀缓存决定能接多少顾客",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "nvidia-retail-blueprint",
+        "headline": "NVIDIA 零售导购 agent 蓝图：前缀缓存决定能接多少顾客"
+      }
+    ]
+  },
+  "dev-tools-1213": {
+    "title": "开发工具零讯：Datasette 接 GraphQL、浏览器里跑安卓",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "dev-tools-1213",
+        "headline": "开发工具零讯：Datasette 接 GraphQL、浏览器里跑安卓"
+      }
+    ]
+  },
+  "anthropic-1213": {
+    "title": "Anthropic：反垄断担忧、播客首集与「被标记」的账号",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "anthropic-1213",
+        "headline": "Anthropic：反垄断担忧、播客首集与「被标记」的账号"
+      }
+    ]
+  },
+  "ultrafast-bench": {
+    "title": "Gemini Neon 无人值守 24 小时，造出超过人类两个月优化的推理引擎",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "ultrafast-bench",
+        "headline": "Gemini Neon 无人值守 24 小时，造出超过人类两个月优化的推理引擎"
+      }
+    ]
+  },
+  "papers-1213": {
+    "title": "论文与开放发布零讯",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "papers-1213",
+        "headline": "论文与开放发布零讯"
+      }
+    ]
+  },
+  "bottou-interview": {
+    "title": "Léon Bottou：AI 让答案变便宜，好问题更值钱",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "bottou-interview",
+        "headline": "Léon Bottou：AI 让答案变便宜，好问题更值钱"
+      }
+    ]
+  },
+  "mollick-overhang-1213": {
+    "title": "Mollick：能力悬垂超过十年，收益分配却少有人谈",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "mollick-overhang-1213",
+        "headline": "Mollick：能力悬垂超过十年，收益分配却少有人谈"
+      }
+    ]
+  },
+  "microsoft-2027-questions": {
+    "title": "微软谈 2027 年七个问题：代码生成量涨 240%，发布只涨 30%",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "microsoft-2027-questions",
+        "headline": "微软谈 2027 年七个问题：代码生成量涨 240%，发布只涨 30%"
+      }
+    ]
+  },
+  "bytedance-agent-plan": {
+    "title": "字节「Agent Plan」：技术岗每月 1,500 美元 AI 额度，够用吗",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "bytedance-agent-plan",
+        "headline": "字节「Agent Plan」：技术岗每月 1,500 美元 AI 额度，够用吗"
+      }
+    ]
+  },
+  "ai-eats-saas": {
+    "title": "AI 吃掉 SaaS？",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "ai-eats-saas",
+        "headline": "AI 吃掉 SaaS？"
+      }
+    ]
+  },
+  "industry-misc-1213": {
+    "title": "公司与产品零讯",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "industry-misc-1213",
+        "headline": "公司与产品零讯"
+      }
+    ]
+  },
+  "jupyterhub-helm-5-beta": {
+    "title": "JupyterHub Helm chart 5.0 首个 beta，4.5.0 修复安全问题",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "jupyterhub-helm-5-beta",
+        "headline": "JupyterHub Helm chart 5.0 首个 beta，4.5.0 修复安全问题"
+      }
+    ]
+  },
+  "crrdi-strategic-plan": {
+    "title": "研究数据韧性联盟发布最终战略规划",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "crrdi-strategic-plan",
+        "headline": "研究数据韧性联盟发布最终战略规划"
+      }
+    ]
+  },
+  "tahoe-100m": {
+    "title": "开放数据集意外爆红：Tahoe-100M 下载破百万",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "tahoe-100m",
+        "headline": "开放数据集意外爆红：Tahoe-100M 下载破百万"
+      }
+    ]
+  },
+  "wikimedia-1213": {
+    "title": "维基媒体社区：尼瓦尔手稿转写、秘鲁与新西兰的「图片笔友」",
+    "appearances": [
+      {
+        "date": "2026-12-13",
+        "anchor": "wikimedia-1213",
+        "headline": "维基媒体社区：尼瓦尔手稿转写、秘鲁与新西兰的「图片笔友」"
       }
     ]
   }
