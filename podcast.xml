@@ -26,6 +26,36 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 14 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-14.html</link>
+      <description>今天聊：GPT-6.3 Astra 发布第三天，三周半一次大升级，开发者纷纷换主力；Simon Willison 拆开它做的动画，发现没有视频模型，全靠代码；MiniMax 的实验显示，同一个模型换个外壳，分数接近，token 少了一半多。评论聊归藏听键盘声的反转、吴恩达的 AI 学习研究、代码写给 agent 看、华为超节点里的网卡之争，以及冯骥那句「稀缺的是模型」。
+
+章节：
+0:01 开场与头条预告
+0:49 快讯一：模型、工具与开放权重
+6:16 快讯二：研究、观点与行业
+14:05 快讯三：Jupyter 与开放科学
+16:32 重点一：Astra 第三天，升级速度与换主力
+19:00 重点二：Simon 拆开 Astra 的动画
+22:46 重点三：MiniMax Code，同一个模型换个外壳
+25:16 评论一：归藏听键盘声，一天反转好几回
+27:30 评论二：吴恩达，练习高四成八，闭卷低一成七
+29:33 评论三：代码写给 agent 看，人还剩什么
+33:23 评论四：华为超节点里的 Mellanox 网卡
+35:53 评论五：冯骥，稀缺的是模型，还是会用的人
+38:20 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-14.html</description>
+      <itunes:summary>今天聊：GPT-6.3 Astra 发布第三天，三周半一次大升级，开发者纷纷换主力；Simon Willison 拆开它做的动画，发现没有视频模型，全靠代码；MiniMax 的实验显示，同一个模型换个外壳，分数接近，token 少了一半多。评论聊归藏听键盘声的反转、吴恩达的 AI 学习研究、代码写给 agent 看、华为超节点里的网卡之争，以及冯骥那句「稀缺的是模型」。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-14.mp3" length="18547052" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 07:49:37 +0800</pubDate>
+      <itunes:duration>00:38:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 13 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-13.html</link>
       <description>今天聊：OpenAI 在数学仓库放出一批冲击数论顶级猜想的手稿；GPT-6.3 Astra 发布第二天，增长空前也开始降温；LangChain 用一个问题给 agent 分流，成本降了四成；开放权重之争出现新说法。评论聊 AI 能力的「悬垂」和收益怎么分，以及视频模型会不会被大模型吃掉。
@@ -1404,7 +1434,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sun, 13 Dec 2026 06:52:31 +0800</lastBuildDate>
-    <pubDate>Sun, 13 Dec 2026 06:52:26 +0800</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:49:41 +0800</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 07:49:37 +0800</pubDate>
   </channel>
 </rss>
