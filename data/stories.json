@@ -12655,7 +12655,7 @@
     ]
   },
   "gemini-4-neon": {
-    "title": "Gemini 4 Neon 登顶 Agents on Rails，按花费成编程模型第一",
+    "title": "Gemini 4 Neon API 用量猛涨，与「持久模式」之辩",
     "appearances": [
       {
         "date": "2026-11-19",
@@ -12761,6 +12761,11 @@
         "date": "2026-12-12",
         "anchor": "gemini-4-neon",
         "headline": "Gemini 4 Neon 登顶 Agents on Rails，按花费成编程模型第一"
+      },
+      {
+        "date": "2026-12-14",
+        "anchor": "gemini-4-neon",
+        "headline": "Gemini 4 Neon API 用量猛涨，与「持久模式」之辩"
       }
     ]
   },
@@ -18715,7 +18720,7 @@
     ]
   },
   "safe-ai-act": {
-    "title": "开放权重之争：Sacks 改写「Hugging Face 事件」，社区开始囤模型",
+    "title": "开放权重之争继续：「开放模型是言论自由」",
     "appearances": [
       {
         "date": "2026-12-08",
@@ -18736,6 +18741,11 @@
         "date": "2026-12-13",
         "anchor": "safe-ai-act",
         "headline": "开放权重之争：Sacks 改写「Hugging Face 事件」，社区开始囤模型"
+      },
+      {
+        "date": "2026-12-14",
+        "anchor": "safe-ai-act",
+        "headline": "开放权重之争继续：「开放模型是言论自由」"
       }
     ]
   },
@@ -18900,7 +18910,7 @@
     ]
   },
   "muse-ember-11": {
-    "title": "Muse Ember 1.1 后续：OpenRouter 第二，浏览器操作测试便宜五倍",
+    "title": "Muse Ember 1.1 修复提前停止与缓存命中率",
     "appearances": [
       {
         "date": "2026-12-09",
@@ -18916,6 +18926,11 @@
         "date": "2026-12-11",
         "anchor": "muse-ember-11",
         "headline": "Muse Ember 1.1 后续：OpenRouter 第二，浏览器操作测试便宜五倍"
+      },
+      {
+        "date": "2026-12-14",
+        "anchor": "muse-ember-11",
+        "headline": "Muse Ember 1.1 修复提前停止与缓存命中率"
       }
     ]
   },
@@ -19850,7 +19865,7 @@
     ]
   },
   "gpt-63-astra-reactions": {
-    "title": "GPT-6.3 Astra 第二天：增长空前、速度略降，评价开始分化",
+    "title": "Astra 后续：三周半一次大升级，开发者纷纷换主力",
     "appearances": [
       {
         "date": "2026-12-12",
@@ -19861,6 +19876,11 @@
         "date": "2026-12-13",
         "anchor": "gpt-63-astra-reactions",
         "headline": "GPT-6.3 Astra 第二天：增长空前、速度略降，评价开始分化"
+      },
+      {
+        "date": "2026-12-14",
+        "anchor": "gpt-63-astra-reactions",
+        "headline": "Astra 后续：三周半一次大升级，开发者纷纷换主力"
       }
     ]
   },
@@ -20025,7 +20045,7 @@
     ]
   },
   "buehler-supersonic-fracture": {
-    "title": "Buehler 超音速裂纹证明后续：4,489 条定理、单人作者",
+    "title": "Buehler：超音速断裂证明的「3D 解剖图」，4,000 多条定理",
     "appearances": [
       {
         "date": "2026-12-12",
@@ -20036,6 +20056,11 @@
         "date": "2026-12-13",
         "anchor": "buehler-supersonic-fracture",
         "headline": "Buehler 超音速裂纹证明后续：4,489 条定理、单人作者"
+      },
+      {
+        "date": "2026-12-14",
+        "anchor": "buehler-supersonic-fracture",
+        "headline": "Buehler：超音速断裂证明的「3D 解剖图」，4,000 多条定理"
       }
     ]
   },
@@ -20090,12 +20115,17 @@
     ]
   },
   "learnvector": {
-    "title": "吴恩达创办 LearnVector：「让人借 AI 变聪明」",
+    "title": "吴恩达：AI 聊天机器人不利于学习",
     "appearances": [
       {
         "date": "2026-12-12",
         "anchor": "learnvector",
         "headline": "吴恩达创办 LearnVector：「让人借 AI 变聪明」"
+      },
+      {
+        "date": "2026-12-14",
+        "anchor": "learnvector",
+        "headline": "吴恩达：AI 聊天机器人不利于学习"
       }
     ]
   },
@@ -20180,12 +20210,17 @@
     ]
   },
   "openai-math-1212": {
-    "title": "OpenAI 数学仓库新增 12 篇手稿：abc 猜想、扩展黎曼假设、Schanuel 猜想",
+    "title": "OpenAI 数学论文：中文圈的二次解读",
     "appearances": [
       {
         "date": "2026-12-13",
         "anchor": "openai-math-1212",
         "headline": "OpenAI 数学仓库新增 12 篇手稿：abc 猜想、扩展黎曼假设、Schanuel 猜想"
+      },
+      {
+        "date": "2026-12-14",
+        "anchor": "openai-math-1212",
+        "headline": "OpenAI 数学论文：中文圈的二次解读"
       }
     ]
   },
@@ -20200,12 +20235,17 @@
     ]
   },
   "astra-3d-video-1213": {
-    "title": "用 Astra 做 3D 与视频：从苏特罗浴场到《清明上河图》",
+    "title": "Simon 拆解 Astra 的动画与 3D：没有视频模型，全靠代码",
     "appearances": [
       {
         "date": "2026-12-13",
         "anchor": "astra-3d-video-1213",
         "headline": "用 Astra 做 3D 与视频：从苏特罗浴场到《清明上河图》"
+      },
+      {
+        "date": "2026-12-14",
+        "anchor": "astra-3d-video-1213",
+        "headline": "Simon 拆解 Astra 的动画与 3D：没有视频模型，全靠代码"
       }
     ]
   },
@@ -20426,6 +20466,206 @@
         "date": "2026-12-13",
         "anchor": "wikimedia-1213",
         "headline": "维基媒体社区：尼瓦尔手稿转写、秘鲁与新西兰的「图片笔友」"
+      }
+    ]
+  },
+  "astra-av-side-channel": {
+    "title": "听声还原打字、读唇语、看手势还原笔迹：Astra 的「侧信道」演示与反转",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "astra-av-side-channel",
+        "headline": "听声还原打字、读唇语、看手势还原笔迹：Astra 的「侧信道」演示与反转"
+      }
+    ]
+  },
+  "astra-chip-layout": {
+    "title": "Astra 做芯片与电路板布局：语义先行的「人工」布线",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "astra-chip-layout",
+        "headline": "Astra 做芯片与电路板布局：语义先行的「人工」布线"
+      }
+    ]
+  },
+  "trq212-agent-workflow": {
+    "title": "Thariq：复杂项目别一把梭，先 spec、再原型、再分块",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "trq212-agent-workflow",
+        "headline": "Thariq：复杂项目别一把梭，先 spec、再原型、再分块"
+      }
+    ]
+  },
+  "armin-language-for-nobody": {
+    "title": "Armin Ronacher：《A Language For Nobody》——agent 给 agent 造语言",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "armin-language-for-nobody",
+        "headline": "Armin Ronacher：《A Language For Nobody》——agent 给 agent 造语言"
+      }
+    ]
+  },
+  "minimax-harness-science": {
+    "title": "MiniMax Code：harness 是实验科学，同模型分数接近、token 少 57%",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "minimax-harness-science",
+        "headline": "MiniMax Code：harness 是实验科学，同模型分数接近、token 少 57%"
+      }
+    ]
+  },
+  "theo-ssh-tui": {
+    "title": "Theo：SSH 对 TUI 很糟，各家「远程控制」更糟",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "theo-ssh-tui",
+        "headline": "Theo：SSH 对 TUI 很糟，各家「远程控制」更糟"
+      }
+    ]
+  },
+  "claude-tools-1214": {
+    "title": "Claude Code 周边：AI Templates 破 180 万下载、/console 面板",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "claude-tools-1214",
+        "headline": "Claude Code 周边：AI Templates 破 180 万下载、/console 面板"
+      }
+    ]
+  },
+  "datasette-atproto": {
+    "title": "Datasette 支持「用 Bluesky 登录」",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "datasette-atproto",
+        "headline": "Datasette 支持「用 Bluesky 登录」"
+      }
+    ]
+  },
+  "huawei-mellanox-debate": {
+    "title": "华为超节点里的 Mellanox、被改名的 B300：Will DePue 与李博杰之争",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "huawei-mellanox-debate",
+        "headline": "华为超节点里的 Mellanox、被改名的 B300：Will DePue 与李博杰之争"
+      }
+    ]
+  },
+  "lecun-llm-offramp": {
+    "title": "LeCun 澄清：「我从没说 LLM 是死路」",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "lecun-llm-offramp",
+        "headline": "LeCun 澄清：「我从没说 LLM 是死路」"
+      }
+    ]
+  },
+  "papers-1214": {
+    "title": "今日论文：agent 记忆、自进化 harness 与搜索引擎基准",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "papers-1214",
+        "headline": "今日论文：agent 记忆、自进化 harness 与搜索引擎基准"
+      }
+    ]
+  },
+  "open-models-1214": {
+    "title": "开放模型：MoGe-2、KERMT、本地音乐与实时语音",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "open-models-1214",
+        "headline": "开放模型：MoGe-2、KERMT、本地音乐与实时语音"
+      }
+    ]
+  },
+  "fengji-sota-debate": {
+    "title": "冯骥之争：SOTA 模型稀缺，还是会用 AI 的人稀缺？",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "fengji-sota-debate",
+        "headline": "冯骥之争：SOTA 模型稀缺，还是会用 AI 的人稀缺？"
+      }
+    ]
+  },
+  "mollick-1214": {
+    "title": "Mollick：用 Astra 遍历 1,012 个行业，以及企业部署的「思想实验」",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "mollick-1214",
+        "headline": "Mollick：用 Astra 遍历 1,012 个行业，以及企业部署的「思想实验」"
+      }
+    ]
+  },
+  "ai-slop-craft-1214": {
+    "title": "「别用 AI 批量生产 slop」：Logan 与安替的两种不满",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "ai-slop-craft-1214",
+        "headline": "「别用 AI 批量生产 slop」：Logan 与安替的两种不满"
+      }
+    ]
+  },
+  "deployco-fde": {
+    "title": "驻场工程（FDE）成热门：Anthropic 合资公司 Ode 的打法与开源 FDE Cookbook",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "deployco-fde",
+        "headline": "驻场工程（FDE）成热门：Anthropic 合资公司 Ode 的打法与开源 FDE Cookbook"
+      }
+    ]
+  },
+  "industry-misc-1214": {
+    "title": "其他",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "industry-misc-1214",
+        "headline": "其他"
+      }
+    ]
+  },
+  "jupyter-1214": {
+    "title": "今日无重要更新；Claude Code 修复大文件 notebook 解析",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "jupyter-1214",
+        "headline": "今日无重要更新；Claude Code 修复大文件 notebook 解析"
+      }
+    ]
+  },
+  "alzheimer-image-audit": {
+    "title": "用不到 100 美元的 AI 排查阿尔茨海默病论文图片复用？",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "alzheimer-image-audit",
+        "headline": "用不到 100 美元的 AI 排查阿尔茨海默病论文图片复用？"
+      }
+    ]
+  },
+  "wikimedia-1214": {
+    "title": "维基媒体：东帝汶的 AI 素养工作坊，及非洲社区动态",
+    "appearances": [
+      {
+        "date": "2026-12-14",
+        "anchor": "wikimedia-1214",
+        "headline": "维基媒体：东帝汶的 AI 素养工作坊，及非洲社区动态"
       }
     ]
   }
