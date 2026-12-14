@@ -1,0 +1,72 @@
+{
+ "title": "12 月 15 日 AI 播报",
+ "summary": "今天聊：OpenAI 推出 Skydive，说句话就替你操作 Mac；DeepSeek 突然发布并开源 V4.1-Flash-1214，写明用英伟达和昇腾 950DT 联合训练，算力之争再起；Gemini 和 LangChain 把助手改成会主动找你的持久 agent。评论聊推理优化的「半衰期」、Dean Ball 用保险管前沿 AI 的提议，以及 Dario Amodei 在《60 Minutes》谈 AI 发现加密隐患。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1490.232,
+ "size": 11922092,
+ "src": "https://audio.chunlin.ch/ep/2026-12-15.mp3",
+ "pubDate": "2026-12-15T06:50:50+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与头条预告",
+   "group": "今日快讯"
+  },
+  {
+   "t": 60.092,
+   "title": "快讯一：ChatGPT 额度合并与 agent 工具",
+   "group": "今日快讯"
+  },
+  {
+   "t": 213.624,
+   "title": "快讯二：Astra 第四天",
+   "group": "今日快讯"
+  },
+  {
+   "t": 322.076,
+   "title": "快讯三：研究、开放模型与行业",
+   "group": "今日快讯"
+  },
+  {
+   "t": 449.0,
+   "title": "快讯四：政策、Jupyter 与开放知识",
+   "group": "今日快讯"
+  },
+  {
+   "t": 582.612,
+   "title": "重点一：Skydive，电脑操作改成看直播",
+   "group": "今日重点"
+  },
+  {
+   "t": 760.794,
+   "title": "重点二：DeepSeek 新版 Flash 与算力之争",
+   "group": "今日重点"
+  },
+  {
+   "t": 960.5,
+   "title": "重点三：持久 agent，从你问它答到它来找你",
+   "group": "今日重点"
+  },
+  {
+   "t": 1105.282,
+   "title": "评论一：推理优化的半衰期",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1236.7,
+   "title": "评论二：用保险给前沿 AI 定价",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1340.522,
+   "title": "评论三：Dario 和加密隐患",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1464.144,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}

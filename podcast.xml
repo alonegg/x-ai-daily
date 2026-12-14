@@ -26,6 +26,35 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 15 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-15.html</link>
+      <description>今天聊：OpenAI 推出 Skydive，说句话就替你操作 Mac；DeepSeek 突然发布并开源 V4.1-Flash-1214，写明用英伟达和昇腾 950DT 联合训练，算力之争再起；Gemini 和 LangChain 把助手改成会主动找你的持久 agent。评论聊推理优化的「半衰期」、Dean Ball 用保险管前沿 AI 的提议，以及 Dario Amodei 在《60 Minutes》谈 AI 发现加密隐患。
+
+章节：
+0:01 开场与头条预告
+1:00 快讯一：ChatGPT 额度合并与 agent 工具
+3:34 快讯二：Astra 第四天
+5:22 快讯三：研究、开放模型与行业
+7:29 快讯四：政策、Jupyter 与开放知识
+9:43 重点一：Skydive，电脑操作改成看直播
+12:41 重点二：DeepSeek 新版 Flash 与算力之争
+16:00 重点三：持久 agent，从你问它答到它来找你
+18:25 评论一：推理优化的半衰期
+20:37 评论二：用保险给前沿 AI 定价
+22:21 评论三：Dario 和加密隐患
+24:24 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-15.html</description>
+      <itunes:summary>今天聊：OpenAI 推出 Skydive，说句话就替你操作 Mac；DeepSeek 突然发布并开源 V4.1-Flash-1214，写明用英伟达和昇腾 950DT 联合训练，算力之争再起；Gemini 和 LangChain 把助手改成会主动找你的持久 agent。评论聊推理优化的「半衰期」、Dean Ball 用保险管前沿 AI 的提议，以及 Dario Amodei 在《60 Minutes》谈 AI 发现加密隐患。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-15.mp3" length="11922092" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:50:50 +0800</pubDate>
+      <itunes:duration>00:24:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 14 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-14.html</link>
       <description>今天聊：GPT-6.3 Astra 发布第三天，三周半一次大升级，开发者纷纷换主力；Simon Willison 拆开它做的动画，发现没有视频模型，全靠代码；MiniMax 的实验显示，同一个模型换个外壳，分数接近，token 少了一半多。评论聊归藏听键盘声的反转、吴恩达的 AI 学习研究、代码写给 agent 看、华为超节点里的网卡之争，以及冯骥那句「稀缺的是模型」。
@@ -1434,7 +1463,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Mon, 14 Dec 2026 07:49:41 +0800</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 07:49:37 +0800</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:50:56 +0800</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 06:50:50 +0800</pubDate>
   </channel>
 </rss>
