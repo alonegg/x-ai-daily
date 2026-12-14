@@ -18520,7 +18520,7 @@
     ]
   },
   "neurips-2026": {
-    "title": "NeurIPS 2026 后续：投稿涨 42%，两三成论文疑似 AI 写",
+    "title": "NeurIPS 2026 后续：Harbor 成 agent 评测事实标准，一道好题卖 3,000 到 1 万美元",
     "appearances": [
       {
         "date": "2026-12-08",
@@ -18536,6 +18536,11 @@
         "date": "2026-12-12",
         "anchor": "neurips-2026",
         "headline": "NeurIPS 2026 后续：投稿涨 42%，两三成论文疑似 AI 写"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "neurips-2026",
+        "headline": "NeurIPS 2026 后续：Harbor 成 agent 评测事实标准，一道好题卖 3,000 到 1 万美元"
       }
     ]
   },
@@ -18720,7 +18725,7 @@
     ]
   },
   "safe-ai-act": {
-    "title": "开放权重之争继续：「开放模型是言论自由」",
+    "title": "开源 AI 立法之争：SAFE AI Act、TRACE Act 与「OSAI Defense」",
     "appearances": [
       {
         "date": "2026-12-08",
@@ -18746,6 +18751,11 @@
         "date": "2026-12-14",
         "anchor": "safe-ai-act",
         "headline": "开放权重之争继续：「开放模型是言论自由」"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "safe-ai-act",
+        "headline": "开源 AI 立法之争：SAFE AI Act、TRACE Act 与「OSAI Defense」"
       }
     ]
   },
@@ -19000,7 +19010,7 @@
     ]
   },
   "persistent-agents": {
-    "title": "持久 agent 后续：选平台的三根支柱，LangChain 被指在「微转向」",
+    "title": "LangChain：应用内助手改造成持久 agent，Engine 进 Slack",
     "appearances": [
       {
         "date": "2026-12-09",
@@ -19016,6 +19026,11 @@
         "date": "2026-12-11",
         "anchor": "persistent-agents",
         "headline": "持久 agent 后续：选平台的三根支柱，LangChain 被指在「微转向」"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "persistent-agents",
+        "headline": "LangChain：应用内助手改造成持久 agent，Engine 进 Slack"
       }
     ]
   },
@@ -19540,7 +19555,7 @@
     ]
   },
   "okfn-igf-2026": {
-    "title": "OKFN、ORCID 与 Pensoft",
+    "title": "OKFN 在 IGF 2026 谈信息公地基础设施；ORCID、Pensoft 动态",
     "appearances": [
       {
         "date": "2026-12-10",
@@ -19556,6 +19571,11 @@
         "date": "2026-12-12",
         "anchor": "okfn-igf-2026",
         "headline": "OKFN、ORCID 与 Pensoft"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "okfn-igf-2026",
+        "headline": "OKFN 在 IGF 2026 谈信息公地基础设施；ORCID、Pensoft 动态"
       }
     ]
   },
@@ -19865,7 +19885,7 @@
     ]
   },
   "gpt-63-astra-reactions": {
-    "title": "Astra 后续：三周半一次大升级，开发者纷纷换主力",
+    "title": "SemiAnalysis 实测：Astra 额度确是 3 倍，编程口碑分化",
     "appearances": [
       {
         "date": "2026-12-12",
@@ -19881,6 +19901,11 @@
         "date": "2026-12-14",
         "anchor": "gpt-63-astra-reactions",
         "headline": "Astra 后续：三周半一次大升级，开发者纷纷换主力"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "gpt-63-astra-reactions",
+        "headline": "SemiAnalysis 实测：Astra 额度确是 3 倍，编程口碑分化"
       }
     ]
   },
@@ -20180,12 +20205,17 @@
     ]
   },
   "connected-data-1212": {
-    "title": "自动生成的语义层不等于本体工程",
+    "title": "Connected Data：企业本体要有治理闭环，知识图谱要「先问问题」",
     "appearances": [
       {
         "date": "2026-12-12",
         "anchor": "connected-data-1212",
         "headline": "自动生成的语义层不等于本体工程"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "connected-data-1212",
+        "headline": "Connected Data：企业本体要有治理闭环，知识图谱要「先问问题」"
       }
     ]
   },
@@ -20235,7 +20265,7 @@
     ]
   },
   "astra-3d-video-1213": {
-    "title": "Simon 拆解 Astra 的动画与 3D：没有视频模型，全靠代码",
+    "title": "用 Astra 复原圆明园，以及《Afterlight》的提示词心法",
     "appearances": [
       {
         "date": "2026-12-13",
@@ -20246,6 +20276,11 @@
         "date": "2026-12-14",
         "anchor": "astra-3d-video-1213",
         "headline": "Simon 拆解 Astra 的动画与 3D：没有视频模型，全靠代码"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "astra-3d-video-1213",
+        "headline": "用 Astra 复原圆明园，以及《Afterlight》的提示词心法"
       }
     ]
   },
@@ -20550,12 +20585,17 @@
     ]
   },
   "huawei-mellanox-debate": {
-    "title": "华为超节点里的 Mellanox、被改名的 B300：Will DePue 与李博杰之争",
+    "title": "昇腾与 Blackwell：DeepSeek 到底有多少算力",
     "appearances": [
       {
         "date": "2026-12-14",
         "anchor": "huawei-mellanox-debate",
         "headline": "华为超节点里的 Mellanox、被改名的 B300：Will DePue 与李博杰之争"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "huawei-mellanox-debate",
+        "headline": "昇腾与 Blackwell：DeepSeek 到底有多少算力"
       }
     ]
   },
@@ -20650,12 +20690,17 @@
     ]
   },
   "alzheimer-image-audit": {
-    "title": "用不到 100 美元的 AI 排查阿尔茨海默病论文图片复用？",
+    "title": "Paul Graham：AI 下一步会去读人文社科论文",
     "appearances": [
       {
         "date": "2026-12-14",
         "anchor": "alzheimer-image-audit",
         "headline": "用不到 100 美元的 AI 排查阿尔茨海默病论文图片复用？"
+      },
+      {
+        "date": "2026-12-15",
+        "anchor": "alzheimer-image-audit",
+        "headline": "Paul Graham：AI 下一步会去读人文社科论文"
       }
     ]
   },
@@ -20666,6 +20711,216 @@
         "date": "2026-12-14",
         "anchor": "wikimedia-1214",
         "headline": "维基媒体：东帝汶的 AI 素养工作坊，及非洲社区动态"
+      }
+    ]
+  },
+  "openai-skydive": {
+    "title": "OpenAI 推出 Skydive：说话或打字，它直接操作你的 Mac",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "openai-skydive",
+        "headline": "OpenAI 推出 Skydive：说话或打字，它直接操作你的 Mac"
+      }
+    ]
+  },
+  "chatgpt-chat-work-merge": {
+    "title": "ChatGPT 合并 Chat 和 Work：只有 Instant 文字聊天不扣额度",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "chatgpt-chat-work-merge",
+        "headline": "ChatGPT 合并 Chat 和 Work：只有 Instant 文字聊天不扣额度"
+      }
+    ]
+  },
+  "deepseek-v41-flash-1214": {
+    "title": "DeepSeek 发布并开源 V4.1-Flash-1214：并行工具调用、后台操作电脑",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "deepseek-v41-flash-1214",
+        "headline": "DeepSeek 发布并开源 V4.1-Flash-1214：并行工具调用、后台操作电脑"
+      }
+    ]
+  },
+  "deepseek-route-rumor": {
+    "title": "DeepSeek 新旗舰为何迟迟不来？一则未经证实的「路线之争」",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "deepseek-route-rumor",
+        "headline": "DeepSeek 新旗舰为何迟迟不来？一则未经证实的「路线之争」"
+      }
+    ]
+  },
+  "gemini-agent-app": {
+    "title": "Google 新版 Gemini agent：一条长对话、每日简报、iMessage 接入",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "gemini-agent-app",
+        "headline": "Google 新版 Gemini agent：一条长对话、每日简报、iMessage 接入"
+      }
+    ]
+  },
+  "devin-outcomes": {
+    "title": "Cognition 推出 Devin Outcomes：给 agent 一个可衡量的目标",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "devin-outcomes",
+        "headline": "Cognition 推出 Devin Outcomes：给 agent 一个可衡量的目标"
+      }
+    ]
+  },
+  "claude-code-auto-compact": {
+    "title": "Claude Code：自动压缩改为后台预先进行",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "claude-code-auto-compact",
+        "headline": "Claude Code：自动压缩改为后台预先进行"
+      }
+    ]
+  },
+  "agent-tools-1215": {
+    "title": "Legora Atlas、NVIDIA NOOA、Gemini Decisions API：agent 工具零讯",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "agent-tools-1215",
+        "headline": "Legora Atlas、NVIDIA NOOA、Gemini Decisions API：agent 工具零讯"
+      }
+    ]
+  },
+  "dev-tools-1215": {
+    "title": "开发工具零讯：T3 Code 破 10 万星、Xbox 应用用 Rust 重写、shot-scraper video",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "dev-tools-1215",
+        "headline": "开发工具零讯：T3 Code 破 10 万星、Xbox 应用用 Rust 重写、shot-scraper video"
+      }
+    ]
+  },
+  "ai-workflow-tips-1215": {
+    "title": "用法与组合：Tobi 的「10 倍提示词」、Shopify 的无限 token 建议",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "ai-workflow-tips-1215",
+        "headline": "用法与组合：Tobi 的「10 倍提示词」、Shopify 的无限 token 建议"
+      }
+    ]
+  },
+  "dario-60-minutes": {
+    "title": "Dario Amodei《60 Minutes》：加密隐患、放缓下一代、「AI 更像药物设计」",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "dario-60-minutes",
+        "headline": "Dario Amodei《60 Minutes》：加密隐患、放缓下一代、「AI 更像药物设计」"
+      }
+    ]
+  },
+  "ai-insurance-dean-ball": {
+    "title": "Dean Ball：保险会是前沿 AI 治理的答案吗",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "ai-insurance-dean-ball",
+        "headline": "Dean Ball：保险会是前沿 AI 治理的答案吗"
+      }
+    ]
+  },
+  "deepmind-ai-governance-papers": {
+    "title": "DeepMind 两篇：「AI 是一种资源」与 AI 社区自治实验",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "deepmind-ai-governance-papers",
+        "headline": "DeepMind 两篇：「AI 是一种资源」与 AI 社区自治实验"
+      }
+    ]
+  },
+  "ai-views-1215": {
+    "title": "观点零讯：DHH 谈风险容忍、Mollick 谈「棘手问题」、Armin 谈企业鸿沟",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "ai-views-1215",
+        "headline": "观点零讯：DHH 谈风险容忍、Mollick 谈「棘手问题」、Armin 谈企业鸿沟"
+      }
+    ]
+  },
+  "inference-half-life": {
+    "title": "推理优势的「半衰期」：agent 让推理优化商品化",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "inference-half-life",
+        "headline": "推理优势的「半衰期」：agent 让推理优化商品化"
+      }
+    ]
+  },
+  "nvidia-blogs-1215": {
+    "title": "NVIDIA 两篇技术博客：MLPerf 强化学习训练与 cuOpt 算法发现",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "nvidia-blogs-1215",
+        "headline": "NVIDIA 两篇技术博客：MLPerf 强化学习训练与 cuOpt 算法发现"
+      }
+    ]
+  },
+  "ibm-proginf": {
+    "title": "IBM Programmatic Inference：把请求编译成会自检的程序",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "ibm-proginf",
+        "headline": "IBM Programmatic Inference：把请求编译成会自检的程序"
+      }
+    ]
+  },
+  "papers-1215": {
+    "title": "论文与开放模型零讯：机器人技能共享、双臂时机、医疗 MoE",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "papers-1215",
+        "headline": "论文与开放模型零讯：机器人技能共享、双臂时机、医疗 MoE"
+      }
+    ]
+  },
+  "industry-misc-1215": {
+    "title": "Perplexity 新一轮融资由英伟达领投，估值 350 亿美元",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "industry-misc-1215",
+        "headline": "Perplexity 新一轮融资由英伟达领投，估值 350 亿美元"
+      }
+    ]
+  },
+  "jupyter-1215": {
+    "title": "pyOpenSci 转发 PyCon US 2027 维护者峰会征稿；Claude Code 修复无 ID 的 notebook 单元格问题",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "jupyter-1215",
+        "headline": "pyOpenSci 转发 PyCon US 2027 维护者峰会征稿；Claude Code 修复无 ID 的 notebook 单元格问题"
+      }
+    ]
+  },
+  "wikimedia-1215": {
+    "title": "阿美语第一份 AI 入门词汇表",
+    "appearances": [
+      {
+        "date": "2026-12-15",
+        "anchor": "wikimedia-1215",
+        "headline": "阿美语第一份 AI 入门词汇表"
       }
     ]
   }
