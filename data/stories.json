@@ -18520,7 +18520,7 @@
     ]
   },
   "neurips-2026": {
-    "title": "NeurIPS 2026 后续：Harbor 成 agent 评测事实标准，一道好题卖 3,000 到 1 万美元",
+    "title": "Harbor 团队成立 Manifest，种子轮 6,000 万美元",
     "appearances": [
       {
         "date": "2026-12-08",
@@ -18541,6 +18541,11 @@
         "date": "2026-12-15",
         "anchor": "neurips-2026",
         "headline": "NeurIPS 2026 后续：Harbor 成 agent 评测事实标准，一道好题卖 3,000 到 1 万美元"
+      },
+      {
+        "date": "2026-12-16",
+        "anchor": "neurips-2026",
+        "headline": "Harbor 团队成立 Manifest，种子轮 6,000 万美元"
       }
     ]
   },
@@ -18725,7 +18730,7 @@
     ]
   },
   "safe-ai-act": {
-    "title": "开源 AI 立法之争：SAFE AI Act、TRACE Act 与「OSAI Defense」",
+    "title": "开放权重之争：《华盛顿邮报》社论、Clem 回怼 Dario、GPU 分布",
     "appearances": [
       {
         "date": "2026-12-08",
@@ -18756,6 +18761,11 @@
         "date": "2026-12-15",
         "anchor": "safe-ai-act",
         "headline": "开源 AI 立法之争：SAFE AI Act、TRACE Act 与「OSAI Defense」"
+      },
+      {
+        "date": "2026-12-16",
+        "anchor": "safe-ai-act",
+        "headline": "开放权重之争：《华盛顿邮报》社论、Clem 回怼 Dario、GPU 分布"
       }
     ]
   },
@@ -19885,7 +19895,7 @@
     ]
   },
   "gpt-63-astra-reactions": {
-    "title": "SemiAnalysis 实测：Astra 额度确是 3 倍，编程口碑分化",
+    "title": "Astra 实战：重建碎纸、修性能 bug，以及「开源」的边界",
     "appearances": [
       {
         "date": "2026-12-12",
@@ -19906,6 +19916,11 @@
         "date": "2026-12-15",
         "anchor": "gpt-63-astra-reactions",
         "headline": "SemiAnalysis 实测：Astra 额度确是 3 倍，编程口碑分化"
+      },
+      {
+        "date": "2026-12-16",
+        "anchor": "gpt-63-astra-reactions",
+        "headline": "Astra 实战：重建碎纸、修性能 bug，以及「开源」的边界"
       }
     ]
   },
@@ -20445,12 +20460,17 @@
     ]
   },
   "ai-eats-saas": {
-    "title": "AI 吃掉 SaaS？",
+    "title": "SaaS 增长数据：越小的公司掉得越狠",
     "appearances": [
       {
         "date": "2026-12-13",
         "anchor": "ai-eats-saas",
         "headline": "AI 吃掉 SaaS？"
+      },
+      {
+        "date": "2026-12-16",
+        "anchor": "ai-eats-saas",
+        "headline": "SaaS 增长数据：越小的公司掉得越狠"
       }
     ]
   },
@@ -20715,12 +20735,17 @@
     ]
   },
   "openai-skydive": {
-    "title": "OpenAI 推出 Skydive：说话或打字，它直接操作你的 Mac",
+    "title": "Skydive 第二天：Minecraft 里「偷看攻略」、GeoGuessr 近满分，以及「卷效率」之争",
     "appearances": [
       {
         "date": "2026-12-15",
         "anchor": "openai-skydive",
         "headline": "OpenAI 推出 Skydive：说话或打字，它直接操作你的 Mac"
+      },
+      {
+        "date": "2026-12-16",
+        "anchor": "openai-skydive",
+        "headline": "Skydive 第二天：Minecraft 里「偷看攻略」、GeoGuessr 近满分，以及「卷效率」之争"
       }
     ]
   },
@@ -20921,6 +20946,296 @@
         "date": "2026-12-15",
         "anchor": "wikimedia-1215",
         "headline": "阿美语第一份 AI 入门词汇表"
+      }
+    ]
+  },
+  "anthropic-agent-teams": {
+    "title": "Anthropic Institute 报告：agent 数量已远超员工，团队越大越快但收益递减",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "anthropic-agent-teams",
+        "headline": "Anthropic Institute 报告：agent 数量已远超员工，团队越大越快但收益递减"
+      }
+    ]
+  },
+  "claude-docs-chaos-loop": {
+    "title": "Claude Docs 上线复盘：让 Claude 连续两周「搞破坏」，20 亿次请求只出 60 次服务器错误",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "claude-docs-chaos-loop",
+        "headline": "Claude Docs 上线复盘：让 Claude 连续两周「搞破坏」，20 亿次请求只出 60 次服务器错误"
+      }
+    ]
+  },
+  "claude-product-1216": {
+    "title": "Claude 产品零讯：/eval-builder 评测代码审查、Claude Code 语音对话、直播「广播模式」、手机桌面小组件",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "claude-product-1216",
+        "headline": "Claude 产品零讯：/eval-builder 评测代码审查、Claude Code 语音对话、直播「广播模式」、手机桌面小组件"
+      }
+    ]
+  },
+  "anthropic-policy-1216": {
+    "title": "Anthropic 政策两篇：嵌入式评估者立法七原则；与 OpenAI、Meta 联手打掉俄罗斯「骗招」网络",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "anthropic-policy-1216",
+        "headline": "Anthropic 政策两篇：嵌入式评估者立法七原则；与 OpenAI、Meta 联手打掉俄罗斯「骗招」网络"
+      }
+    ]
+  },
+  "openai-human-understanding": {
+    "title": "OpenAI 对齐负责人：为了让人类看得懂，宁可接受更慢的进展",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "openai-human-understanding",
+        "headline": "OpenAI 对齐负责人：为了让人类看得懂，宁可接受更慢的进展"
+      }
+    ]
+  },
+  "gpt6-cyber-weird-machine": {
+    "title": "GPT-6 Cyber 提出「动态怪异机器编程」：漏洞利用按目标实时状态现场定制",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "gpt6-cyber-weird-machine",
+        "headline": "GPT-6 Cyber 提出「动态怪异机器编程」：漏洞利用按目标实时状态现场定制"
+      }
+    ]
+  },
+  "openai-enterprise-signals": {
+    "title": "OpenAI 企业报告：头部企业与普通企业差距半年扩大近三分之二",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "openai-enterprise-signals",
+        "headline": "OpenAI 企业报告：头部企业与普通企业差距半年扩大近三分之二"
+      }
+    ]
+  },
+  "gemini-decision-2": {
+    "title": "Gemini Decision 2 与 Nemotron 3.5 Decision：不写字、直接给每个选项打概率",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "gemini-decision-2",
+        "headline": "Gemini Decision 2 与 Nemotron 3.5 Decision：不写字、直接给每个选项打概率"
+      }
+    ]
+  },
+  "lyria-4": {
+    "title": "Lyria 4：先列歌曲大纲，可以只改一段、换一件乐器，API 每次 0.1 美元",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "lyria-4",
+        "headline": "Lyria 4：先列歌曲大纲，可以只改一段、换一件乐器，API 每次 0.1 美元"
+      }
+    ]
+  },
+  "gemini-4-science": {
+    "title": "Gemini 4 帮科学家做研究：3D 被动量子存储证明、CASP17 结构预测、63 个合并进上游的模拟软件提速补丁",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "gemini-4-science",
+        "headline": "Gemini 4 帮科学家做研究：3D 被动量子存储证明、CASP17 结构预测、63 个合并进上游的模拟软件提速补丁"
+      }
+    ]
+  },
+  "google-ai-studio-1216": {
+    "title": "Google AI Studio：免费上线应用从 2 个增至 10 个，加数据库查看器和访问分析",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "google-ai-studio-1216",
+        "headline": "Google AI Studio：免费上线应用从 2 个增至 10 个，加数据库查看器和访问分析"
+      }
+    ]
+  },
+  "deep-agents-benchmark": {
+    "title": "LangChain 拿 Deep Agents 对比 Pi、Codex、Claude Code：分数相当、成本更低",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "deep-agents-benchmark",
+        "headline": "LangChain 拿 Deep Agents 对比 Pi、Codex、Claude Code：分数相当、成本更低"
+      }
+    ]
+  },
+  "chaos-monkey-bench": {
+    "title": "混沌猴子基准：故障注入下，五个编码 agent 的成功率与成本",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "chaos-monkey-bench",
+        "headline": "混沌猴子基准：故障注入下，五个编码 agent 的成功率与成本"
+      }
+    ]
+  },
+  "sakana-code": {
+    "title": "Sakana AI 开源 coding agent「Sakana Code」，编排模型 Fugu Max v2 上线",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "sakana-code",
+        "headline": "Sakana AI 开源 coding agent「Sakana Code」，编排模型 Fugu Max v2 上线"
+      }
+    ]
+  },
+  "kenn-software": {
+    "title": "Wes McKinney 的 Kenn 桌面应用开放私测：六个本地优先工具管 agent 的「杂事」",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "kenn-software",
+        "headline": "Wes McKinney 的 Kenn 桌面应用开放私测：六个本地优先工具管 agent 的「杂事」"
+      }
+    ]
+  },
+  "agent-engineering-1216": {
+    "title": "agent 工程零讯：Netflix 给 agent 套沙箱、Mitchell Hashimoto 谈「读不读代码」、Grok Build 谈重构开发流程",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "agent-engineering-1216",
+        "headline": "agent 工程零讯：Netflix 给 agent 套沙箱、Mitchell Hashimoto 谈「读不读代码」、Grok Build 谈重构开发流程"
+      }
+    ]
+  },
+  "local-models-1216": {
+    "title": "本地模型之争：Mollick 说本地不是个人 agent 的未来，下载数据却显示本地格式激增",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "local-models-1216",
+        "headline": "本地模型之争：Mollick 说本地不是个人 agent 的未来，下载数据却显示本地格式激增"
+      }
+    ]
+  },
+  "open-models-1216": {
+    "title": "开放模型零讯：Qwen4-35B 与 Ergo 的 NVFP4 版、苹果 SimpleFold2、复旦 OpenOCRv2、WeatherNext 2 进 Transformers",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "open-models-1216",
+        "headline": "开放模型零讯：Qwen4-35B 与 Ergo 的 NVFP4 版、苹果 SimpleFold2、复旦 OpenOCRv2、WeatherNext 2 进 Transformers"
+      }
+    ]
+  },
+  "video-models-1216": {
+    "title": "视频模型：PixVerse V7 单次生成 60 秒，可灵 4.5 预览版",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "video-models-1216",
+        "headline": "视频模型：PixVerse V7 单次生成 60 秒，可灵 4.5 预览版"
+      }
+    ]
+  },
+  "papers-1216": {
+    "title": "论文与技术博客零讯",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "papers-1216",
+        "headline": "论文与技术博客零讯"
+      }
+    ]
+  },
+  "ai-views-1216": {
+    "title": "观点零讯：Mollick 谈「过时的最佳实践」与用户调查、Gowers 谈「数学被解决了吗」、Sarah Drasner 谈 WebAssembly",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "ai-views-1216",
+        "headline": "观点零讯：Mollick 谈「过时的最佳实践」与用户调查、Gowers 谈「数学被解决了吗」、Sarah Drasner 谈 WebAssembly"
+      }
+    ]
+  },
+  "industry-misc-1216": {
+    "title": "公司与产品零讯：苹果智能在中国上线接入千问、Lovable 估值 130 亿美元、Halter 融资",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "industry-misc-1216",
+        "headline": "公司与产品零讯：苹果智能在中国上线接入千问、Lovable 估值 130 亿美元、Halter 融资"
+      }
+    ]
+  },
+  "jupyterlab-47": {
+    "title": "JupyterLab 4.7、Notebook 7.7、JupyterLite 0.9 同日发布；Plottery 让 Matplotlib 图在 notebook 里可拖可改",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "jupyterlab-47",
+        "headline": "JupyterLab 4.7、Notebook 7.7、JupyterLite 0.9 同日发布；Plottery 让 Matplotlib 图在 notebook 里可拖可改"
+      }
+    ]
+  },
+  "kenn-software-people": {
+    "title": "Wes McKinney：Kenn Software 桌面应用进入私测",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "kenn-software-people",
+        "headline": "Wes McKinney：Kenn Software 桌面应用进入私测"
+      }
+    ]
+  },
+  "openalex-2026": {
+    "title": "OpenAlex 年度回顾：4.4 亿条无 DOI 引用被找回；OA 颜色分类暂不改",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "openalex-2026",
+        "headline": "OpenAlex 年度回顾：4.4 亿条无 DOI 引用被找回；OA 颜色分类暂不改"
+      }
+    ]
+  },
+  "buehler-formalgen": {
+    "title": "MIT FormalGen：用 Lean 验证的物理机制像积木一样拼",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "buehler-formalgen",
+        "headline": "MIT FormalGen：用 Lean 验证的物理机制像积木一样拼"
+      }
+    ]
+  },
+  "orcid-pensoft-1216": {
+    "title": "ORCID 选出 2027 年董事；Pensoft 牵头 EU 可复现性项目 CATALYST 的传播工作",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "orcid-pensoft-1216",
+        "headline": "ORCID 选出 2027 年董事；Pensoft 牵头 EU 可复现性项目 CATALYST 的传播工作"
+      }
+    ]
+  },
+  "wikimedia-1216": {
+    "title": "维基媒体：孟加拉政府照片进入 Commons 后 14 个月被浏览 3,070 万次",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "wikimedia-1216",
+        "headline": "维基媒体：孟加拉政府照片进入 Commons 后 14 个月被浏览 3,070 万次"
+      }
+    ]
+  },
+  "reading-tools-1216": {
+    "title": "阅读与知识工具：Matuschak 的「注释提升」、Joel Chan 调研新型研究机构、Mollick 呼吁开放 Google Books",
+    "appearances": [
+      {
+        "date": "2026-12-16",
+        "anchor": "reading-tools-1216",
+        "headline": "阅读与知识工具：Matuschak 的「注释提升」、Joel Chan 调研新型研究机构、Mollick 呼吁开放 Google Books"
       }
     ]
   }
