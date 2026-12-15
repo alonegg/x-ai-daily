@@ -1,0 +1,77 @@
+{
+ "title": "12 月 16 日 AI 播报",
+ "summary": "今天聊：Anthropic 公开内部数据，agent 数量已是员工的八倍；OpenAI 演示 AI 边攻击边改写漏洞利用；Google 和英伟达把「决策模型」做成单独一类。评论聊 SaaS 增速下滑、OpenAI 说宁可放慢，以及本地模型到底有没有未来。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1427.4,
+ "size": 11419436,
+ "src": "https://audio.chunlin.ch/ep/2026-12-16.mp3",
+ "pubDate": "2026-12-16T06:59:00+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与头条预告",
+   "group": "今日快讯"
+  },
+  {
+   "t": 57.468,
+   "title": "快讯一：Google 的音乐模型、科研案例和开放模型",
+   "group": "今日快讯"
+  },
+  {
+   "t": 182.912,
+   "title": "快讯二：工具、agent 工程与公司动态",
+   "group": "今日快讯"
+  },
+  {
+   "t": 351.076,
+   "title": "快讯三：Jupyter 与开放科学",
+   "group": "今日快讯"
+  },
+  {
+   "t": 443.448,
+   "title": "重点一：Anthropic 的 agent 已是员工的八倍",
+   "group": "今日重点"
+  },
+  {
+   "t": 628.842,
+   "title": "重点二：Claude Docs 上线前，让 Claude 连续两周搞破坏",
+   "group": "今日重点"
+  },
+  {
+   "t": 771.744,
+   "title": "重点三：GPT 六 Cyber，漏洞利用可以边打边改",
+   "group": "今日重点"
+  },
+  {
+   "t": 884.106,
+   "title": "重点四：「决策模型」成了单独一类",
+   "group": "今日重点"
+  },
+  {
+   "t": 1015.084,
+   "title": "重点五：Skydive 第二天，Minecraft 里偷看攻略",
+   "group": "今日重点"
+  },
+  {
+   "t": 1125.69,
+   "title": "评论一：小 SaaS 增速几乎归零，是 AI 干的吗",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1221.3,
+   "title": "评论二：OpenAI 说，宁可放慢也要看得懂",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1320.466,
+   "title": "评论三：本地模型到底有没有未来",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1405.38,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}

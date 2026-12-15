@@ -26,6 +26,36 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 16 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-16.html</link>
+      <description>今天聊：Anthropic 公开内部数据，agent 数量已是员工的八倍；OpenAI 演示 AI 边攻击边改写漏洞利用；Google 和英伟达把「决策模型」做成单独一类。评论聊 SaaS 增速下滑、OpenAI 说宁可放慢，以及本地模型到底有没有未来。
+
+章节：
+0:01 开场与头条预告
+0:57 快讯一：Google 的音乐模型、科研案例和开放模型
+3:03 快讯二：工具、agent 工程与公司动态
+5:51 快讯三：Jupyter 与开放科学
+7:23 重点一：Anthropic 的 agent 已是员工的八倍
+10:29 重点二：Claude Docs 上线前，让 Claude 连续两周搞破坏
+12:52 重点三：GPT 六 Cyber，漏洞利用可以边打边改
+14:44 重点四：「决策模型」成了单独一类
+16:55 重点五：Skydive 第二天，Minecraft 里偷看攻略
+18:46 评论一：小 SaaS 增速几乎归零，是 AI 干的吗
+20:21 评论二：OpenAI 说，宁可放慢也要看得懂
+22:00 评论三：本地模型到底有没有未来
+23:25 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-16.html</description>
+      <itunes:summary>今天聊：Anthropic 公开内部数据，agent 数量已是员工的八倍；OpenAI 演示 AI 边攻击边改写漏洞利用；Google 和英伟达把「决策模型」做成单独一类。评论聊 SaaS 增速下滑、OpenAI 说宁可放慢，以及本地模型到底有没有未来。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-16.mp3" length="11419436" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:59:00 +0800</pubDate>
+      <itunes:duration>00:23:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 15 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-15.html</link>
       <description>今天聊：OpenAI 推出 Skydive，说句话就替你操作 Mac；DeepSeek 突然发布并开源 V4.1-Flash-1214，写明用英伟达和昇腾 950DT 联合训练，算力之争再起；Gemini 和 LangChain 把助手改成会主动找你的持久 agent。评论聊推理优化的「半衰期」、Dean Ball 用保险管前沿 AI 的提议，以及 Dario Amodei 在《60 Minutes》谈 AI 发现加密隐患。
@@ -1463,7 +1493,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Tue, 15 Dec 2026 06:50:56 +0800</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 06:50:50 +0800</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:59:04 +0800</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 06:59:00 +0800</pubDate>
   </channel>
 </rss>
