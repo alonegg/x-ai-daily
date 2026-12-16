@@ -1,0 +1,67 @@
+{
+ "title": "12 月 17 日 AI 播报",
+ "summary": "今天聊：美国国会出现两条方向相反的开放模型提案，TRACE 法案要登记下载者身份，Cotton 的法案要推动采用美国开放模型，两者都只是提案；Google 发布网络安全模型 Gemini Titanium，只给审核通过的伙伴；Anthropic 经济指数称受 AI 影响大的行业生产率涨了百分之二十。评论聊 Wes McKinney 用编码 agent 写查询引擎，以及 LangChain 的 raven-1。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1529.496,
+ "size": 12236204,
+ "src": "https://audio.chunlin.ch/ep/2026-12-17.mp3",
+ "pubDate": "2026-12-17T07:07:47+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与头条预告",
+   "group": "今日快讯"
+  },
+  {
+   "t": 65.988,
+   "title": "快讯一：Google 与 Anthropic 的其他消息",
+   "group": "今日快讯"
+  },
+  {
+   "t": 311.248,
+   "title": "快讯二：OpenAI、Meta、模型与 agent 工程",
+   "group": "今日快讯"
+  },
+  {
+   "t": 529.244,
+   "title": "快讯三：Jupyter 与开放科学",
+   "group": "今日快讯"
+  },
+  {
+   "t": 677.968,
+   "title": "重点一：开放权重的两条立法路线",
+   "group": "今日重点"
+  },
+  {
+   "t": 911.33,
+   "title": "重点二：Gemini Titanium 与分级准入",
+   "group": "今日重点"
+  },
+  {
+   "t": 1065.296,
+   "title": "重点三：Anthropic 经济指数",
+   "group": "今日重点"
+  },
+  {
+   "t": 1184.83,
+   "title": "重点四：Claude Code 最佳实践，重点变成搭环境",
+   "group": "今日重点"
+  },
+  {
+   "t": 1319.364,
+   "title": "评论一：Wes McKinney 和一个九周写出来的查询引擎",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1420.282,
+   "title": "评论二：LangChain 的 raven-1",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1508.388,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}
