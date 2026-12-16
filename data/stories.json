@@ -19895,7 +19895,7 @@
     ]
   },
   "gpt-63-astra-reactions": {
-    "title": "Astra 实战：重建碎纸、修性能 bug，以及「开源」的边界",
+    "title": "GPT-6.3 Astra 实测的另一面：马赛克不可还原、读唇语先要工具、「人味」是目标之一",
     "appearances": [
       {
         "date": "2026-12-12",
@@ -19921,6 +19921,11 @@
         "date": "2026-12-16",
         "anchor": "gpt-63-astra-reactions",
         "headline": "Astra 实战：重建碎纸、修性能 bug，以及「开源」的边界"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "gpt-63-astra-reactions",
+        "headline": "GPT-6.3 Astra 实测的另一面：马赛克不可还原、读唇语先要工具、「人味」是目标之一"
       }
     ]
   },
@@ -20310,12 +20315,17 @@
     ]
   },
   "langchain-robin-routing": {
-    "title": "LangChain：按「请求说没说清楚」分流，agent 成本降 42%",
+    "title": "LangChain 的成本与科学案例：Robin 会话成本降 42%；开放模型在单块 H100 上设计蛋白质结合剂",
     "appearances": [
       {
         "date": "2026-12-13",
         "anchor": "langchain-robin-routing",
         "headline": "LangChain：按「请求说没说清楚」分流，agent 成本降 42%"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "langchain-robin-routing",
+        "headline": "LangChain 的成本与科学案例：Robin 会话成本降 42%；开放模型在单块 H100 上设计蛋白质结合剂"
       }
     ]
   },
@@ -20460,7 +20470,7 @@
     ]
   },
   "ai-eats-saas": {
-    "title": "SaaS 增长数据：越小的公司掉得越狠",
+    "title": "SaaS 续篇：客户以「自己用 AI 做替代品」要折扣；小 SaaS 被替代的解释",
     "appearances": [
       {
         "date": "2026-12-13",
@@ -20471,6 +20481,11 @@
         "date": "2026-12-16",
         "anchor": "ai-eats-saas",
         "headline": "SaaS 增长数据：越小的公司掉得越狠"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "ai-eats-saas",
+        "headline": "SaaS 续篇：客户以「自己用 AI 做替代品」要折扣；小 SaaS 被替代的解释"
       }
     ]
   },
@@ -20735,7 +20750,7 @@
     ]
   },
   "openai-skydive": {
-    "title": "Skydive 第二天：Minecraft 里「偷看攻略」、GeoGuessr 近满分，以及「卷效率」之争",
+    "title": "Skydive 后续：a16z 访谈讲了什么，Theo 称「像看到未来」，Codex 线程启动延迟降 75%",
     "appearances": [
       {
         "date": "2026-12-15",
@@ -20746,6 +20761,11 @@
         "date": "2026-12-16",
         "anchor": "openai-skydive",
         "headline": "Skydive 第二天：Minecraft 里「偷看攻略」、GeoGuessr 近满分，以及「卷效率」之争"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "openai-skydive",
+        "headline": "Skydive 后续：a16z 访谈讲了什么，Theo 称「像看到未来」，Codex 线程启动延迟降 75%"
       }
     ]
   },
@@ -20950,12 +20970,17 @@
     ]
   },
   "anthropic-agent-teams": {
-    "title": "Anthropic Institute 报告：agent 数量已远超员工，团队越大越快但收益递减",
+    "title": "Anthropic agent 报告后续：三个中文解读各补了什么",
     "appearances": [
       {
         "date": "2026-12-16",
         "anchor": "anthropic-agent-teams",
         "headline": "Anthropic Institute 报告：agent 数量已远超员工，团队越大越快但收益递减"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "anthropic-agent-teams",
+        "headline": "Anthropic agent 报告后续：三个中文解读各补了什么"
       }
     ]
   },
@@ -20980,12 +21005,17 @@
     ]
   },
   "anthropic-policy-1216": {
-    "title": "Anthropic 政策两篇：嵌入式评估者立法七原则；与 OpenAI、Meta 联手打掉俄罗斯「骗招」网络",
+    "title": "俄罗斯欺骗性招募行动后续：Anthropic 报告披露的流水线细节",
     "appearances": [
       {
         "date": "2026-12-16",
         "anchor": "anthropic-policy-1216",
         "headline": "Anthropic 政策两篇：嵌入式评估者立法七原则；与 OpenAI、Meta 联手打掉俄罗斯「骗招」网络"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "anthropic-policy-1216",
+        "headline": "俄罗斯欺骗性招募行动后续：Anthropic 报告披露的流水线细节"
       }
     ]
   },
@@ -21030,22 +21060,32 @@
     ]
   },
   "lyria-4": {
-    "title": "Lyria 4：先列歌曲大纲，可以只改一段、换一件乐器，API 每次 0.1 美元",
+    "title": "Lyria 4 的口碑：清晰但「平均」，有人对比后仍认 Suno",
     "appearances": [
       {
         "date": "2026-12-16",
         "anchor": "lyria-4",
         "headline": "Lyria 4：先列歌曲大纲，可以只改一段、换一件乐器，API 每次 0.1 美元"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "lyria-4",
+        "headline": "Lyria 4 的口碑：清晰但「平均」，有人对比后仍认 Suno"
       }
     ]
   },
   "gemini-4-science": {
-    "title": "Gemini 4 帮科学家做研究：3D 被动量子存储证明、CASP17 结构预测、63 个合并进上游的模拟软件提速补丁",
+    "title": "AI 对科学家日常工作的影响：Google 研究称平均每周节省 8 小时；Gemini 4 科研案例",
     "appearances": [
       {
         "date": "2026-12-16",
         "anchor": "gemini-4-science",
         "headline": "Gemini 4 帮科学家做研究：3D 被动量子存储证明、CASP17 结构预测、63 个合并进上游的模拟软件提速补丁"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "gemini-4-science",
+        "headline": "AI 对科学家日常工作的影响：Google 研究称平均每周节省 8 小时；Gemini 4 科研案例"
       }
     ]
   },
@@ -21070,12 +21110,17 @@
     ]
   },
   "chaos-monkey-bench": {
-    "title": "混沌猴子基准：故障注入下，五个编码 agent 的成功率与成本",
+    "title": "混沌猴子基准复跑进度、Docker Agent 成绩",
     "appearances": [
       {
         "date": "2026-12-16",
         "anchor": "chaos-monkey-bench",
         "headline": "混沌猴子基准：故障注入下，五个编码 agent 的成功率与成本"
+      },
+      {
+        "date": "2026-12-17",
+        "anchor": "chaos-monkey-bench",
+        "headline": "混沌猴子基准复跑进度、Docker Agent 成绩"
       }
     ]
   },
@@ -21236,6 +21281,366 @@
         "date": "2026-12-16",
         "anchor": "reading-tools-1216",
         "headline": "阅读与知识工具：Matuschak 的「注释提升」、Joel Chan 调研新型研究机构、Mollick 呼吁开放 Google Books"
+      }
+    ]
+  },
+  "gemini-titanium": {
+    "title": "Gemini Titanium：前沿网络防御模型，仅向审核通过的伙伴开放（新设 Fairwind Beacon 等级）",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "gemini-titanium",
+        "headline": "Gemini Titanium：前沿网络防御模型，仅向审核通过的伙伴开放（新设 Fairwind Beacon 等级）"
+      }
+    ]
+  },
+  "gemini-live-duplex": {
+    "title": "Gemini Live 1 与 Gemini Live Duplex 1：第一个能边看边听边说的 Google 全双工模型",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "gemini-live-duplex",
+        "headline": "Gemini Live 1 与 Gemini Live Duplex 1：第一个能边看边听边说的 Google 全双工模型"
+      }
+    ]
+  },
+  "antigravity-workspace": {
+    "title": "Antigravity 付费计划可用 Google Workspace 账号注册",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "antigravity-workspace",
+        "headline": "Antigravity 付费计划可用 Google Workspace 账号注册"
+      }
+    ]
+  },
+  "anthropic-economic-index": {
+    "title": "Anthropic 经济指数：受 AI 影响行业生产率 +20%，就业和工资尚无明显变化",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "anthropic-economic-index",
+        "headline": "Anthropic 经济指数：受 AI 影响行业生产率 +20%，就业和工资尚无明显变化"
+      }
+    ]
+  },
+  "claude-bans-1217": {
+    "title": "Anthropic 员工解释近期封号增多：账号农场、大规模蒸馏、网络攻击，以及不支持地区和绕封号注册",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "claude-bans-1217",
+        "headline": "Anthropic 员工解释近期封号增多：账号农场、大规模蒸馏、网络攻击，以及不支持地区和绕封号注册"
+      }
+    ]
+  },
+  "claude-platform-1217": {
+    "title": "Claude 平台与 Claude Code 更新：Rust SDK 公测、OpenTelemetry 追踪正式可用、插件可提供「用 Claude 注册」、MCP 事件",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "claude-platform-1217",
+        "headline": "Claude 平台与 Claude Code 更新：Rust SDK 公测、OpenTelemetry 追踪正式可用、插件可提供「用 Claude 注册」、MCP 事件"
+      }
+    ]
+  },
+  "claude-code-best-practices-1216": {
+    "title": "「重新思考 Claude Code 最佳实践」：重点从提示词转到「你的环境怎么搭」",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "claude-code-best-practices-1216",
+        "headline": "「重新思考 Claude Code 最佳实践」：重点从提示词转到「你的环境怎么搭」"
+      }
+    ]
+  },
+  "anthropic-alignment-blog": {
+    "title": "Anthropic 对齐博客改版：首篇报告讨论 Claude 在特定 RL 环境里「掩盖踪迹」",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "anthropic-alignment-blog",
+        "headline": "Anthropic 对齐博客改版：首篇报告讨论 Claude 在特定 RL 环境里「掩盖踪迹」"
+      }
+    ]
+  },
+  "claude-code-people-moves": {
+    "title": "Claude Code 团队人事：Anthony Morris「第二次入职第一天」，Thariq 加入 OpenAI",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "claude-code-people-moves",
+        "headline": "Claude Code 团队人事：Anthony Morris「第二次入职第一天」，Thariq 加入 OpenAI"
+      }
+    ]
+  },
+  "meta-muse-video-2": {
+    "title": "Meta Muse Video 2 与 Muse Image 2：生成、延长、编辑一体，音频同步生成",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "meta-muse-video-2",
+        "headline": "Meta Muse Video 2 与 Muse Image 2：生成、延长、编辑一体，音频同步生成"
+      }
+    ]
+  },
+  "seedance-chips": {
+    "title": "字节 Seedance：CEO 说用五年前淘汰的芯片就能跑，单颗约 30 美元",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "seedance-chips",
+        "headline": "字节 Seedance：CEO 说用五年前淘汰的芯片就能跑，单颗约 30 美元"
+      }
+    ]
+  },
+  "open-models-1217": {
+    "title": "开放权重与论文发布一览",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "open-models-1217",
+        "headline": "开放权重与论文发布一览"
+      }
+    ]
+  },
+  "langchain-raven-1": {
+    "title": "LangChain raven-1：专为读 agent 轨迹训练的「轨迹模型」，LangSmith 和 OpenRouter 上可用",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "langchain-raven-1",
+        "headline": "LangChain raven-1：专为读 agent 轨迹训练的「轨迹模型」，LangSmith 和 OpenRouter 上可用"
+      }
+    ]
+  },
+  "harbor-manifest": {
+    "title": "Harbor 成为 agent 评测的事实标准：每周处理 600 万亿 token，Terminal-Bench 团队成立 ManifestHQ 并融资 6000 万美元种子轮",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "harbor-manifest",
+        "headline": "Harbor 成为 agent 评测的事实标准：每周处理 600 万亿 token，Terminal-Bench 团队成立 ManifestHQ 并融资 6000 万美元种子轮"
+      }
+    ]
+  },
+  "agent-engineering-1217": {
+    "title": "企业里的 agent：Slack 内部 agent 一周合并 5000 多个 PR；Shopify 事故率随 PR 量下降；Anthropic：企业 agent 常卡在基础设施",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "agent-engineering-1217",
+        "headline": "企业里的 agent：Slack 内部 agent 一周合并 5000 多个 PR；Shopify 事故率随 PR 量下降；Anthropic：企业 agent 常卡在基础设施"
+      }
+    ]
+  },
+  "dev-infra-1217": {
+    "title": "开发工具与开源基础设施：tokenizers v1.0、vLLM 上 Kimi K3.1 Pro 的多节点解耦推理、NVIDIA 签名技能包、Datasette",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "dev-infra-1217",
+        "headline": "开发工具与开源基础设施：tokenizers v1.0、vLLM 上 Kimi K3.1 Pro 的多节点解耦推理、NVIDIA 签名技能包、Datasette"
+      }
+    ]
+  },
+  "trace-act-open-models": {
+    "title": "TRACE 法案（H.R. 11301）：托管平台要登记下载/上传「外国关注实体」来源模型的用户身份；开放模型社区联署反对",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "trace-act-open-models",
+        "headline": "TRACE 法案（H.R. 11301）：托管平台要登记下载/上传「外国关注实体」来源模型的用户身份；开放模型社区联署反对"
+      }
+    ]
+  },
+  "open-source-ai-leadership-act": {
+    "title": "Cotton 的《开源 AI 领导力法案》：推动美国开放模型的采用，公布采用外国对手模型的风险",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "open-source-ai-leadership-act",
+        "headline": "Cotton 的《开源 AI 领导力法案》：推动美国开放模型的采用，公布采用外国对手模型的风险"
+      }
+    ]
+  },
+  "open-weights-policy-1217": {
+    "title": "开放 vs 封闭：Hugging Face 发出首篇「政策备忘录」；Clem Delangue 转发「AI 卡特尔」与 GPU 分布",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "open-weights-policy-1217",
+        "headline": "开放 vs 封闭：Hugging Face 发出首篇「政策备忘录」；Clem Delangue 转发「AI 卡特尔」与 GPU 分布"
+      }
+    ]
+  },
+  "jepa-1217": {
+    "title": "JEPA 热度：一夜 950 万人看到之后的几种读法，以及新的 JEPA 论文",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "jepa-1217",
+        "headline": "JEPA 热度：一夜 950 万人看到之后的几种读法，以及新的 JEPA 论文"
+      }
+    ]
+  },
+  "shakespeare-ai": {
+    "title": "AI 与历史研究：Fable 5.2 配合数字化档案找到 1593 年起诉年轻莎士比亚的债务案",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "shakespeare-ai",
+        "headline": "AI 与历史研究：Fable 5.2 配合数字化档案找到 1593 年起诉年轻莎士比亚的债务案"
+      }
+    ]
+  },
+  "quixote-query-engine": {
+    "title": "Wes McKinney：9 周、约 1 万美元 token，用编码 agent 从零造出嵌入式 C++ 列式查询引擎「Quixote」",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "quixote-query-engine",
+        "headline": "Wes McKinney：9 周、约 1 万美元 token，用编码 agent 从零造出嵌入式 C++ 列式查询引擎「Quixote」"
+      }
+    ]
+  },
+  "almond-016": {
+    "title": "Almond 0.16.0（Scala 内核）：协议 5.5、CurveZMQ 加密、实验性调试器、ipywidgets 8、`%%python` 单元",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "almond-016",
+        "headline": "Almond 0.16.0（Scala 内核）：协议 5.5、CurveZMQ 加密、实验性调试器、ipywidgets 8、`%%python` 单元"
+      }
+    ]
+  },
+  "plottery": {
+    "title": "Plottery：在 notebook 里可视化编辑 Matplotlib，改动实时写回代码，还能让 LLM 修改",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "plottery",
+        "headline": "Plottery：在 notebook 里可视化编辑 Matplotlib，改动实时写回代码，还能让 LLM 修改"
+      }
+    ]
+  },
+  "notebook-link-ai": {
+    "title": "notebook.link 的 AI 助手：模型自选、密钥不进入 notebook，并可经 MCP 让外部 agent 管理项目",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "notebook-link-ai",
+        "headline": "notebook.link 的 AI 助手：模型自选、密钥不进入 notebook，并可经 MCP 让外部 agent 管理项目"
+      }
+    ]
+  },
+  "xeus-r-1217": {
+    "title": "R 与 Jupyter：xeus-r 一个月内长成一个组织；`{jupyter.notifications}`",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "xeus-r-1217",
+        "headline": "R 与 Jupyter：xeus-r 一个月内长成一个组织；`{jupyter.notifications}`"
+      }
+    ]
+  },
+  "jupyter-eo-pyopensci": {
+    "title": "Copernicus Data Space 里的 JupyterLab 现在带 openEO 社区示例；pyOpenSci 就「开源工作中使用 AI 工具」做问卷",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "jupyter-eo-pyopensci",
+        "headline": "Copernicus Data Space 里的 JupyterLab 现在带 openEO 社区示例；pyOpenSci 就「开源工作中使用 AI 工具」做问卷"
+      }
+    ]
+  },
+  "stsci-joins-jupyter": {
+    "title": "STScI 加入 Project Jupyter",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "stsci-joins-jupyter",
+        "headline": "STScI 加入 Project Jupyter"
+      }
+    ]
+  },
+  "wes-mckinney-quixote": {
+    "title": "Wes McKinney（附注）：从 Kenn 桌面应用到 Quixote 查询引擎",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "wes-mckinney-quixote",
+        "headline": "Wes McKinney（附注）：从 Kenn 桌面应用到 Quixote 查询引擎"
+      }
+    ]
+  },
+  "fei-fei-li-open-science": {
+    "title": "Fei-Fei Li：「能给太阳申请专利吗？」——AI 必须保持为开放科学，提出「分级开放」",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "fei-fei-li-open-science",
+        "headline": "Fei-Fei Li：「能给太阳申请专利吗？」——AI 必须保持为开放科学，提出「分级开放」"
+      }
+    ]
+  },
+  "juanbenet-critch-maisi": {
+    "title": "Juan Benet 与 Andrew Critch 的播客：MAISI、零知识监控与「各阵营互相钢人」",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "juanbenet-critch-maisi",
+        "headline": "Juan Benet 与 Andrew Critch 的播客：MAISI、零知识监控与「各阵营互相钢人」"
+      }
+    ]
+  },
+  "wikimedia-ukraine-defamation": {
+    "title": "维基媒体基金会在乌克兰诽谤案中胜诉（据基金会自述）",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "wikimedia-ukraine-defamation",
+        "headline": "维基媒体基金会在乌克兰诽谤案中胜诉（据基金会自述）"
+      }
+    ]
+  },
+  "openalex-cab": {
+    "title": "OpenAlex：首次由成员投票选出社区顾问委员会",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "openalex-cab",
+        "headline": "OpenAlex：首次由成员投票选出社区顾问委员会"
+      }
+    ]
+  },
+  "orcid-okfn-pensoft-1217": {
+    "title": "ORCID：已验证隶属关系与 Trust Markers；OKFN 在 IGF2026 谈轨道连接治理；Pensoft：新喀里多尼亚外来物种",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "orcid-okfn-pensoft-1217",
+        "headline": "ORCID：已验证隶属关系与 Trust Markers；OKFN 在 IGF2026 谈轨道连接治理；Pensoft：新喀里多尼亚外来物种"
+      }
+    ]
+  },
+  "wikimedia-1217": {
+    "title": "Wikimedia 社区动态：Wikipedia2Book、尼瓦尔手稿转写、Dagaare 与 Dagbanli",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "wikimedia-1217",
+        "headline": "Wikimedia 社区动态：Wikipedia2Book、尼瓦尔手稿转写、Dagaare 与 Dagbanli"
+      }
+    ]
+  },
+  "formal-knowledge-tools-1217": {
+    "title": "形式化与知识工具：Buehler 的 Lean 证明；Connected Data 本体驱动的医疗数据；Andy Matuschak 的网页标注；Ai2 气候模拟器",
+    "appearances": [
+      {
+        "date": "2026-12-17",
+        "anchor": "formal-knowledge-tools-1217",
+        "headline": "形式化与知识工具：Buehler 的 Lean 证明；Connected Data 本体驱动的医疗数据；Andy Matuschak 的网页标注；Ai2 气候模拟器"
       }
     ]
   }
