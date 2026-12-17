@@ -21295,12 +21295,17 @@
     ]
   },
   "gemini-live-duplex": {
-    "title": "Gemini Live 1 与 Gemini Live Duplex 1：第一个能边看边听边说的 Google 全双工模型",
+    "title": "Google 动态后续：Gemini Agent 美国全量、全双工架构讨论、Sergey Brin 与年终播客",
     "appearances": [
       {
         "date": "2026-12-17",
         "anchor": "gemini-live-duplex",
         "headline": "Gemini Live 1 与 Gemini Live Duplex 1：第一个能边看边听边说的 Google 全双工模型"
+      },
+      {
+        "date": "2026-12-18",
+        "anchor": "gemini-live-duplex",
+        "headline": "Google 动态后续：Gemini Agent 美国全量、全双工架构讨论、Sergey Brin 与年终播客"
       }
     ]
   },
@@ -21325,12 +21330,17 @@
     ]
   },
   "claude-bans-1217": {
-    "title": "Anthropic 员工解释近期封号增多：账号农场、大规模蒸馏、网络攻击，以及不支持地区和绕封号注册",
+    "title": "Anthropic 封号风波与安全验证计划后续；Dario Amodei 《60 分钟》访谈",
     "appearances": [
       {
         "date": "2026-12-17",
         "anchor": "claude-bans-1217",
         "headline": "Anthropic 员工解释近期封号增多：账号农场、大规模蒸馏、网络攻击，以及不支持地区和绕封号注册"
+      },
+      {
+        "date": "2026-12-18",
+        "anchor": "claude-bans-1217",
+        "headline": "Anthropic 封号风波与安全验证计划后续；Dario Amodei 《60 分钟》访谈"
       }
     ]
   },
@@ -21375,12 +21385,17 @@
     ]
   },
   "meta-muse-video-2": {
-    "title": "Meta Muse Video 2 与 Muse Image 2：生成、延长、编辑一体，音频同步生成",
+    "title": "Meta 开放 Muse Realtime Voice API，Muse 助手接入 Uber Eats 与 MUSE Code",
     "appearances": [
       {
         "date": "2026-12-17",
         "anchor": "meta-muse-video-2",
         "headline": "Meta Muse Video 2 与 Muse Image 2：生成、延长、编辑一体，音频同步生成"
+      },
+      {
+        "date": "2026-12-18",
+        "anchor": "meta-muse-video-2",
+        "headline": "Meta 开放 Muse Realtime Voice API，Muse 助手接入 Uber Eats 与 MUSE Code"
       }
     ]
   },
@@ -21405,12 +21420,17 @@
     ]
   },
   "langchain-raven-1": {
-    "title": "LangChain raven-1：专为读 agent 轨迹训练的「轨迹模型」，LangSmith 和 OpenRouter 上可用",
+    "title": "Agent 工程工具与实践：LangChain Raven-1 后续、T3 Code 吞吐量、Datasette Paper、Jane Street 开源教学技能与长会话转 Skill",
     "appearances": [
       {
         "date": "2026-12-17",
         "anchor": "langchain-raven-1",
         "headline": "LangChain raven-1：专为读 agent 轨迹训练的「轨迹模型」，LangSmith 和 OpenRouter 上可用"
+      },
+      {
+        "date": "2026-12-18",
+        "anchor": "langchain-raven-1",
+        "headline": "Agent 工程工具与实践：LangChain Raven-1 后续、T3 Code 吞吐量、Datasette Paper、Jane Street 开源教学技能与长会话转 Skill"
       }
     ]
   },
@@ -21495,12 +21515,17 @@
     ]
   },
   "quixote-query-engine": {
-    "title": "Wes McKinney：9 周、约 1 万美元 token，用编码 agent 从零造出嵌入式 C++ 列式查询引擎「Quixote」",
+    "title": "Wes McKinney 拆解用编码 agent 建造 Quixote 的 543 条提示词：中位数仅 11 个词",
     "appearances": [
       {
         "date": "2026-12-17",
         "anchor": "quixote-query-engine",
         "headline": "Wes McKinney：9 周、约 1 万美元 token，用编码 agent 从零造出嵌入式 C++ 列式查询引擎「Quixote」"
+      },
+      {
+        "date": "2026-12-18",
+        "anchor": "quixote-query-engine",
+        "headline": "Wes McKinney 拆解用编码 agent 建造 Quixote 的 543 条提示词：中位数仅 11 个词"
       }
     ]
   },
@@ -21575,12 +21600,17 @@
     ]
   },
   "fei-fei-li-open-science": {
-    "title": "Fei-Fei Li：「能给太阳申请专利吗？」——AI 必须保持为开放科学，提出「分级开放」",
+    "title": "Markus Buehler 展示第一性原理多尺度形式化进展，并声援李飞飞「开放 AI」立场",
     "appearances": [
       {
         "date": "2026-12-17",
         "anchor": "fei-fei-li-open-science",
         "headline": "Fei-Fei Li：「能给太阳申请专利吗？」——AI 必须保持为开放科学，提出「分级开放」"
+      },
+      {
+        "date": "2026-12-18",
+        "anchor": "fei-fei-li-open-science",
+        "headline": "Markus Buehler 展示第一性原理多尺度形式化进展，并声援李飞飞「开放 AI」立场"
       }
     ]
   },
@@ -21641,6 +21671,256 @@
         "date": "2026-12-17",
         "anchor": "formal-knowledge-tools-1217",
         "headline": "形式化与知识工具：Buehler 的 Lean 证明；Connected Data 本体驱动的医疗数据；Andy Matuschak 的网页标注；Ai2 气候模拟器"
+      }
+    ]
+  },
+  "claude-conjectures": {
+    "title": "Anthropic 发布「Claude Conjectures」并出资最高 1 亿美元资助实验验证",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "claude-conjectures",
+        "headline": "Anthropic 发布「Claude Conjectures」并出资最高 1 亿美元资助实验验证"
+      }
+    ]
+  },
+  "claude-quick-write": {
+    "title": "Anthropic 推出跨应用语音输入 Claude Quick Write 与实时语音翻译",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "claude-quick-write",
+        "headline": "Anthropic 推出跨应用语音输入 Claude Quick Write 与实时语音翻译"
+      }
+    ]
+  },
+  "anthropic-arm-mhs": {
+    "title": "Anthropic 与 Arm、HHMI Janelia 共推硬件控制标准 MHS（Model Hardware Standard）",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "anthropic-arm-mhs",
+        "headline": "Anthropic 与 Arm、HHMI Janelia 共推硬件控制标准 MHS（Model Hardware Standard）"
+      }
+    ]
+  },
+  "anthropic-python-to-rust": {
+    "title": "Anthropic 团队用 Claude 半年内将核心 Messages API 从 Python 无感迁移至 Rust",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "anthropic-python-to-rust",
+        "headline": "Anthropic 团队用 Claude 半年内将核心 Messages API 从 Python 无感迁移至 Rust"
+      }
+    ]
+  },
+  "claude-code-updates-1218": {
+    "title": "Claude Code 桌面端支持运行中即时对话，官方及社区密集分享 AI 原生研发实践",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "claude-code-updates-1218",
+        "headline": "Claude Code 桌面端支持运行中即时对话，官方及社区密集分享 AI 原生研发实践"
+      }
+    ]
+  },
+  "openai-impact-election-reports": {
+    "title": "OpenAI 发布首份年度《公益影响报告》与《2026 全球大选后报告》",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "openai-impact-election-reports",
+        "headline": "OpenAI 发布首份年度《公益影响报告》与《2026 全球大选后报告》"
+      }
+    ]
+  },
+  "gpt-63-astra-demos": {
+    "title": "GPT-6.3 Astra 多模态能力与安全边界实测：凭照片配钥匙、虚空打字与侧信道风险",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "gpt-63-astra-demos",
+        "headline": "GPT-6.3 Astra 多模态能力与安全边界实测：凭照片配钥匙、虚空打字与侧信道风险"
+      }
+    ]
+  },
+  "google-managed-agents": {
+    "title": "Google AI Studio 推出 Managed Agents：单次 API 调用拉起托管 Linux 沙箱",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "google-managed-agents",
+        "headline": "Google AI Studio 推出 Managed Agents：单次 API 调用拉起托管 Linux 沙箱"
+      }
+    ]
+  },
+  "google-biomed-models-1218": {
+    "title": "Google DeepMind 开源生物医学嵌入模型 EmbeddingGemma for Biomedicine，并发布多款人脸/视听模型与评测",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "google-biomed-models-1218",
+        "headline": "Google DeepMind 开源生物医学嵌入模型 EmbeddingGemma for Biomedicine，并发布多款人脸/视听模型与评测"
+      }
+    ]
+  },
+  "mistral-5-flash-preview": {
+    "title": "Mistral 联合 NVIDIA 发布 Mistral 5 Flash Preview（NemoChonk 系列）：422B 总参 / 24B 激活、1M 上下文",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "mistral-5-flash-preview",
+        "headline": "Mistral 联合 NVIDIA 发布 Mistral 5 Flash Preview（NemoChonk 系列）：422B 总参 / 24B 激活、1M 上下文"
+      }
+    ]
+  },
+  "hf-open-releases-1218": {
+    "title": "Hugging Face 与社区开源进展：SmolSwarm 自蒸馏协作、Molmo 3 接入 vLLM、Granite Switch 4.1.2 与 AI 评测生态图谱",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "hf-open-releases-1218",
+        "headline": "Hugging Face 与社区开源进展：SmolSwarm 自蒸馏协作、Molmo 3 接入 vLLM、Granite Switch 4.1.2 与 AI 评测生态图谱"
+      }
+    ]
+  },
+  "nvidia-tech-stack-1218": {
+    "title": "NVIDIA 技术栈集中更新：OpenShell + NeMo Relay、Auto-Ontology、Nemotron 3.5 Decision、AutoFA 与 Torch-TensorRT-RTX",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "nvidia-tech-stack-1218",
+        "headline": "NVIDIA 技术栈集中更新：OpenShell + NeMo Relay、Auto-Ontology、Nemotron 3.5 Decision、AutoFA 与 Torch-TensorRT-RTX"
+      }
+    ]
+  },
+  "multimodal-papers-1218": {
+    "title": "多模态、量化与具身安全新模型/论文一览",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "multimodal-papers-1218",
+        "headline": "多模态、量化与具身安全新模型/论文一览"
+      }
+    ]
+  },
+  "coding-agent-ma-1218": {
+    "title": "编码工具双起并购：Cognition（Devin）收购安全研究公司 Zellic，Replit 收购 Cline",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "coding-agent-ma-1218",
+        "headline": "编码工具双起并购：Cognition（Devin）收购安全研究公司 Zellic，Replit 收购 Cline"
+      }
+    ]
+  },
+  "atlassian-ai-sdlc-index": {
+    "title": "Atlassian 联合 DX 发布 AI SDLC 指数：AI 代码占比近七成，但人均 PR 评审涨 74%、等待时间拉长 3 倍",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "atlassian-ai-sdlc-index",
+        "headline": "Atlassian 联合 DX 发布 AI SDLC 指数：AI 代码占比近七成，但人均 PR 评审涨 74%、等待时间拉长 3 倍"
+      }
+    ]
+  },
+  "uber-uberbench": {
+    "title": "Uber 公开真实企业代码库评测基准 UberBench：1075 条已合并 PR 横评 19 款模型，同档成本差超 5 倍",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "uber-uberbench",
+        "headline": "Uber 公开真实企业代码库评测基准 UberBench：1075 条已合并 PR 横评 19 款模型，同档成本差超 5 倍"
+      }
+    ]
+  },
+  "databricks-unity-ontology": {
+    "title": "Databricks 开源企业 AI 上下文层 Unity Ontology，内置于 Unity Catalog 供任意 MCP Agent 共享",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "databricks-unity-ontology",
+        "headline": "Databricks 开源企业 AI 上下文层 Unity Ontology，内置于 Unity Catalog 供任意 MCP Agent 共享"
+      }
+    ]
+  },
+  "eu-tiktok-dsa-fine": {
+    "title": "欧盟委员会依 DSA 对 TikTok 开出 19.1 亿欧元创纪录罚单，并责令改造「成瘾性设计」",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "eu-tiktok-dsa-fine",
+        "headline": "欧盟委员会依 DSA 对 TikTok 开出 19.1 亿欧元创纪录罚单，并责令改造「成瘾性设计」"
+      }
+    ]
+  },
+  "frontier-gap-stanford-interp": {
+    "title": "前沿实验室「已发布 vs 未发布」模型差距引发安全争议；斯坦福开源机制可解释性课程",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "frontier-gap-stanford-interp",
+        "headline": "前沿实验室「已发布 vs 未发布」模型差距引发安全争议；斯坦福开源机制可解释性课程"
+      }
+    ]
+  },
+  "industry-views-1218": {
+    "title": "研究与行业观点：模型创意聚类论文、AI 编码缺陷率降 23%、a16z 2027 展望与硬件抽象演进",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "industry-views-1218",
+        "headline": "研究与行业观点：模型创意聚类论文、AI 编码缺陷率降 23%、a16z 2027 展望与硬件抽象演进"
+      }
+    ]
+  },
+  "emscripten-forge-pyjs": {
+    "title": "QuantStack / emscripten-forge《Fun with Forge》：用 pyjs 把 WebAssembly Python 带出 JupyterLite",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "emscripten-forge-pyjs",
+        "headline": "QuantStack / emscripten-forge《Fun with Forge》：用 pyjs 把 WebAssembly Python 带出 JupyterLite"
+      }
+    ]
+  },
+  "jtpio-autokast": {
+    "title": "JupyterLab 核心开发者 Jeremy Tuloup 发布 Autokast：面向编码智能体的 Web 应用录屏与演示生成技能",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "jtpio-autokast",
+        "headline": "JupyterLab 核心开发者 Jeremy Tuloup 发布 Autokast：面向编码智能体的 Web 应用录屏与演示生成技能"
+      }
+    ]
+  },
+  "okfn-igf2026-network": {
+    "title": "OKFN 在 IGF2026 推动「将知识公地认定为关键基础设施」，并发布 2027 专家网络重组计划",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "okfn-igf2026-network",
+        "headline": "OKFN 在 IGF2026 推动「将知识公地认定为关键基础设施」，并发布 2027 专家网络重组计划"
+      }
+    ]
+  },
+  "andy-matuschak-journal": {
+    "title": "Andy Matuschak 展示「桌面相机 + 热敏小票纸」日记知识关联原型与可重排手写边注",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "andy-matuschak-journal",
+        "headline": "Andy Matuschak 展示「桌面相机 + 热敏小票纸」日记知识关联原型与可重排手写边注"
+      }
+    ]
+  },
+  "open-science-infra-1218": {
+    "title": "知识图谱与开放科学基础设施动态：Connected Data、Joel Chan 问卷、OSMI 仪表板与 Pensoft 新物种",
+    "appearances": [
+      {
+        "date": "2026-12-18",
+        "anchor": "open-science-infra-1218",
+        "headline": "知识图谱与开放科学基础设施动态：Connected Data、Joel Chan 问卷、OSMI 仪表板与 Pensoft 新物种"
       }
     ]
   }
