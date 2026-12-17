@@ -26,6 +26,31 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 18 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-18.html</link>
+      <description>今天聊：Anthropic 公布数万条分子生物学候选发现中的首批数百条 Claude Conjectures，并出资最高一亿美元资助实验验证；欧盟委员会依数字服务法对 TikTok 开出十九点一亿欧元创纪录罚单；编码工具一天两起并购，Atlassian 与 Uber 用大样本数据拆解 AI 写码普及后的评审瓶颈与五倍成本差。评论聊 Cognition 收购 Zellic、Replit 收购 Cline，以及 Wes McKinney 公开的五百四十三条提示词。
+
+章节：
+0:01 开场与头条预告
+1:19 快讯一：模型发布与大厂动态
+3:59 快讯二：开源模型、多模态与 Jupyter 生态
+6:56 深度一：Anthropic 亿元悬赏分子生物学猜想
+9:22 深度二：AI 写了七成代码后，瓶颈堵在哪了
+12:16 深度三：欧盟依数字服务法重罚 TikTok
+14:42 值得评论：编码工具双并购与五百四十三条提示词
+17:42 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-18.html</description>
+      <itunes:summary>今天聊：Anthropic 公布数万条分子生物学候选发现中的首批数百条 Claude Conjectures，并出资最高一亿美元资助实验验证；欧盟委员会依数字服务法对 TikTok 开出十九点一亿欧元创纪录罚单；编码工具一天两起并购，Atlassian 与 Uber 用大样本数据拆解 AI 写码普及后的评审瓶颈与五倍成本差。评论聊 Cognition 收购 Zellic、Replit 收购 Cline，以及 Wes McKinney 公开的五百四十三条提示词。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-18.mp3" length="8632172" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:52:05 +0800</pubDate>
+      <itunes:duration>00:17:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 17 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-17.html</link>
       <description>今天聊：美国国会出现两条方向相反的开放模型提案，TRACE 法案要登记下载者身份，Cotton 的法案要推动采用美国开放模型，两者都只是提案；Google 发布网络安全模型 Gemini Titanium，只给审核通过的伙伴；Anthropic 经济指数称受 AI 影响大的行业生产率涨了百分之二十。评论聊 Wes McKinney 用编码 agent 写查询引擎，以及 LangChain 的 raven-1。
@@ -1521,7 +1546,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Thu, 17 Dec 2026 07:07:48 +0800</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 07:07:47 +0800</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:52:07 +0800</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 06:52:05 +0800</pubDate>
   </channel>
 </rss>

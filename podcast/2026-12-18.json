@@ -1,0 +1,52 @@
+{
+ "title": "12 月 18 日 AI 播报",
+ "summary": "今天聊：Anthropic 公布数万条分子生物学候选发现中的首批数百条 Claude Conjectures，并出资最高一亿美元资助实验验证；欧盟委员会依数字服务法对 TikTok 开出十九点一亿欧元创纪录罚单；编码工具一天两起并购，Atlassian 与 Uber 用大样本数据拆解 AI 写码普及后的评审瓶颈与五倍成本差。评论聊 Cognition 收购 Zellic、Replit 收购 Cline，以及 Wes McKinney 公开的五百四十三条提示词。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1078.992,
+ "size": 8632172,
+ "src": "https://audio.chunlin.ch/ep/2026-12-18.mp3",
+ "pubDate": "2026-12-18T06:52:05+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与头条预告",
+   "group": "今日快讯"
+  },
+  {
+   "t": 78.588,
+   "title": "快讯一：模型发布与大厂动态",
+   "group": "今日快讯"
+  },
+  {
+   "t": 239.0,
+   "title": "快讯二：开源模型、多模态与 Jupyter 生态",
+   "group": "今日快讯"
+  },
+  {
+   "t": 416.332,
+   "title": "深度一：Anthropic 亿元悬赏分子生物学猜想",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 562.37,
+   "title": "深度二：AI 写了七成代码后，瓶颈堵在哪了",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 735.716,
+   "title": "深度三：欧盟依数字服务法重罚 TikTok",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 881.73,
+   "title": "值得评论：编码工具双并购与五百四十三条提示词",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1061.892,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}
