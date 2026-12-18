@@ -26,6 +26,31 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 19 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-19.html</link>
+      <description>主持：longanlingxin（女）；解读：longyulianrong（男）
+
+章节：
+0:01 开场与今日头条
+1:20 行业快讯
+5:47 重点一：OpenAI 自查与人类监督红线
+8:43 重点二：Anthropic 开源形式化验证语言 Rattle
+11:19 重点三：实时多模态与高吞吐双线提速
+14:47 重点四：安全减速争议与 FTC 十亿美元儿童隐私罚单
+18:02 重点五：AI 科研大地震与开放科学、Jupyter 生态
+22:04 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-19.html</description>
+      <itunes:summary>主持：longanlingxin（女）；解读：longyulianrong（男）</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-19.mp3" length="10894508" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 06:44:22 +0800</pubDate>
+      <itunes:duration>00:22:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 18 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-18.html</link>
       <description>今天聊：Anthropic 公布数万条分子生物学候选发现中的首批数百条 Claude Conjectures，并出资最高一亿美元资助实验验证；欧盟委员会依数字服务法对 TikTok 开出十九点一亿欧元创纪录罚单；编码工具一天两起并购，Atlassian 与 Uber 用大样本数据拆解 AI 写码普及后的评审瓶颈与五倍成本差。评论聊 Cognition 收购 Zellic、Replit 收购 Cline，以及 Wes McKinney 公开的五百四十三条提示词。
@@ -1546,7 +1571,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Fri, 18 Dec 2026 06:52:07 +0800</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 06:52:05 +0800</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:44:23 +0800</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 06:44:22 +0800</pubDate>
   </channel>
 </rss>

@@ -1,0 +1,52 @@
+{
+ "title": "12 月 19 日 AI 播报",
+ "summary": "主持：longanlingxin（女）；解读：longyulianrong（男）",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1361.784,
+ "size": 10894508,
+ "src": "https://audio.chunlin.ch/ep/2026-12-19.mp3",
+ "pubDate": "2026-12-19T06:44:22+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与今日头条",
+   "group": "今日快讯"
+  },
+  {
+   "t": 80.012,
+   "title": "行业快讯",
+   "group": "今日快讯"
+  },
+  {
+   "t": 346.896,
+   "title": "重点一：OpenAI 自查与人类监督红线",
+   "group": "今日重点"
+  },
+  {
+   "t": 523.244,
+   "title": "重点二：Anthropic 开源形式化验证语言 Rattle",
+   "group": "今日重点"
+  },
+  {
+   "t": 679.342,
+   "title": "重点三：实时多模态与高吞吐双线提速",
+   "group": "今日重点"
+  },
+  {
+   "t": 887.488,
+   "title": "重点四：安全减速争议与 FTC 十亿美元儿童隐私罚单",
+   "group": "今日重点"
+  },
+  {
+   "t": 1082.364,
+   "title": "重点五：AI 科研大地震与开放科学、Jupyter 生态",
+   "group": "今日重点"
+  },
+  {
+   "t": 1324.392,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}
