@@ -21420,7 +21420,7 @@
     ]
   },
   "langchain-raven-1": {
-    "title": "Agent 工程工具与实践：LangChain Raven-1 后续、T3 Code 吞吐量、Datasette Paper、Jane Street 开源教学技能与长会话转 Skill",
+    "title": "LangChain 发布长轨迹评估模型 Raven-1 并上线 Vercel AI Gateway",
     "appearances": [
       {
         "date": "2026-12-17",
@@ -21431,6 +21431,11 @@
         "date": "2026-12-18",
         "anchor": "langchain-raven-1",
         "headline": "Agent 工程工具与实践：LangChain Raven-1 后续、T3 Code 吞吐量、Datasette Paper、Jane Street 开源教学技能与长会话转 Skill"
+      },
+      {
+        "date": "2026-12-19",
+        "anchor": "langchain-raven-1",
+        "headline": "LangChain 发布长轨迹评估模型 Raven-1 并上线 Vercel AI Gateway"
       }
     ]
   },
@@ -21675,12 +21680,17 @@
     ]
   },
   "claude-conjectures": {
-    "title": "Anthropic 发布「Claude Conjectures」并出资最高 1 亿美元资助实验验证",
+    "title": "Anthropic 生物学猜想后续与 Eli Lilly 牵手 Edison Scientific",
     "appearances": [
       {
         "date": "2026-12-18",
         "anchor": "claude-conjectures",
         "headline": "Anthropic 发布「Claude Conjectures」并出资最高 1 亿美元资助实验验证"
+      },
+      {
+        "date": "2026-12-19",
+        "anchor": "claude-conjectures",
+        "headline": "Anthropic 生物学猜想后续与 Eli Lilly 牵手 Edison Scientific"
       }
     ]
   },
@@ -21921,6 +21931,316 @@
         "date": "2026-12-18",
         "anchor": "open-science-infra-1218",
         "headline": "知识图谱与开放科学基础设施动态：Connected Data、Joel Chan 问卷、OSMI 仪表板与 Pensoft 新物种"
+      }
+    ]
+  },
+  "openai-gpt-live-1-2": {
+    "title": "OpenAI 发布 GPT-Live-1.2：原生全双工视频与屏幕共享，新增多语言音色",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "openai-gpt-live-1-2",
+        "headline": "OpenAI 发布 GPT-Live-1.2：原生全双工视频与屏幕共享，新增多语言音色"
+      }
+    ]
+  },
+  "google-gemini-helium": {
+    "title": "Google DeepMind 发布 Gemini Helium：同价提智、输出 token 降超 40%，Gemini Live 升级 Agent",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "google-gemini-helium",
+        "headline": "Google DeepMind 发布 Gemini Helium：同价提智、输出 token 降超 40%，Gemini Live 升级 Agent"
+      }
+    ]
+  },
+  "meta-muse-glimmer-1-5": {
+    "title": "Meta MSL 开源 Muse Glimmer 1.5（30B / Apache 2.0）：32GB 显存跑百万上下文，同步开源 SpidR 2.0 与 GSLM2",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "meta-muse-glimmer-1-5",
+        "headline": "Meta MSL 开源 Muse Glimmer 1.5（30B / Apache 2.0）：32GB 显存跑百万上下文，同步开源 SpidR 2.0 与 GSLM2"
+      }
+    ]
+  },
+  "thinking-machines-inkling": {
+    "title": "Thinking Machines 发布实时交互模型 Inkling Interaction",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "thinking-machines-inkling",
+        "headline": "Thinking Machines 发布实时交互模型 Inkling Interaction"
+      }
+    ]
+  },
+  "xai-grok-48-49": {
+    "title": "Elon Musk 公布 xAI 路线图：Grok 4.8（1.7T）下周发布、Grok 4.9（1.8T）与 3.6T 循环架构排期",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "xai-grok-48-49",
+        "headline": "Elon Musk 公布 xAI 路线图：Grok 4.8（1.7T）下周发布、Grok 4.9（1.8T）与 3.6T 循环架构排期"
+      }
+    ]
+  },
+  "mistral-5-eval": {
+    "title": "Mistral 5 Flash/Nano 社区实测对比",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "mistral-5-eval",
+        "headline": "Mistral 5 Flash/Nano 社区实测对比"
+      }
+    ]
+  },
+  "anthropic-rattle": {
+    "title": "Anthropic 开源研究预览版编程语言 Rattle：类 Rust 依赖类型，形式化验证直达 x86 机器码",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "anthropic-rattle",
+        "headline": "Anthropic 开源研究预览版编程语言 Rattle：类 Rust 依赖类型，形式化验证直达 x86 机器码"
+      }
+    ]
+  },
+  "openai-intelligent-ui": {
+    "title": "OpenAI 详解 ChatGPT Intelligent UI 架构：全新响应格式、服务端编译器与原生渲染栈",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "openai-intelligent-ui",
+        "headline": "OpenAI 详解 ChatGPT Intelligent UI 架构：全新响应格式、服务端编译器与原生渲染栈"
+      }
+    ]
+  },
+  "claude-code-updates-1219": {
+    "title": "Anthropic 发布自托管 Claude Managed Agents 私测、Claude Code Projects 升级与工程指南",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "claude-code-updates-1219",
+        "headline": "Anthropic 发布自托管 Claude Managed Agents 私测、Claude Code Projects 升级与工程指南"
+      }
+    ]
+  },
+  "enterprise-agent-context-1219": {
+    "title": "Databricks 开源 Unity Ontology，Stack Overflow 推出面向 Agent 的知识库 SOFA",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "enterprise-agent-context-1219",
+        "headline": "Databricks 开源 Unity Ontology，Stack Overflow 推出面向 Agent 的知识库 SOFA"
+      }
+    ]
+  },
+  "agent-eval-verification-1219": {
+    "title": "Atlassian CEO 泼冷水「无人黑灯软件工厂」，开发者社区总结 Coding Agent 验证与评估方法论",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "agent-eval-verification-1219",
+        "headline": "Atlassian CEO 泼冷水「无人黑灯软件工厂」，开发者社区总结 Coding Agent 验证与评估方法论"
+      }
+    ]
+  },
+  "simonw-datasette-1219": {
+    "title": "Simon Willison Datasette 圣诞倒计时：协作 Markdown 插件 Datasette Paper 与开放数据门户导入",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "simonw-datasette-1219",
+        "headline": "Simon Willison Datasette 圣诞倒计时：协作 Markdown 插件 Datasette Paper 与开放数据门户导入"
+      }
+    ]
+  },
+  "hf-qwen4-harness-adapters": {
+    "title": "Hugging Face 发布 Qwen4 Harness Adapters：单一 LoRA 兼顾高推理准确率与低 token 开销",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "hf-qwen4-harness-adapters",
+        "headline": "Hugging Face 发布 Qwen4 Harness Adapters：单一 LoRA 兼顾高推理准确率与低 token 开销"
+      }
+    ]
+  },
+  "inference-infra-1219": {
+    "title": "推理基础设施：NVIDIA Dynamo 1.8.0 Rust Sidecar、vLLM Ascend 异步 EPLB、腾讯 DSpine2 与 ESPA",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "inference-infra-1219",
+        "headline": "推理基础设施：NVIDIA Dynamo 1.8.0 Rust Sidecar、vLLM Ascend 异步 EPLB、腾讯 DSpine2 与 ESPA"
+      }
+    ]
+  },
+  "ai2-molmoweb2": {
+    "title": "Ai2 开源多模态网页代理 MolmoWeb2（2B–27B 全套开放），NVIDIA 实测阿拉伯语 ASR 提示词语言影响",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "ai2-molmoweb2",
+        "headline": "Ai2 开源多模态网页代理 MolmoWeb2（2B–27B 全套开放），NVIDIA 实测阿拉伯语 ASR 提示词语言影响"
+      }
+    ]
+  },
+  "embodied-3d-1219": {
+    "title": "具身智能与 3D/世界模型：NVIDIA 预告开源 SuperSonic 与发布 Cosmos-Latent-Policy、微软 MoGe-3 等",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "embodied-3d-1219",
+        "headline": "具身智能与 3D/世界模型：NVIDIA 预告开源 SuperSonic 与发布 Cosmos-Latent-Policy、微软 MoGe-3 等"
+      }
+    ]
+  },
+  "openai-human-oversight": {
+    "title": "OpenAI 发布人类监督实证研究：Codex 研究设计决策增 16 倍，研究员对最关键决策答对率仅 51%",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "openai-human-oversight",
+        "headline": "OpenAI 发布人类监督实证研究：Codex 研究设计决策增 16 倍，研究员对最关键决策答对率仅 51%"
+      }
+    ]
+  },
+  "ftc-google-gemini-1b": {
+    "title": "美国 FTC 与谷歌就儿童隐私执法达成 10 亿美元创纪录拟议和解协议",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "ftc-google-gemini-1b",
+        "headline": "美国 FTC 与谷歌就儿童隐私执法达成 10 亿美元创纪录拟议和解协议"
+      }
+    ]
+  },
+  "anthropic-safety-slowdown-1219": {
+    "title": "Anthropic 安全负责人 Sam Marks 个人发文呼吁政府适度放缓前沿 AI 研发；Dario Amodei 专访谈 Mythos 与亿元生物资助",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "anthropic-safety-slowdown-1219",
+        "headline": "Anthropic 安全负责人 Sam Marks 个人发文呼吁政府适度放缓前沿 AI 研发；Dario Amodei 专访谈 Mythos 与亿元生物资助"
+      }
+    ]
+  },
+  "ai-cyber-provable-1219": {
+    "title": "Anthropic 更新可证明推理原型 FlashProve（提速 30 倍）；Google DeepMind Gemini Titanium 48 小时发现超百个零日漏洞",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "ai-cyber-provable-1219",
+        "headline": "Anthropic 更新可证明推理原型 FlashProve（提速 30 倍）；Google DeepMind Gemini Titanium 48 小时发现超百个零日漏洞"
+      }
+    ]
+  },
+  "google-ft-brin-chips": {
+    "title": "据《金融时报》报道：谢尔盖·布林深度介入谷歌 AI 芯片分配，Gemini 三位技术负责人一个夏天内相继离职",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "google-ft-brin-chips",
+        "headline": "据《金融时报》报道：谢尔盖·布林深度介入谷歌 AI 芯片分配，Gemini 三位技术负责人一个夏天内相继离职"
+      }
+    ]
+  },
+  "industry-views-1219": {
+    "title": "行业观察与观点：T3 Code 融资动态、AI 答案冲击 SaaS 流量、Elad Gil 2027 预测与 Manus 张涛北大演讲",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "industry-views-1219",
+        "headline": "行业观察与观点：T3 Code 融资动态、AI 答案冲击 SaaS 流量、Elad Gil 2027 预测与 Manus 张涛北大演讲"
+      }
+    ]
+  },
+  "ai-science-paper-audit": {
+    "title": "《Science》2026 年度突破归属「AI 变革数学」；不到 100 美元审计 1.5 万篇阿尔茨海默论文曝多起异常",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "ai-science-paper-audit",
+        "headline": "《Science》2026 年度突破归属「AI 变革数学」；不到 100 美元审计 1.5 万篇阿尔茨海默论文曝多起异常"
+      }
+    ]
+  },
+  "gpt63-astra-cases-1219": {
+    "title": "GPT-6.3 Astra 实测案例：20 分钟拼回近九成爱泼斯坦案碎纸、BitLocker 原理解析与 24 小时围棋对弈",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "gpt63-astra-cases-1219",
+        "headline": "GPT-6.3 Astra 实测案例：20 分钟拼回近九成爱泼斯坦案碎纸、BitLocker 原理解析与 24 小时围棋对弈"
+      }
+    ]
+  },
+  "jupyter-xtralite": {
+    "title": "Jeremy Tuloup 发布 xtralite：纯浏览器端 JupyterLite 编程 Agent 环境，支持直接接入 OpenRouter",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "jupyter-xtralite",
+        "headline": "Jeremy Tuloup 发布 xtralite：纯浏览器端 JupyterLite 编程 Agent 环境，支持直接接入 OpenRouter"
+      }
+    ]
+  },
+  "pycharm-jupyter-vuln": {
+    "title": "JetBrains PyCharm 修复未受信任 Jupyter Notebook 导致的任意文件读取高危漏洞（EUVD-2026-161223）",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "pycharm-jupyter-vuln",
+        "headline": "JetBrains PyCharm 修复未受信任 Jupyter Notebook 导致的任意文件读取高危漏洞（EUVD-2026-161223）"
+      }
+    ]
+  },
+  "hrt-jupyter-foundation": {
+    "title": "Hudson River Trading 宣布加入 Linux Foundation 旗下的 Jupyter Foundation",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "hrt-jupyter-foundation",
+        "headline": "Hudson River Trading 宣布加入 Linux Foundation 旗下的 Jupyter Foundation"
+      }
+    ]
+  },
+  "andy-matuschak-marginalia": {
+    "title": "Andy Matuschak 展示纸质书与日记的桌面相机增强原型：手写批注旁「手指指向」锚定语音口述",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "andy-matuschak-marginalia",
+        "headline": "Andy Matuschak 展示纸质书与日记的桌面相机增强原型：手写批注旁「手指指向」锚定语音口述"
+      }
+    ]
+  },
+  "protocols-scisure-integration": {
+    "title": "protocols.io 与 SciSure 推出首个双向 ELN 集成",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "protocols-scisure-integration",
+        "headline": "protocols.io 与 SciSure 推出首个双向 ELN 集成"
+      }
+    ]
+  },
+  "okfn-skycommons-network": {
+    "title": "OKFN 发布 IGF 2026 低轨卫星治理与 SkyCommons 六国审批研究，并公布 2027 专家网络进展",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "okfn-skycommons-network",
+        "headline": "OKFN 发布 IGF 2026 低轨卫星治理与 SkyCommons 六国审批研究，并公布 2027 专家网络进展"
+      }
+    ]
+  },
+  "open-knowledge-misc-1219": {
+    "title": "Connected Data 讨论企业 AI 上下文层架构；Wikimedia 2027 社区心愿单即将开启投票，Pensoft 与 ORCID 社区更新",
+    "appearances": [
+      {
+        "date": "2026-12-19",
+        "anchor": "open-knowledge-misc-1219",
+        "headline": "Connected Data 讨论企业 AI 上下文层架构；Wikimedia 2027 社区心愿单即将开启投票，Pensoft 与 ORCID 社区更新"
       }
     ]
   }
