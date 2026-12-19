@@ -1,0 +1,47 @@
+{
+ "title": "12 月 20 日 AI 播报",
+ "summary": "主持：longanlingxin（女）；解读：longyulianrong（男）",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1328.328,
+ "size": 10626860,
+ "src": "https://audio.chunlin.ch/ep/2026-12-20.mp3",
+ "pubDate": "2026-12-20T06:55:49+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与今日头条",
+   "group": "今日快讯"
+  },
+  {
+   "t": 75.644,
+   "title": "行业快讯",
+   "group": "今日快讯"
+  },
+  {
+   "t": 425.256,
+   "title": "重点一：Anthropic 限制 Claude 做预训练研究",
+   "group": "今日重点"
+  },
+  {
+   "t": 686.458,
+   "title": "重点二：开源小模型集体发力，本地与单卡门槛再降",
+   "group": "今日重点"
+  },
+  {
+   "t": 830.412,
+   "title": "重点三：前沿代理的真实考场，从实验室到长轨迹审计",
+   "group": "今日重点"
+  },
+  {
+   "t": 977.966,
+   "title": "重点四：Jupyter 安全漏洞披露与开放科学新视角",
+   "group": "今日重点"
+  },
+  {
+   "t": 1218.604,
+   "title": "评论与收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}

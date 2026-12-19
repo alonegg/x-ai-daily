@@ -26,6 +26,30 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 20 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-20.html</link>
+      <description>主持：longanlingxin（女）；解读：longyulianrong（男）
+
+章节：
+0:01 开场与今日头条
+1:16 行业快讯
+7:05 重点一：Anthropic 限制 Claude 做预训练研究
+11:26 重点二：开源小模型集体发力，本地与单卡门槛再降
+13:50 重点三：前沿代理的真实考场，从实验室到长轨迹审计
+16:18 重点四：Jupyter 安全漏洞披露与开放科学新视角
+20:19 评论与收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-20.html</description>
+      <itunes:summary>主持：longanlingxin（女）；解读：longyulianrong（男）</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-20.mp3" length="10626860" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 06:55:49 +0800</pubDate>
+      <itunes:duration>00:22:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 19 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-19.html</link>
       <description>主持：longanlingxin（女）；解读：longyulianrong（男）
@@ -1571,7 +1595,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sat, 19 Dec 2026 06:44:23 +0800</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 06:44:22 +0800</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:55:50 +0800</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 06:55:49 +0800</pubDate>
   </channel>
 </rss>
