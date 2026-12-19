@@ -21955,12 +21955,17 @@
     ]
   },
   "meta-muse-glimmer-1-5": {
-    "title": "Meta MSL 开源 Muse Glimmer 1.5（30B / Apache 2.0）：32GB 显存跑百万上下文，同步开源 SpidR 2.0 与 GSLM2",
+    "title": "Meta Muse Glimmer 1.5 后续：AA 指数 31 分居 50B 以下开源第一，微软 Foundry 公测上线三款 Muse 模型",
     "appearances": [
       {
         "date": "2026-12-19",
         "anchor": "meta-muse-glimmer-1-5",
         "headline": "Meta MSL 开源 Muse Glimmer 1.5（30B / Apache 2.0）：32GB 显存跑百万上下文，同步开源 SpidR 2.0 与 GSLM2"
+      },
+      {
+        "date": "2026-12-20",
+        "anchor": "meta-muse-glimmer-1-5",
+        "headline": "Meta Muse Glimmer 1.5 后续：AA 指数 31 分居 50B 以下开源第一，微软 Foundry 公测上线三款 Muse 模型"
       }
     ]
   },
@@ -22015,12 +22020,17 @@
     ]
   },
   "claude-code-updates-1219": {
-    "title": "Anthropic 发布自托管 Claude Managed Agents 私测、Claude Code Projects 升级与工程指南",
+    "title": "Claude Code 生态后续：v2.1.353 支持 MCP 分发 Skills、Lydia Hallie 护栏与验收实践、Sign in with Claude 教程与 Rattle 恶意 PR",
     "appearances": [
       {
         "date": "2026-12-19",
         "anchor": "claude-code-updates-1219",
         "headline": "Anthropic 发布自托管 Claude Managed Agents 私测、Claude Code Projects 升级与工程指南"
+      },
+      {
+        "date": "2026-12-20",
+        "anchor": "claude-code-updates-1219",
+        "headline": "Claude Code 生态后续：v2.1.353 支持 MCP 分发 Skills、Lydia Hallie 护栏与验收实践、Sign in with Claude 教程与 Rattle 恶意 PR"
       }
     ]
   },
@@ -22085,12 +22095,17 @@
     ]
   },
   "embodied-3d-1219": {
-    "title": "具身智能与 3D/世界模型：NVIDIA 预告开源 SuperSonic 与发布 Cosmos-Latent-Policy、微软 MoGe-3 等",
+    "title": "NVIDIA SuperSONIC 开源人形全身控制器，NUS PEAR-Go 降训练成本超 80%，MIT CSAIL 发布 366 页 3D/机器人综述与 Meta AI 眼镜功耗工程",
     "appearances": [
       {
         "date": "2026-12-19",
         "anchor": "embodied-3d-1219",
         "headline": "具身智能与 3D/世界模型：NVIDIA 预告开源 SuperSonic 与发布 Cosmos-Latent-Policy、微软 MoGe-3 等"
+      },
+      {
+        "date": "2026-12-20",
+        "anchor": "embodied-3d-1219",
+        "headline": "NVIDIA SuperSONIC 开源人形全身控制器，NUS PEAR-Go 降训练成本超 80%，MIT CSAIL 发布 366 页 3D/机器人综述与 Meta AI 眼镜功耗工程"
       }
     ]
   },
@@ -22241,6 +22256,176 @@
         "date": "2026-12-19",
         "anchor": "open-knowledge-misc-1219",
         "headline": "Connected Data 讨论企业 AI 上下文层架构；Wikimedia 2027 社区心愿单即将开启投票，Pensoft 与 ORCID 社区更新"
+      }
+    ]
+  },
+  "anthropic-pretraining-safeguards": {
+    "title": "Anthropic 宣布自下一代 Opus 起拦截大模型预训练研究，内部研发不受限引发开源与学界强烈反弹",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "anthropic-pretraining-safeguards",
+        "headline": "Anthropic 宣布自下一代 Opus 起拦截大模型预训练研究，内部研发不受限引发开源与学界强烈反弹"
+      }
+    ]
+  },
+  "anthropic-flashprove-update": {
+    "title": "Anthropic 更新可证明推理原型 FlashProve：基于 zk-SNARK 提速 30 倍",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "anthropic-flashprove-update",
+        "headline": "Anthropic 更新可证明推理原型 FlashProve：基于 zk-SNARK 提速 30 倍"
+      }
+    ]
+  },
+  "ai-debates-jepa-alignment-1220": {
+    "title": "AI 路线与安全观交锋：LeCun 谈物理世界智能、Joshua Saxe 质疑对齐灾难论、Maciej Cegłowski 谈「代码/文本」撕裂与 JEPA 谣言澄清",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "ai-debates-jepa-alignment-1220",
+        "headline": "AI 路线与安全观交锋：LeCun 谈物理世界智能、Joshua Saxe 质疑对齐灾难论、Maciej Cegłowski 谈「代码/文本」撕裂与 JEPA 谣言澄清"
+      }
+    ]
+  },
+  "open-models-wave-1220": {
+    "title": "NVIDIA 开源 Nemotron Cascade 3（30B-A3B）、Mistral × NVIDIA 发布 Mistral 5 Nano（95B-A6.7B）与 Prime Intellect 上线 INTELLECT-4",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "open-models-wave-1220",
+        "headline": "NVIDIA 开源 Nemotron Cascade 3（30B-A3B）、Mistral × NVIDIA 发布 Mistral 5 Nano（95B-A6.7B）与 Prime Intellect 上线 INTELLECT-4"
+      }
+    ]
+  },
+  "openai-etched-mla-kernel": {
+    "title": "OpenAI 与 Etched 合作：模型 28 小时内在定制芯片上将 Kimi-K3 MLA 内核从零优化至 97% 性能上限",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "openai-etched-mla-kernel",
+        "headline": "OpenAI 与 Etched 合作：模型 28 小时内在定制芯片上将 Kimi-K3 MLA 内核从零优化至 97% 性能上限"
+      }
+    ]
+  },
+  "openai-skydive-windows-cutroom": {
+    "title": "OpenAI Skydive 登陆 ChatGPT Windows 版并开启假日免费体验；内部视频剪辑协作工具 Cutroom 曝光",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "openai-skydive-windows-cutroom",
+        "headline": "OpenAI Skydive 登陆 ChatGPT Windows 版并开启假日免费体验；内部视频剪辑协作工具 Cutroom 曝光"
+      }
+    ]
+  },
+  "multimodal-speech-video-1220": {
+    "title": "多模态语音与世界模型更新：Meta 开源 GSLM2 与 SpidR 2.0、HiDream 发布 O1-Video 与 A1，实时语音三强定价出炉",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "multimodal-speech-video-1220",
+        "headline": "多模态语音与世界模型更新：Meta 开源 GSLM2 与 SpidR 2.0、HiDream 发布 O1-Video 与 A1，实时语音三强定价出炉"
+      }
+    ]
+  },
+  "langchain-raven1-persistent-agents": {
+    "title": "LangChain 轨迹评估模型 raven-1 登陆 Vercel AI Gateway 限免，并发布持久化 Agent 设计模式指南",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "langchain-raven1-persistent-agents",
+        "headline": "LangChain 轨迹评估模型 raven-1 登陆 Vercel AI Gateway 限免，并发布持久化 Agent 设计模式指南"
+      }
+    ]
+  },
+  "scale-feal-agentic-lab": {
+    "title": "前沿 Agent 基准集中发布：Scale AI 实验室考试 FEAL 仅 15/90 通过，FrontierCutBench、AS1Bench、ARC-AGI-3D 与 WorldAtlas 上线",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "scale-feal-agentic-lab",
+        "headline": "前沿 Agent 基准集中发布：Scale AI 实验室考试 FEAL 仅 15/90 通过，FrontierCutBench、AS1Bench、ARC-AGI-3D 与 WorldAtlas 上线"
+      }
+    ]
+  },
+  "agent-architecture-context-1220": {
+    "title": "多 Agent 架构与上下文治理实战复盘：Salesforce Agentforce、Google Cloud Tech、Krisp 语音隔离与 CMU 11-768 课程公开",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "agent-architecture-context-1220",
+        "headline": "多 Agent 架构与上下文治理实战复盘：Salesforce Agentforce、Google Cloud Tech、Krisp 语音隔离与 CMU 11-768 课程公开"
+      }
+    ]
+  },
+  "coding-agent-ides-1220": {
+    "title": "Google Antigravity 推出 Orchestrator 编排模式，Grok Build 上线云电脑，OpenAI Codex 上线 Streamer Mode",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "coding-agent-ides-1220",
+        "headline": "Google Antigravity 推出 Orchestrator 编排模式，Grok Build 上线云电脑，OpenAI Codex 上线 Streamer Mode"
+      }
+    ]
+  },
+  "dev-tools-oss-1220": {
+    "title": "开发者工具开源与新品：Anomaly 纯 Rust PDF 编辑器 Darkline、Kaze 浏览器、TanStack Source、Omarchy Windows v1 与 Cumora",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "dev-tools-oss-1220",
+        "headline": "开发者工具开源与新品：Anomaly 纯 Rust PDF 编辑器 Darkline、Kaze 浏览器、TanStack Source、Omarchy Windows v1 与 Cumora"
+      }
+    ]
+  },
+  "jupyterlab-4-6-7-cve-disclosure": {
+    "title": "JupyterLab 4.6.7 与 Notebook 7.6.6 对应 16 项安全漏洞（含 12 项高危 CVE/EUVD）集中披露",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "jupyterlab-4-6-7-cve-disclosure",
+        "headline": "JupyterLab 4.6.7 与 Notebook 7.6.6 对应 16 项安全漏洞（含 12 项高危 CVE/EUVD）集中披露"
+      }
+    ]
+  },
+  "jupyter-ecosystem-updates-1220": {
+    "title": "marimo 展示 MathIllustrator 复平面可视化，Claude Code 修复 Notebook 覆写 Bug，Wes McKinney 分享 C++ 重写 TS 编译器",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "jupyter-ecosystem-updates-1220",
+        "headline": "marimo 展示 MathIllustrator 复平面可视化，Claude Code 修复 Notebook 覆写 Bug，Wes McKinney 分享 C++ 重写 TS 编译器"
+      }
+    ]
+  },
+  "mit-protein-music-lean": {
+    "title": "MIT 教授 Markus Buehler 用 Lean 形式化验证打通蛋白质与四声部乐谱双向映射，生成 25.6 万条新蛋白",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "mit-protein-music-lean",
+        "headline": "MIT 教授 Markus Buehler 用 Lean 形式化验证打通蛋白质与四声部乐谱双向映射，生成 25.6 万条新蛋白"
+      }
+    ]
+  },
+  "wikimedia-israel-ai-survey": {
+    "title": "Wikimedia Israel 举办「有了 AI 还需要维基百科吗？」大会并发布 1,226 人全国信息信任度调查",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "wikimedia-israel-ai-survey",
+        "headline": "Wikimedia Israel 举办「有了 AI 还需要维基百科吗？」大会并发布 1,226 人全国信息信任度调查"
+      }
+    ]
+  },
+  "open-science-community-1220": {
+    "title": "开放科学动态：Wiki Science Competition 2025 公布第二轮入围名单，Michael Nielsen 谈科研伦理与权力，stetrun.com 预训练数据策展竞赛",
+    "appearances": [
+      {
+        "date": "2026-12-20",
+        "anchor": "open-science-community-1220",
+        "headline": "开放科学动态：Wiki Science Competition 2025 公布第二轮入围名单，Michael Nielsen 谈科研伦理与权力，stetrun.com 预训练数据策展竞赛"
       }
     ]
   }
