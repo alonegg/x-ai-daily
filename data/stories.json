@@ -22260,12 +22260,17 @@
     ]
   },
   "anthropic-pretraining-safeguards": {
-    "title": "Anthropic 宣布自下一代 Opus 起拦截大模型预训练研究，内部研发不受限引发开源与学界强烈反弹",
+    "title": "Anthropic 预训练研究拦截政策持续发酵：开发者推出「MIT + NO CLAUDE」许可证 18 小时破 4,800 星，NVIDIA、David Sacks 与 LeCun 接连发声",
     "appearances": [
       {
         "date": "2026-12-20",
         "anchor": "anthropic-pretraining-safeguards",
         "headline": "Anthropic 宣布自下一代 Opus 起拦截大模型预训练研究，内部研发不受限引发开源与学界强烈反弹"
+      },
+      {
+        "date": "2026-12-21",
+        "anchor": "anthropic-pretraining-safeguards",
+        "headline": "Anthropic 预训练研究拦截政策持续发酵：开发者推出「MIT + NO CLAUDE」许可证 18 小时破 4,800 星，NVIDIA、David Sacks 与 LeCun 接连发声"
       }
     ]
   },
@@ -22310,12 +22315,17 @@
     ]
   },
   "openai-skydive-windows-cutroom": {
-    "title": "OpenAI Skydive 登陆 ChatGPT Windows 版并开启假日免费体验；内部视频剪辑协作工具 Cutroom 曝光",
+    "title": "OpenAI Skydive 假日体验实测：最快模式响应约 130ms，李博杰称 GPT-Live 1.2 与 Skydive 开启「全双工」新范式",
     "appearances": [
       {
         "date": "2026-12-20",
         "anchor": "openai-skydive-windows-cutroom",
         "headline": "OpenAI Skydive 登陆 ChatGPT Windows 版并开启假日免费体验；内部视频剪辑协作工具 Cutroom 曝光"
+      },
+      {
+        "date": "2026-12-21",
+        "anchor": "openai-skydive-windows-cutroom",
+        "headline": "OpenAI Skydive 假日体验实测：最快模式响应约 130ms，李博杰称 GPT-Live 1.2 与 Skydive 开启「全双工」新范式"
       }
     ]
   },
@@ -22330,12 +22340,17 @@
     ]
   },
   "langchain-raven1-persistent-agents": {
-    "title": "LangChain 轨迹评估模型 raven-1 登陆 Vercel AI Gateway 限免，并发布持久化 Agent 设计模式指南",
+    "title": "LangChain Raven-1 后续：OpenRouter 12 月 31 日前免费试用，「Agent Lake」概念与常驻 Agent 六大模式拆解",
     "appearances": [
       {
         "date": "2026-12-20",
         "anchor": "langchain-raven1-persistent-agents",
         "headline": "LangChain 轨迹评估模型 raven-1 登陆 Vercel AI Gateway 限免，并发布持久化 Agent 设计模式指南"
+      },
+      {
+        "date": "2026-12-21",
+        "anchor": "langchain-raven1-persistent-agents",
+        "headline": "LangChain Raven-1 后续：OpenRouter 12 月 31 日前免费试用，「Agent Lake」概念与常驻 Agent 六大模式拆解"
       }
     ]
   },
@@ -22420,12 +22435,197 @@
     ]
   },
   "open-science-community-1220": {
-    "title": "开放科学动态：Wiki Science Competition 2025 公布第二轮入围名单，Michael Nielsen 谈科研伦理与权力，stetrun.com 预训练数据策展竞赛",
+    "title": "Wiki Science Competition 2025 国际第二轮评审收官，Wikimedia 多地社群公布年度与新语种维基百科进展",
     "appearances": [
       {
         "date": "2026-12-20",
         "anchor": "open-science-community-1220",
         "headline": "开放科学动态：Wiki Science Competition 2025 公布第二轮入围名单，Michael Nielsen 谈科研伦理与权力，stetrun.com 预训练数据策展竞赛"
+      },
+      {
+        "date": "2026-12-21",
+        "anchor": "open-science-community-1220",
+        "headline": "Wiki Science Competition 2025 国际第二轮评审收官，Wikimedia 多地社群公布年度与新语种维基百科进展"
+      }
+    ]
+  },
+  "openai-bsd-rank-conjecture": {
+    "title": "OpenAI 在 math 仓库发布四篇预印本，宣称证明有理数域椭圆曲线 BSD 秩猜想与沙法列维奇群有限性",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "openai-bsd-rank-conjecture",
+        "headline": "OpenAI 在 math 仓库发布四篇预印本，宣称证明有理数域椭圆曲线 BSD 秩猜想与沙法列维奇群有限性"
+      }
+    ]
+  },
+  "ai-for-science-oss-1221": {
+    "title": "AI for Science 开源进展：Anthropic 开源 ShellFold 蛋白数据集，Genome-JEPA 将 JEPA 引入 DNA 序列设计，Google 开源 GNM Head",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "ai-for-science-oss-1221",
+        "headline": "AI for Science 开源进展：Anthropic 开源 ShellFold 蛋白数据集，Genome-JEPA 将 JEPA 引入 DNA 序列设计，Google 开源 GNM Head"
+      }
+    ]
+  },
+  "bojie-universe-computation": {
+    "title": "李博杰长文实验：用 GPT-6.3 Astra 与 32 张 GPU 模拟宇宙，探索物理规律的计算本质",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "bojie-universe-computation",
+        "headline": "李博杰长文实验：用 GPT-6.3 Astra 与 32 张 GPU 模拟宇宙，探索物理规律的计算本质"
+      }
+    ]
+  },
+  "ai-cybersecurity-asymmetry": {
+    "title": "网络安全攻防进入「新物理规律」：Satya Nadella 回应「向纵火犯买灭火器」，Anthropic 披露 Claude 已筛出 60,727 个开源候选漏洞",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "ai-cybersecurity-asymmetry",
+        "headline": "网络安全攻防进入「新物理规律」：Satya Nadella 回应「向纵火犯买灭火器」，Anthropic 披露 Claude 已筛出 60,727 个开源候选漏洞"
+      }
+    ]
+  },
+  "mollick-gov-influence-ai": {
+    "title": "Ethan Mollick 谈 2026 年被低估的教训：政府对 AI 实验室拥有巨大影响力，而无行业协会的白领岗位更脆弱",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "mollick-gov-influence-ai",
+        "headline": "Ethan Mollick 谈 2026 年被低估的教训：政府对 AI 实验室拥有巨大影响力，而无行业协会的白领岗位更脆弱"
+      }
+    ]
+  },
+  "code-video-vibe-games": {
+    "title": "代码直出 3D 视频与 Vibe Coded 游戏走红：GPT-6.3 Astra 搭配 C++/Three.js 逼近 Sora 效果",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "code-video-vibe-games",
+        "headline": "代码直出 3D 视频与 Vibe Coded 游戏走红：GPT-6.3 Astra 搭配 C++/Three.js 逼近 Sora 效果"
+      }
+    ]
+  },
+  "ai-economics-hardware-1221": {
+    "title": "AI 商业化与硬件性价比观察：28/30 模型可由广告覆盖成本，李博杰谈「工资/Token 额度比」，DHH 评 $799 骁龙本",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "ai-economics-hardware-1221",
+        "headline": "AI 商业化与硬件性价比观察：28/30 模型可由广告覆盖成本，李博杰谈「工资/Token 额度比」，DHH 评 $799 骁龙本"
+      }
+    ]
+  },
+  "nvidia-noca-computer-use": {
+    "title": "NVIDIA 开源电脑操作 Agent 安全框架 NOCA：模型外确定性 Harness 强制执行 5 项控制，OSWorld 1.0 达 88.1%",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "nvidia-noca-computer-use",
+        "headline": "NVIDIA 开源电脑操作 Agent 安全框架 NOCA：模型外确定性 Harness 强制执行 5 项控制，OSWorld 1.0 达 88.1%"
+      }
+    ]
+  },
+  "ms-devrel-agent-eval-playbook": {
+    "title": "Microsoft DevRel 发布《Developer Agent Experience 实践手册》：拆解 Agent 评测 4 项硬能力与每组 5 次运行规范",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "ms-devrel-agent-eval-playbook",
+        "headline": "Microsoft DevRel 发布《Developer Agent Experience 实践手册》：拆解 Agent 评测 4 项硬能力与每组 5 次运行规范"
+      }
+    ]
+  },
+  "agent-self-evolution-papers-1221": {
+    "title": "Agent 自进化与具身论文集锦：Microsoft BOXBOX、CoGrow、腾讯 SENS、TAM、CAMEL-AI 与 SubtleLens",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "agent-self-evolution-papers-1221",
+        "headline": "Agent 自进化与具身论文集锦：Microsoft BOXBOX、CoGrow、腾讯 SENS、TAM、CAMEL-AI 与 SubtleLens"
+      }
+    ]
+  },
+  "sms-errand-agent-oss": {
+    "title": "Sumanth 开源短信跑腿 Agent（sms_errand_agent）：代码硬拆「填表准备」与「最终提交」",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "sms-errand-agent-oss",
+        "headline": "Sumanth 开源短信跑腿 Agent（sms_errand_agent）：代码硬拆「填表准备」与「最终提交」"
+      }
+    ]
+  },
+  "claude-code-ecosystem-1220": {
+    "title": "Anthropic Rattle 语言深度实测与解析：原生形式化验证与 0.93ms 增量编译",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "claude-code-ecosystem-1220",
+        "headline": "Anthropic Rattle 语言深度实测与解析：原生形式化验证与 0.93ms 增量编译"
+      }
+    ]
+  },
+  "coding-agent-workflows-1221": {
+    "title": "Coding Agent 一线实战：Claude Code 多用 Sub Session、自动修测试，Codex 暴露「前瞻性记忆失效」",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "coding-agent-workflows-1221",
+        "headline": "Coding Agent 一线实战：Claude Code 多用 Sub Session、自动修测试，Codex 暴露「前瞻性记忆失效」"
+      }
+    ]
+  },
+  "dev-tools-infra-1221": {
+    "title": "开发者工具与基础设施更新：Tern 1.0 MIT 开源终端、T3-OS 对比 Omarchy、Cloudflare MCP Events 与 fxtwitter API",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "dev-tools-infra-1221",
+        "headline": "开发者工具与基础设施更新：Tern 1.0 MIT 开源终端、T3-OS 对比 Omarchy、Cloudflare MCP Events 与 fxtwitter API"
+      }
+    ]
+  },
+  "jupyter-mcp-cve-surge": {
+    "title": "Jupyter MCP Server 12 月安全报告激增至 17 份，Datalayer 维护者 Eric Charles 质疑「CVE 赏金效应」",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "jupyter-mcp-cve-surge",
+        "headline": "Jupyter MCP Server 12 月安全报告激增至 17 份，Datalayer 维护者 Eric Charles 质疑「CVE 赏金效应」"
+      }
+    ]
+  },
+  "jupyter-bsky-quarto-rise": {
+    "title": "Bluesky 社区动态：Quarto 探索类似 Jupyter RISE 的免 revealjs 演示实验",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "jupyter-bsky-quarto-rise",
+        "headline": "Bluesky 社区动态：Quarto 探索类似 Jupyter RISE 的免 revealjs 演示实验"
+      }
+    ]
+  },
+  "open-science-anthropic-backlash": {
+    "title": "Anthropic 预训练拦截政策波及开放科学界：Bluesky 热议「单向收割开放科学」与知识垄断风险",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "open-science-anthropic-backlash",
+        "headline": "Anthropic 预训练拦截政策波及开放科学界：Bluesky 热议「单向收割开放科学」与知识垄断风险"
+      }
+    ]
+  },
+  "open-science-incentives-zk-audit": {
+    "title": "科研激励反思与可验证 AI 审计：Casey Handmer 批学术医学激励失灵，Juan Benet 转发 ZK LLM 公共安全审计讨论",
+    "appearances": [
+      {
+        "date": "2026-12-21",
+        "anchor": "open-science-incentives-zk-audit",
+        "headline": "科研激励反思与可验证 AI 审计：Casey Handmer 批学术医学激励失灵，Juan Benet 转发 ZK LLM 公共安全审计讨论"
       }
     ]
   }
