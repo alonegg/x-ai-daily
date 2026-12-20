@@ -26,6 +26,30 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 21 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-21.html</link>
+      <description>主持：longanlingxin（女）；解读：longyulianrong（男）
+
+章节：
+0:01 开场与今日头条
+1:21 行业快讯
+9:53 重点一：OpenAI 预印本宣称证明 BSD 秩猜想
+13:24 重点二：Anthropic 预训练拦截引发开源反击与许可证之战
+16:34 重点三：向纵火犯买灭火器？AI 网安攻防失衡与英伟达 NOCA
+20:26 重点四：Jupyter MCP 安全报告暴涨与开源维护危机
+22:22 延伸评论与收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-21.html</description>
+      <itunes:summary>主持：longanlingxin（女）；解读：longyulianrong（男）</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-21.mp3" length="11233772" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:44:32 +0800</pubDate>
+      <itunes:duration>00:23:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 20 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-20.html</link>
       <description>主持：longanlingxin（女）；解读：longyulianrong（男）
@@ -1595,7 +1619,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sun, 20 Dec 2026 06:55:50 +0800</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 06:55:49 +0800</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:44:34 +0800</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 06:44:32 +0800</pubDate>
   </channel>
 </rss>
