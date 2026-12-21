@@ -22610,12 +22610,17 @@
     ]
   },
   "open-science-anthropic-backlash": {
-    "title": "Anthropic 预训练拦截政策波及开放科学界：Bluesky 热议「单向收割开放科学」与知识垄断风险",
+    "title": "Anthropic 预训练拦截与生物安全外溢争议在开放科学界持续发酵",
     "appearances": [
       {
         "date": "2026-12-21",
         "anchor": "open-science-anthropic-backlash",
         "headline": "Anthropic 预训练拦截政策波及开放科学界：Bluesky 热议「单向收割开放科学」与知识垄断风险"
+      },
+      {
+        "date": "2026-12-22",
+        "anchor": "open-science-anthropic-backlash",
+        "headline": "Anthropic 预训练拦截与生物安全外溢争议在开放科学界持续发酵"
       }
     ]
   },
@@ -22626,6 +22631,226 @@
         "date": "2026-12-21",
         "anchor": "open-science-incentives-zk-audit",
         "headline": "科研激励反思与可验证 AI 审计：Casey Handmer 批学术医学激励失灵，Juan Benet 转发 ZK LLM 公共安全审计讨论"
+      }
+    ]
+  },
+  "anthropic-opus-sonnet-5-6": {
+    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：FrontierCode 2.0 达 57.6%，新增 3D 建模 Beta 与限时 2 倍额度",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "anthropic-opus-sonnet-5-6",
+        "headline": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：FrontierCode 2.0 达 57.6%，新增 3D 建模 Beta 与限时 2 倍额度"
+      }
+    ]
+  },
+  "openai-voyager-gpt-ada": {
+    "title": "OpenAI 推出 Voyager 计划与首发模型 GPT-Ada：两周打造两款游戏，并助力理论物理两篇预印本",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "openai-voyager-gpt-ada",
+        "headline": "OpenAI 推出 Voyager 计划与首发模型 GPT-Ada：两周打造两款游戏，并助力理论物理两篇预印本"
+      }
+    ]
+  },
+  "openai-gpt-6-2-cyber": {
+    "title": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并扩大 Daybreak 红蓝队访问权限",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "openai-gpt-6-2-cyber",
+        "headline": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并扩大 Daybreak 红蓝队访问权限"
+      }
+    ]
+  },
+  "liquidai-lfm3-dflash2": {
+    "title": "Liquid AI 发布 LFM3-DFlash2 端侧推测解码草稿模型：手机提速最高 4.5 倍、笔记本达 1,353 tok/s",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "liquidai-lfm3-dflash2",
+        "headline": "Liquid AI 发布 LFM3-DFlash2 端侧推测解码草稿模型：手机提速最高 4.5 倍、笔记本达 1,353 tok/s"
+      }
+    ]
+  },
+  "world-labs-martel": {
+    "title": "World Labs 公开单图生成持久化 3D 世界研究 Martel",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "world-labs-martel",
+        "headline": "World Labs 公开单图生成持久化 3D 世界研究 Martel"
+      }
+    ]
+  },
+  "multimodal-releases-1222": {
+    "title": "音频、3D 与视频多模态开源及产品进展：Meta DeFormer / GSLM2、混元 Delta3R、OpenMOSS VideoGym、Luma Build 与 Seedance 2.6",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "multimodal-releases-1222",
+        "headline": "音频、3D 与视频多模态开源及产品进展：Meta DeFormer / GSLM2、混元 Delta3R、OpenMOSS VideoGym、Luma Build 与 Seedance 2.6"
+      }
+    ]
+  },
+  "earendil-pi-roam": {
+    "title": "Earendil 获 2,500 万美元种子轮，开源 Agent 操作系统 Pi Roam 公测",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "earendil-pi-roam",
+        "headline": "Earendil 获 2,500 万美元种子轮，开源 Agent 操作系统 Pi Roam 公测"
+      }
+    ]
+  },
+  "micro1-acquires-openhands": {
+    "title": "micro1 以逾 1 亿美元收购开源 Agent 平台 OpenHands",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "micro1-acquires-openhands",
+        "headline": "micro1 以逾 1 亿美元收购开源 Agent 平台 OpenHands"
+      }
+    ]
+  },
+  "agent-routing-tools-1222": {
+    "title": "Agent 路由与生态工具集中上新：vLLM Semantic Router 配方、Fireworks Nexus、Antigravity 手机版、MUSE 协同与 Raven-1",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "agent-routing-tools-1222",
+        "headline": "Agent 路由与生态工具集中上新：vLLM Semantic Router 配方、Fireworks Nexus、Antigravity 手机版、MUSE 协同与 Raven-1"
+      }
+    ]
+  },
+  "coding-infra-1222": {
+    "title": "长程编程实战与开发基础设施：Astra 6.3 跑 37 小时做《雾隐山门》、Anthropic 复盘 Bun、开源 Artifacts 与 Datasette 双更新",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "coding-infra-1222",
+        "headline": "长程编程实战与开发基础设施：Astra 6.3 跑 37 小时做《雾隐山门》、Anthropic 复盘 Bun、开源 Artifacts 与 Datasette 双更新"
+      }
+    ]
+  },
+  "us-trace-act-open-weights": {
+    "title": "美国众议院提出 TRACE 法案（H.R. 11301）拟对下载开源权重设注册门槛，吴恩达等公开反对",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "us-trace-act-open-weights",
+        "headline": "美国众议院提出 TRACE 法案（H.R. 11301）拟对下载开源权重设注册门槛，吴恩达等公开反对"
+      }
+    ]
+  },
+  "nadella-ai-cybersecurity": {
+    "title": "微软 CEO 纳德拉发文《火的不对称与网络安全的新物理》，回应“向纵火犯买灭火器”之争",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "nadella-ai-cybersecurity",
+        "headline": "微软 CEO 纳德拉发文《火的不对称与网络安全的新物理》，回应“向纵火犯买灭火器”之争"
+      }
+    ]
+  },
+  "anthropic-nasdaq-alignment": {
+    "title": "Anthropic 发布对齐技术总览；同日纳斯达克 100 首秀股价大跌，Google Gemini Helium 提振 Alphabet",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "anthropic-nasdaq-alignment",
+        "headline": "Anthropic 发布对齐技术总览；同日纳斯达克 100 首秀股价大跌，Google Gemini Helium 提振 Alphabet"
+      }
+    ]
+  },
+  "netflix-sid-qwen3": {
+    "title": "Netflix 生成式推荐实战：用 Semantic IDs 结合 Qwen3-8B 使新片推荐效果提升 77.3%、训练成本降 73%",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "netflix-sid-qwen3",
+        "headline": "Netflix 生成式推荐实战：用 Semantic IDs 结合 Qwen3-8B 使新片推荐效果提升 77.3%、训练成本降 73%"
+      }
+    ]
+  },
+  "stanford-cs329z-socratic-tutor": {
+    "title": "斯坦福 CS329Z《Engineering AI Agents》全部免费公开，Jane Street 开源 2 万星苏格拉底教学 Skill",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "stanford-cs329z-socratic-tutor",
+        "headline": "斯坦福 CS329Z《Engineering AI Agents》全部免费公开，Jane Street 开源 2 万星苏格拉底教学 Skill"
+      }
+    ]
+  },
+  "agent-eval-microduck-1222": {
+    "title": "Agent 评测与具身控制新进展：TwinEnv-Bench、Thinking With Images 系统分析与 NVIDIA Microduck 具身控制",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "agent-eval-microduck-1222",
+        "headline": "Agent 评测与具身控制新进展：TwinEnv-Bench、Thinking With Images 系统分析与 NVIDIA Microduck 具身控制"
+      }
+    ]
+  },
+  "jupyterlab-4-7-b3-cves": {
+    "title": "JupyterLab 4.7.0b3 测试版发布，同期集中披露 6 项 XSS 与代码执行 CVE 漏洞",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "jupyterlab-4-7-b3-cves",
+        "headline": "JupyterLab 4.7.0b3 测试版发布，同期集中披露 6 项 XSS 与代码执行 CVE 漏洞"
+      }
+    ]
+  },
+  "jupyter-ecosystem-1222": {
+    "title": "科学计算与云端 Jupyter 生态更新：VeloxChem 1.0、Datalayer 开源 Agent Ready、Google Cloud Spark 升级与 pyOpenSci 休假",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "jupyter-ecosystem-1222",
+        "headline": "科学计算与云端 Jupyter 生态更新：VeloxChem 1.0、Datalayer 开源 Agent Ready、Google Cloud Spark 升级与 pyOpenSci 休假"
+      }
+    ]
+  },
+  "openalex-grant-reporting-2027": {
+    "title": "OpenAlex 上线开放资助元数据纠错，瞄准 2027 年“分钟级开放资助报告”",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "openalex-grant-reporting-2027",
+        "headline": "OpenAlex 上线开放资助元数据纠错，瞄准 2027 年“分钟级开放资助报告”"
+      }
+    ]
+  },
+  "orcid-okfn-2026-review": {
+    "title": "ORCID 2026 年度回顾与 OKFN IGF 2026 内罗毕治理倡议",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "orcid-okfn-2026-review",
+        "headline": "ORCID 2026 年度回顾与 OKFN IGF 2026 内罗毕治理倡议"
+      }
+    ]
+  },
+  "astera-warpcraft-the-stacks": {
+    "title": "Astera Institute 开源单 GPU 百万步/秒 Minecraft 模拟器 WarpCraft，Chris Holdgraf 推动 The Stacks 自助出版",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "astera-warpcraft-the-stacks",
+        "headline": "Astera Institute 开源单 GPU 百万步/秒 Minecraft 模拟器 WarpCraft，Chris Holdgraf 推动 The Stacks 自助出版"
+      }
+    ]
+  },
+  "open-knowledge-community-1222": {
+    "title": "开放知识社区与生命科学动态：Wikimedia 撒奇莱雅语 AI 术语表、Pensoft 物种专著与 Juan Benet 谈可逆低温保存",
+    "appearances": [
+      {
+        "date": "2026-12-22",
+        "anchor": "open-knowledge-community-1222",
+        "headline": "开放知识社区与生命科学动态：Wikimedia 撒奇莱雅语 AI 术语表、Pensoft 物种专著与 Juan Benet 谈可逆低温保存"
       }
     ]
   }
