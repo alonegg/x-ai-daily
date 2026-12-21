@@ -26,6 +26,31 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 22 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-22.html</link>
+      <description>主持：longanlingxin（女）；解读：longyulianrong（男）
+
+章节：
+0:01 开场与今日头条
+1:23 行业快讯
+7:29 深度解读一：Anthropic 五点六发布与纳斯达克首秀震荡
+10:40 深度解读二：OpenAI Voyager、GPT-Ada 与网络攻防新物理
+14:11 深度解读三：美国 TRACE 法案与开源权重的监管边界
+16:21 深度解读四：开源 Agent 生态分叉与亿元收购
+18:12 Jupyter 社区与开放科学动态
+21:46 今日值得评论与收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-22.html</description>
+      <itunes:summary>主持：longanlingxin（女）；解读：longyulianrong（男）</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-22.mp3" length="10890668" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:51:26 +0800</pubDate>
+      <itunes:duration>00:22:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 21 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-21.html</link>
       <description>主持：longanlingxin（女）；解读：longyulianrong（男）
@@ -1619,7 +1644,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Mon, 21 Dec 2026 06:44:34 +0800</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 06:44:32 +0800</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:51:27 +0800</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 06:51:26 +0800</pubDate>
   </channel>
 </rss>

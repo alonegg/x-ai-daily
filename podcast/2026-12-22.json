@@ -1,0 +1,52 @@
+{
+ "title": "12 月 22 日 AI 播报",
+ "summary": "主持：longanlingxin（女）；解读：longyulianrong（男）",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1361.304,
+ "size": 10890668,
+ "src": "https://audio.chunlin.ch/ep/2026-12-22.mp3",
+ "pubDate": "2026-12-22T06:51:26+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与今日头条",
+   "group": "今日快讯"
+  },
+  {
+   "t": 83.012,
+   "title": "行业快讯",
+   "group": "今日快讯"
+  },
+  {
+   "t": 448.56,
+   "title": "深度解读一：Anthropic 五点六发布与纳斯达克首秀震荡",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 639.904,
+   "title": "深度解读二：OpenAI Voyager、GPT-Ada 与网络攻防新物理",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 851.358,
+   "title": "深度解读三：美国 TRACE 法案与开源权重的监管边界",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 980.602,
+   "title": "深度解读四：开源 Agent 生态分叉与亿元收购",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1091.538,
+   "title": "Jupyter 社区与开放科学动态",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1306.352,
+   "title": "今日值得评论与收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}
