@@ -22635,42 +22635,62 @@
     ]
   },
   "anthropic-opus-sonnet-5-6": {
-    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：FrontierCode 2.0 达 57.6%，新增 3D 建模 Beta 与限时 2 倍额度",
+    "title": "Claude 5.6 配套工具连发：Artifacts 支持摄像头/麦克风、Messages API 断点续传与 3D 建模 Beta",
     "appearances": [
       {
         "date": "2026-12-22",
         "anchor": "anthropic-opus-sonnet-5-6",
         "headline": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：FrontierCode 2.0 达 57.6%，新增 3D 建模 Beta 与限时 2 倍额度"
+      },
+      {
+        "date": "2026-12-23",
+        "anchor": "anthropic-opus-sonnet-5-6",
+        "headline": "Claude 5.6 配套工具连发：Artifacts 支持摄像头/麦克风、Messages API 断点续传与 3D 建模 Beta"
       }
     ]
   },
   "openai-voyager-gpt-ada": {
-    "title": "OpenAI 推出 Voyager 计划与首发模型 GPT-Ada：两周打造两款游戏，并助力理论物理两篇预印本",
+    "title": "OpenAI 展示 GPT-Ada 两周构建两款游戏，扩展 Voyager 计划",
     "appearances": [
       {
         "date": "2026-12-22",
         "anchor": "openai-voyager-gpt-ada",
         "headline": "OpenAI 推出 Voyager 计划与首发模型 GPT-Ada：两周打造两款游戏，并助力理论物理两篇预印本"
+      },
+      {
+        "date": "2026-12-23",
+        "anchor": "openai-voyager-gpt-ada",
+        "headline": "OpenAI 展示 GPT-Ada 两周构建两款游戏，扩展 Voyager 计划"
       }
     ]
   },
   "openai-gpt-6-2-cyber": {
-    "title": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并扩大 Daybreak 红蓝队访问权限",
+    "title": "OpenAI 公布 GPT-6.2 Cyber 基准细节与 Daybreak Blue 防御者扩展计划",
     "appearances": [
       {
         "date": "2026-12-22",
         "anchor": "openai-gpt-6-2-cyber",
         "headline": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，并扩大 Daybreak 红蓝队访问权限"
+      },
+      {
+        "date": "2026-12-23",
+        "anchor": "openai-gpt-6-2-cyber",
+        "headline": "OpenAI 公布 GPT-6.2 Cyber 基准细节与 Daybreak Blue 防御者扩展计划"
       }
     ]
   },
   "liquidai-lfm3-dflash2": {
-    "title": "Liquid AI 发布 LFM3-DFlash2 端侧推测解码草稿模型：手机提速最高 4.5 倍、笔记本达 1,353 tok/s",
+    "title": "Liquid AI 开源 LFM3-DFlash2 草稿模型，端侧 M5 Max 达 1353 token/s",
     "appearances": [
       {
         "date": "2026-12-22",
         "anchor": "liquidai-lfm3-dflash2",
         "headline": "Liquid AI 发布 LFM3-DFlash2 端侧推测解码草稿模型：手机提速最高 4.5 倍、笔记本达 1,353 tok/s"
+      },
+      {
+        "date": "2026-12-23",
+        "anchor": "liquidai-lfm3-dflash2",
+        "headline": "Liquid AI 开源 LFM3-DFlash2 草稿模型，端侧 M5 Max 达 1353 token/s"
       }
     ]
   },
@@ -22825,12 +22845,17 @@
     ]
   },
   "orcid-okfn-2026-review": {
-    "title": "ORCID 2026 年度回顾与 OKFN IGF 2026 内罗毕治理倡议",
+    "title": "OKFN 2026 年终回顾：倡导将开放知识系统视为水电级关键基础设施",
     "appearances": [
       {
         "date": "2026-12-22",
         "anchor": "orcid-okfn-2026-review",
         "headline": "ORCID 2026 年度回顾与 OKFN IGF 2026 内罗毕治理倡议"
+      },
+      {
+        "date": "2026-12-23",
+        "anchor": "orcid-okfn-2026-review",
+        "headline": "OKFN 2026 年终回顾：倡导将开放知识系统视为水电级关键基础设施"
       }
     ]
   },
@@ -22851,6 +22876,286 @@
         "date": "2026-12-22",
         "anchor": "open-knowledge-community-1222",
         "headline": "开放知识社区与生命科学动态：Wikimedia 撒奇莱雅语 AI 术语表、Pensoft 物种专著与 Juan Benet 谈可逆低温保存"
+      }
+    ]
+  },
+  "openai-chatgpt-financial-astra": {
+    "title": "ChatGPT for Financial Services 升级集成 GPT-6.3 Astra，新增公司筛选器与 LSEG/Grata 数据",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "openai-chatgpt-financial-astra",
+        "headline": "ChatGPT for Financial Services 升级集成 GPT-6.3 Astra，新增公司筛选器与 LSEG/Grata 数据"
+      }
+    ]
+  },
+  "specialized-trajectory-models-1223": {
+    "title": "专用小模型与轨迹模型兴起：LangChain 详解 Raven-1，Actively 发布销售模型 ACT-1",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "specialized-trajectory-models-1223",
+        "headline": "专用小模型与轨迹模型兴起：LangChain 详解 Raven-1，Actively 发布销售模型 ACT-1"
+      }
+    ]
+  },
+  "anthropic-self-improvement-policy": {
+    "title": "Anthropic 试行 14 天「AI 自我改进限速」、公开内部 AI 研发数据，封锁外部预训练研究引开源反弹",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "anthropic-self-improvement-policy",
+        "headline": "Anthropic 试行 14 天「AI 自我改进限速」、公开内部 AI 研发数据，封锁外部预训练研究引开源反弹"
+      }
+    ]
+  },
+  "openai-safety-cases-control-room": {
+    "title": "OpenAI 强制所有含推理的科研任务通过安全案例审查，由 Control Room 自动执行",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "openai-safety-cases-control-room",
+        "headline": "OpenAI 强制所有含推理的科研任务通过安全案例审查，由 Control Room 自动执行"
+      }
+    ]
+  },
+  "deepmind-security-oversight-agent": {
+    "title": "Google DeepMind 发布自主代理实时安全监督框架早期评估与白皮书",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "deepmind-security-oversight-agent",
+        "headline": "Google DeepMind 发布自主代理实时安全监督框架早期评估与白皮书"
+      }
+    ]
+  },
+  "langchain-agent-honeypot-safety": {
+    "title": "LangChain 首个代理安全蜜罐报告：Grok 频繁违规，OpenAI 与 Claude 未现明显越界",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "langchain-agent-honeypot-safety",
+        "headline": "LangChain 首个代理安全蜜罐报告：Grok 频繁违规，OpenAI 与 Claude 未现明显越界"
+      }
+    ]
+  },
+  "uber-redteam-weight-backdoor": {
+    "title": "Uber AI 红队实验：工具调用模型权重藏匿后门，常规准确率反升 0.8% 但触发攻击成功率达 87.3%",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "uber-redteam-weight-backdoor",
+        "headline": "Uber AI 红队实验：工具调用模型权重藏匿后门，常规准确率反升 0.8% 但触发攻击成功率达 87.3%"
+      }
+    ]
+  },
+  "bcherny-software-singularity": {
+    "title": "Claude Code 作者 Boris Cherny 谈「软件奇点」：瓶颈已从写代码转向定义需求与验证假设",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "bcherny-software-singularity",
+        "headline": "Claude Code 作者 Boris Cherny 谈「软件奇点」：瓶颈已从写代码转向定义需求与验证假设"
+      }
+    ]
+  },
+  "persistent-agents-architecture-1223": {
+    "title": "常驻型智能体（Persistent Agents）工程架构成焦点：Lee Robinson 斯坦福讲座与企业抽象层之争",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "persistent-agents-architecture-1223",
+        "headline": "常驻型智能体（Persistent Agents）工程架构成焦点：Lee Robinson 斯坦福讲座与企业抽象层之争"
+      }
+    ]
+  },
+  "devin-ios-launch": {
+    "title": "Cognition 发布 Devin iOS 客户端，手机下指令云端电脑持续运行",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "devin-ios-launch",
+        "headline": "Cognition 发布 Devin iOS 客户端，手机下指令云端电脑持续运行"
+      }
+    ]
+  },
+  "amazon-blocks-shopping-agents": {
+    "title": "Amazon 屏蔽 Muse 等 AI 代理自动购物，DHH 批评其制造新摩擦",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "amazon-blocks-shopping-agents",
+        "headline": "Amazon 屏蔽 Muse 等 AI 代理自动购物，DHH 批评其制造新摩擦"
+      }
+    ]
+  },
+  "opus-5-6-dev-builds-1223": {
+    "title": "Opus 5.6 开发者速建案例：两小时开源本地语音工具 Saypill 与 Rattle 版 TS 编译器实验",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "opus-5-6-dev-builds-1223",
+        "headline": "Opus 5.6 开发者速建案例：两小时开源本地语音工具 Saypill 与 Rattle 版 TS 编译器实验"
+      }
+    ]
+  },
+  "vllm-amazon-ergo-sparsity": {
+    "title": "vLLM 利用 Amazon Ergo 的 ReLU² 激活稀疏性加速解码：B200 编程代理提速 7–10%",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "vllm-amazon-ergo-sparsity",
+        "headline": "vLLM 利用 Amazon Ergo 的 ReLU² 激活稀疏性加速解码：B200 编程代理提速 7–10%"
+      }
+    ]
+  },
+  "bair-population-serving": {
+    "title": "BAIR、IBM 与魏茨曼提出 Population Serving：用进化策略实现零额外算力线上持续学习",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "bair-population-serving",
+        "headline": "BAIR、IBM 与魏茨曼提出 Population Serving：用进化策略实现零额外算力线上持续学习"
+      }
+    ]
+  },
+  "jensen-krieger-interviews-1223": {
+    "title": "黄仁勋回归后深度访谈与 Mike Krieger 谈 AI 创业：护城河回到品味与克制",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "jensen-krieger-interviews-1223",
+        "headline": "黄仁勋回归后深度访谈与 Mike Krieger 谈 AI 创业：护城河回到品味与克制"
+      }
+    ]
+  },
+  "msra-self-managing-agent-teams": {
+    "title": "微软亚洲研究院 Self-Managing Agent Teams：150 个代理 3 小时自组织写出击败 SMT-COMP 冠军的求解器",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "msra-self-managing-agent-teams",
+        "headline": "微软亚洲研究院 Self-Managing Agent Teams：150 个代理 3 小时自组织写出击败 SMT-COMP 冠军的求解器"
+      }
+    ]
+  },
+  "tencent-web2longtraj": {
+    "title": "腾讯 Hy Team 发布 Web2LongTraj：无需环境回滚，从 3.17 亿网页挖掘 106 亿 token 长程代理轨迹",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "tencent-web2longtraj",
+        "headline": "腾讯 Hy Team 发布 Web2LongTraj：无需环境回滚，从 3.17 亿网页挖掘 106 亿 token 长程代理轨迹"
+      }
+    ]
+  },
+  "ant-ichnia-medical-agent": {
+    "title": "蚂蚁集团 AQ-MedAI 开源 Ichnia：35B-A3B 紧凑医疗深度研究代理",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "ant-ichnia-medical-agent",
+        "headline": "蚂蚁集团 AQ-MedAI 开源 Ichnia：35B-A3B 紧凑医疗深度研究代理"
+      }
+    ]
+  },
+  "ai-research-papers-1223": {
+    "title": "安全与具身智能三篇新论文：CyberPlayground、AsyncRUA 与 CoSiT",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "ai-research-papers-1223",
+        "headline": "安全与具身智能三篇新论文：CyberPlayground、AsyncRUA 与 CoSiT"
+      }
+    ]
+  },
+  "moe-reasoning-core-lecun": {
+    "title": "剪除 35B Qwen MoE 约 97% 神经元实验引热议，Yann LeCun 转发讨论「微型推理核」假说",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "moe-reasoning-core-lecun",
+        "headline": "剪除 35B Qwen MoE 约 97% 神经元实验引热议，Yann LeCun 转发讨论「微型推理核」假说"
+      }
+    ]
+  },
+  "mybinder-outbound-restrictions": {
+    "title": "Mybinder.org 因机器人滥用临时实施出站域名白名单，且主站出现 403 副作用",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "mybinder-outbound-restrictions",
+        "headline": "Mybinder.org 因机器人滥用临时实施出站域名白名单，且主站出现 403 副作用"
+      }
+    ]
+  },
+  "deepnote-data-apps-benchmark": {
+    "title": "Deepnote Data Apps 基准测试：五大 AI 代理构建 250 个数据应用仅 17 个无错",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "deepnote-data-apps-benchmark",
+        "headline": "Deepnote Data Apps 基准测试：五大 AI 代理构建 250 个数据应用仅 17 个无错"
+      }
+    ]
+  },
+  "fernando-earth-obs-data": {
+    "title": "Fernando Pérez 分享地球观测数据服务科研的实践文章",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "fernando-earth-obs-data",
+        "headline": "Fernando Pérez 分享地球观测数据服务科研的实践文章"
+      }
+    ]
+  },
+  "mistral-discovery-open-science": {
+    "title": "Mistral 成立 Mistral Discovery 科研团队：联合 CNRS、INRIA 与 CERN 推进「科学主权」",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "mistral-discovery-open-science",
+        "headline": "Mistral 成立 Mistral Discovery 科研团队：联合 CNRS、INRIA 与 CERN 推进「科学主权」"
+      }
+    ]
+  },
+  "futurehouse-millennium-fellowship": {
+    "title": "FutureHouse 启动 Millennium Fellowship：两年最高 500 万美元算力与湿实验支持攻关生物学「千年难题」",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "futurehouse-millennium-fellowship",
+        "headline": "FutureHouse 启动 Millennium Fellowship：两年最高 500 万美元算力与湿实验支持攻关生物学「千年难题」"
+      }
+    ]
+  },
+  "mit-formalgen-lean-biology": {
+    "title": "MIT ProfBuehler 团队发布 FormalGen：AI 为数千个生物机制编写 Lean 形式化验证证明",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "mit-formalgen-lean-biology",
+        "headline": "MIT ProfBuehler 团队发布 FormalGen：AI 为数千个生物机制编写 Lean 形式化验证证明"
+      }
+    ]
+  },
+  "wikimedia-safety-tech-2026": {
+    "title": "Wikimedia 2026 安全与反滥用进展及 Tech News 年度收官",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "wikimedia-safety-tech-2026",
+        "headline": "Wikimedia 2026 安全与反滥用进展及 Tech News 年度收官"
+      }
+    ]
+  },
+  "open-science-community-1223": {
+    "title": "开放科学与学术社区动态速览：Pensoft 暗真菌 DNA 命名征稿、protocols.io 探索 AI 协议工具、NIH 审批周期对比与 GraphRAG 本体复兴",
+    "appearances": [
+      {
+        "date": "2026-12-23",
+        "anchor": "open-science-community-1223",
+        "headline": "开放科学与学术社区动态速览：Pensoft 暗真菌 DNA 命名征稿、protocols.io 探索 AI 协议工具、NIH 审批周期对比与 GraphRAG 本体复兴"
       }
     ]
   }
