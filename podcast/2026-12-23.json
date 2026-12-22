@@ -1,0 +1,47 @@
+{
+ "title": "12 月 23 日 AI 播报",
+ "summary": "Anthropic 试行 14 天自改进限速并封锁外部预训练引开源反弹，OpenAI 强制安全案例、DeepMind 发代理监督白皮书，Deepnote 评测五大代理做 250 个数据应用仅 17 个无错，Mistral 成立科学主权团队，mybinder.org 收紧出站域名。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1075.848,
+ "size": 8607020,
+ "src": "https://audio.chunlin.ch/ep/2026-12-23.mp3",
+ "pubDate": "2026-12-23T06:42:49+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与头条预告",
+   "group": "今日快讯"
+  },
+  {
+   "t": 64.364,
+   "title": "今日快讯",
+   "group": "今日快讯"
+  },
+  {
+   "t": 371.392,
+   "title": "深度解读一：Anthropic 限速试点与前沿实验室安全治理",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 656.054,
+   "title": "深度解读二：软件奇点、常驻代理与 Deepnote 基准浇冷水",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 830.938,
+   "title": "深度解读三：科学主权、开放科研与 Jupyter 公共算力承压",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 999.536,
+   "title": "今日值得聊",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1058.882,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}
