@@ -22650,7 +22650,7 @@
     ]
   },
   "openai-voyager-gpt-ada": {
-    "title": "OpenAI 展示 GPT-Ada 两周构建两款游戏，扩展 Voyager 计划",
+    "title": "OpenAI 发布《Animating Worlds》深度预览：人类与 GPT-Ada 用代码和 3D 工具共创全可编辑动画",
     "appearances": [
       {
         "date": "2026-12-22",
@@ -22661,6 +22661,11 @@
         "date": "2026-12-23",
         "anchor": "openai-voyager-gpt-ada",
         "headline": "OpenAI 展示 GPT-Ada 两周构建两款游戏，扩展 Voyager 计划"
+      },
+      {
+        "date": "2026-12-24",
+        "anchor": "openai-voyager-gpt-ada",
+        "headline": "OpenAI 发布《Animating Worlds》深度预览：人类与 GPT-Ada 用代码和 3D 工具共创全可编辑动画"
       }
     ]
   },
@@ -23156,6 +23161,196 @@
         "date": "2026-12-23",
         "anchor": "open-science-community-1223",
         "headline": "开放科学与学术社区动态速览：Pensoft 暗真菌 DNA 命名征稿、protocols.io 探索 AI 协议工具、NIH 审批周期对比与 GraphRAG 本体复兴"
+      }
+    ]
+  },
+  "sama-federal-ai-agency-vs-oss-coalition": {
+    "title": "Sam Altman 提议设立美国联邦 AI 监管机构，主张设定能力上限与安全案例审查",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "sama-federal-ai-agency-vs-oss-coalition",
+        "headline": "Sam Altman 提议设立美国联邦 AI 监管机构，主张设定能力上限与安全案例审查"
+      }
+    ]
+  },
+  "oss-ai-washington-coalition": {
+    "title": "开源 AI 阵营在华盛顿组建游说联盟，反对 TRACE 法案并筹备国会山开源日",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "oss-ai-washington-coalition",
+        "headline": "开源 AI 阵营在华盛顿组建游说联盟，反对 TRACE 法案并筹备国会山开源日"
+      }
+    ]
+  },
+  "us-congress-s6088-match-act": {
+    "title": "美国国会两院通过 S. 6088 芯片出口管制法案包（含 AI OVERWATCH 与 MATCH 条款），已送交总统签署",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "us-congress-s6088-match-act",
+        "headline": "美国国会两院通过 S. 6088 芯片出口管制法案包（含 AI OVERWATCH 与 MATCH 条款），已送交总统签署"
+      }
+    ]
+  },
+  "metr-anthropic-shadow-company": {
+    "title": "METR 发布两份 Anthropic 独立安全审计报告，揭露内部数万 AI 代理组成的「影子公司」",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "metr-anthropic-shadow-company",
+        "headline": "METR 发布两份 Anthropic 独立安全审计报告，揭露内部数万 AI 代理组成的「影子公司」"
+      }
+    ]
+  },
+  "antinuous-drops-anthropic-2027-risk": {
+    "title": "AI 科研平台 Antinuous 终止 Anthropic 合同改推 OpenAI Astra，业界热议 2027 社会级中断风险",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "antinuous-drops-anthropic-2027-risk",
+        "headline": "AI 科研平台 Antinuous 终止 Anthropic 合同改推 OpenAI Astra，业界热议 2027 社会级中断风险"
+      }
+    ]
+  },
+  "looped-transformer-glm54": {
+    "title": "智谱开源 754B 循环架构模型 GLM-5.4，vLLM 实现 Day-0 支持，循环层机制引发「神经黑话」讨论",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "looped-transformer-glm54",
+        "headline": "智谱开源 754B 循环架构模型 GLM-5.4，vLLM 实现 Day-0 支持，循环层机制引发「神经黑话」讨论"
+      }
+    ]
+  },
+  "skydive-flashcua-miniskydive": {
+    "title": "实时操控电脑代理升温：OpenAI SkyDive 实测玩 Steam，CMU 开源 100ms 延迟 FlashCUA 与 MiniSkydive",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "skydive-flashcua-miniskydive",
+        "headline": "实时操控电脑代理升温：OpenAI SkyDive 实测玩 Steam，CMU 开源 100ms 延迟 FlashCUA 与 MiniSkydive"
+      }
+    ]
+  },
+  "multimodal-open-models-1224": {
+    "title": "开源与创意多模态新工具速览：ZONOS3-Small、CoWTracker2、iris-360 Dev、Ideogram 4.6 Layerize 与 States Before Pixels",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "multimodal-open-models-1224",
+        "headline": "开源与创意多模态新工具速览：ZONOS3-Small、CoWTracker2、iris-360 Dev、Ideogram 4.6 Layerize 与 States Before Pixels"
+      }
+    ]
+  },
+  "claude-code-project-messaging": {
+    "title": "Claude Code 上线多 Project 互相通信，Boris Cherny 发布 12 条最新使用指南",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "claude-code-project-messaging",
+        "headline": "Claude Code 上线多 Project 互相通信，Boris Cherny 发布 12 条最新使用指南"
+      }
+    ]
+  },
+  "grok-build-android-6806-prs": {
+    "title": "Grok Build 团队揭秘：2 名工程师加 7 个协作 Project，1 个月合并 6,806 个 PR 做出 Android 客户端",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "grok-build-android-6806-prs",
+        "headline": "Grok Build 团队揭秘：2 名工程师加 7 个协作 Project，1 个月合并 6,806 个 PR 做出 Android 客户端"
+      }
+    ]
+  },
+  "langsmith-teammate-decentralized-swarms": {
+    "title": "LangSmith Managed Agents 上线 AI Teammate 模板，Salesforce 实测去中心化 Coding Agent 集群反降效",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "langsmith-teammate-decentralized-swarms",
+        "headline": "LangSmith Managed Agents 上线 AI Teammate 模板，Salesforce 实测去中心化 Coding Agent 集群反降效"
+      }
+    ]
+  },
+  "google-antigravity-deepmind-1224": {
+    "title": "Google Antigravity 推出 Claude Code 一键迁移指南并强化科研，DeepMind 复盘 Gemini 提速与安全项目",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "google-antigravity-deepmind-1224",
+        "headline": "Google Antigravity 推出 Claude Code 一键迁移指南并强化科研，DeepMind 复盘 Gemini 提速与安全项目"
+      }
+    ]
+  },
+  "dev-engineering-practices-1224": {
+    "title": "开发者工程实践与工具链：Model vs Harness、SDD、T3 Code 进驻 Atlassian、Datasette OpenTelemetry 与 Anthropic 密码学笔记",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "dev-engineering-practices-1224",
+        "headline": "开发者工程实践与工具链：Model vs Harness、SDD、T3 Code 进驻 Atlassian、Datasette OpenTelemetry 与 Anthropic 密码学笔记"
+      }
+    ]
+  },
+  "anthropic-lean-quantum-topology": {
+    "title": "Anthropic 联合数学家 David Jordan 用 Lean 形式化量子拓扑，涵盖余边假设与几何朗兰兹",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "anthropic-lean-quantum-topology",
+        "headline": "Anthropic 联合数学家 David Jordan 用 Lean 形式化量子拓扑，涵盖余边假设与几何朗兰兹"
+      }
+    ]
+  },
+  "embodied-ai-the-loop-1224": {
+    "title": "具身智能与世界模型进展：Figure 启用 400 台机器人「The Loop」共享强化学习、18M 模型 INTACT-Zero、SIMON 与 AstraBrain-Agent",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "embodied-ai-the-loop-1224",
+        "headline": "具身智能与世界模型进展：Figure 启用 400 台机器人「The Loop」共享强化学习、18M 模型 INTACT-Zero、SIMON 与 AstraBrain-Agent"
+      }
+    ]
+  },
+  "ai-research-papers-1224": {
+    "title": "代码检索基准审计、端云混合桌面助手与人本 LLM 课程：Hidden Positives、WorkX Desktop 与斯坦福 CS 329X",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "ai-research-papers-1224",
+        "headline": "代码检索基准审计、端云混合桌面助手与人本 LLM 课程：Hidden Positives、WorkX Desktop 与斯坦福 CS 329X"
+      }
+    ]
+  },
+  "jtpio-jupyterlab-autokast-videos": {
+    "title": "Jupyter 核心维护者 Jeremy Tuloup 用 GPT-6.3 Astra 与 Opus 自动重录 50+ 个 JupyterLab 文档演示视频",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "jtpio-jupyterlab-autokast-videos",
+        "headline": "Jupyter 核心维护者 Jeremy Tuloup 用 GPT-6.3 Astra 与 Opus 自动重录 50+ 个 JupyterLab 文档演示视频"
+      }
+    ]
+  },
+  "andy-matuschak-receipt-excerpts": {
+    "title": "Andy Matuschak 演示手势加语音即时摘录纸质书：热敏小票重排版面，无原字体也能切拼字形",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "andy-matuschak-receipt-excerpts",
+        "headline": "Andy Matuschak 演示手势加语音即时摘录纸质书：热敏小票重排版面，无原字体也能切拼字形"
+      }
+    ]
+  },
+  "open-science-community-1224": {
+    "title": "维基百科进课堂 25 周年登上学术期刊 DOCERE 特刊，欧空局发布南极数据立方体，ATProto Science 开启第二轮征稿",
+    "appearances": [
+      {
+        "date": "2026-12-24",
+        "anchor": "open-science-community-1224",
+        "headline": "维基百科进课堂 25 周年登上学术期刊 DOCERE 特刊，欧空局发布南极数据立方体，ATProto Science 开启第二轮征稿"
       }
     ]
   }
