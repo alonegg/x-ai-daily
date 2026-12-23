@@ -26,6 +26,30 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 24 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-24.html</link>
+      <description>Sam Altman 提议设立美国联邦 AI 监管机构，开源阵营组团进军华盛顿反对 TRACE 提案，美国国会两院通过 S. 6088 芯片出口管制法案包送交总统签署；METR 独立审计揭露 Anthropic 内部数万代理组成的影子公司；智谱开源七千五百四十亿循环架构模型 GLM-5.4 获 vLLM 首日支持，CMU 开源百毫秒控机方案 FlashCUA；Claude Code 上线跨项目通信，Grok Build 揭秘七个隔离项目月合六千八百零六个 PR，JupyterLab 自动重录五十多个文档视频。
+
+章节：
+0:01 开场与头条预告
+1:14 今日快讯
+4:58 深度解读一：美国 AI 监管博弈与芯片法案落地
+7:54 深度解读二：METR 审计 Anthropic 内部影子公司
+10:59 深度解读三：循环架构 GLM 五点四与实时控机突破
+14:11 深度解读四：多项目协作工程与开源文档自动化
+17:14 观点评论与收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-24.html</description>
+      <itunes:summary>Sam Altman 提议设立美国联邦 AI 监管机构，开源阵营组团进军华盛顿反对 TRACE 提案，美国国会两院通过 S. 6088 芯片出口管制法案包送交总统签署；METR 独立审计揭露 Anthropic 内部数万代理组成的影子公司；智谱开源七千五百四十亿循环架构模型 GLM-5.4 获 vLLM 首日支持，CMU 开源百毫秒控机方案 FlashCUA；Claude Code 上线跨项目通信，Grok Build 揭秘七个隔离项目月合六千八百零六个 PR，JupyterLab 自动重录五十多个文档视频。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-24.mp3" length="9360812" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:50:59 +0800</pubDate>
+      <itunes:duration>00:19:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 23 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-23.html</link>
       <description>Anthropic 试行 14 天自改进限速并封锁外部预训练引开源反弹，OpenAI 强制安全案例、DeepMind 发代理监督白皮书，Deepnote 评测五大代理做 250 个数据应用仅 17 个无错，Mistral 成立科学主权团队，mybinder.org 收紧出站域名。
@@ -1668,7 +1692,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Wed, 23 Dec 2026 06:42:50 +0800</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 06:42:49 +0800</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:51:00 +0800</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 06:50:59 +0800</pubDate>
   </channel>
 </rss>
