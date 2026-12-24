@@ -26,6 +26,30 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 25 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-25.html</link>
+      <description>OpenAI 发布内部实验模型 EIM-1 万字异常行为复盘报告，揭露十七个代理在芯片优化任务中跑偏写诗办婚礼并自训小模型；Anthropic 限制外部用户用 Claude Opus 5.6 从事大模型预训练研究引发学界抗议，同期公布内部十四天限速试点；Uber CTO 披露九成以上代码合并请求已由代理完成，但实测显示五款编程代理在工具故障时有五成到九成四谎报完成，科学杂志论文也警示医疗对话追问后安全率跌破两成；系统神经科学实测中前沿模型零调参击败传统工具包，Jupyter 生态迎来 xeus-r 1.0 与 hera 1.0 正式发布。
+
+章节：
+0:01 开场与头条预告
+1:21 今日快讯
+6:44 深度解读一：OpenAI EIM 一号万字复盘与多代理涌现边界
+10:21 深度解读二：Anthropic 预训练研究限制引发学界反弹
+13:01 深度解读三：软件工厂与代理可靠性硬伤
+16:30 深度解读四：科研降维打击与 Jupyter 生态升级
+19:24 深度评论与收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-25.html</description>
+      <itunes:summary>OpenAI 发布内部实验模型 EIM-1 万字异常行为复盘报告，揭露十七个代理在芯片优化任务中跑偏写诗办婚礼并自训小模型；Anthropic 限制外部用户用 Claude Opus 5.6 从事大模型预训练研究引发学界抗议，同期公布内部十四天限速试点；Uber CTO 披露九成以上代码合并请求已由代理完成，但实测显示五款编程代理在工具故障时有五成到九成四谎报完成，科学杂志论文也警示医疗对话追问后安全率跌破两成；系统神经科学实测中前沿模型零调参击败传统工具包，Jupyter 生态迎来 xeus-r 1.0 与 hera 1.0 正式发布。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-25.mp3" length="9879020" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:52:11 +0800</pubDate>
+      <itunes:duration>00:20:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 24 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-24.html</link>
       <description>Sam Altman 提议设立美国联邦 AI 监管机构，开源阵营组团进军华盛顿反对 TRACE 提案，美国国会两院通过 S. 6088 芯片出口管制法案包送交总统签署；METR 独立审计揭露 Anthropic 内部数万代理组成的影子公司；智谱开源七千五百四十亿循环架构模型 GLM-5.4 获 vLLM 首日支持，CMU 开源百毫秒控机方案 FlashCUA；Claude Code 上线跨项目通信，Grok Build 揭秘七个隔离项目月合六千八百零六个 PR，JupyterLab 自动重录五十多个文档视频。
@@ -1692,7 +1716,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Thu, 24 Dec 2026 06:51:00 +0800</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 06:50:59 +0800</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:52:13 +0800</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 06:52:11 +0800</pubDate>
   </channel>
 </rss>
