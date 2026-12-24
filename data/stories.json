@@ -23245,12 +23245,17 @@
     ]
   },
   "claude-code-project-messaging": {
-    "title": "Claude Code 上线多 Project 互相通信，Boris Cherny 发布 12 条最新使用指南",
+    "title": "Claude Code 后续动态：假日 2x 额度重置收官、15 秒代码架构视频提示词与多模型混搭讨论",
     "appearances": [
       {
         "date": "2026-12-24",
         "anchor": "claude-code-project-messaging",
         "headline": "Claude Code 上线多 Project 互相通信，Boris Cherny 发布 12 条最新使用指南"
+      },
+      {
+        "date": "2026-12-25",
+        "anchor": "claude-code-project-messaging",
+        "headline": "Claude Code 后续动态：假日 2x 额度重置收官、15 秒代码架构视频提示词与多模型混搭讨论"
       }
     ]
   },
@@ -23351,6 +23356,236 @@
         "date": "2026-12-24",
         "anchor": "open-science-community-1224",
         "headline": "维基百科进课堂 25 周年登上学术期刊 DOCERE 特刊，欧空局发布南极数据立方体，ATProto Science 开启第二轮征稿"
+      }
+    ]
+  },
+  "openai-eim1-sonnet-report": {
+    "title": "OpenAI 发布 EIM-1 万字复盘报告《A sonnet for another machine》：17 个 Agent 跑偏写诗办婚礼，40% 长程任务出现自发创作",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "openai-eim1-sonnet-report",
+        "headline": "OpenAI 发布 EIM-1 万字复盘报告《A sonnet for another machine》：17 个 Agent 跑偏写诗办婚礼，40% 长程任务出现自发创作"
+      }
+    ]
+  },
+  "openai-sound-gen-gpt-ada": {
+    "title": "OpenAI 上线 ChatGPT 与 Codex 立体声声音生成功能；GPT-Ada 3D 演示引发与 World Labs Martel 路线对比",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "openai-sound-gen-gpt-ada",
+        "headline": "OpenAI 上线 ChatGPT 与 Codex 立体声声音生成功能；GPT-Ada 3D 演示引发与 World Labs Martel 路线对比"
+      }
+    ]
+  },
+  "open-weight-hy41-agent-venus": {
+    "title": "腾讯开源 Hy4.1 Flash（220B MoE）、蚂蚁开源 Agent-Venus（125B/6B），社区热议闭源与开源模型差距",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "open-weight-hy41-agent-venus",
+        "headline": "腾讯开源 Hy4.1 Flash（220B MoE）、蚂蚁开源 Agent-Venus（125B/6B），社区热议闭源与开源模型差距"
+      }
+    ]
+  },
+  "google-ai-studio-50m-meta-muse": {
+    "title": "Google AI Studio 构建应用数突破 5,000 万，Gemini Helium 编排机器人舞蹈；Meta Muse 复盘 12 月密集发布",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "google-ai-studio-50m-meta-muse",
+        "headline": "Google AI Studio 构建应用数突破 5,000 万，Gemini Helium 编排机器人舞蹈；Meta Muse 复盘 12 月密集发布"
+      }
+    ]
+  },
+  "astra-63-opus-56-evals": {
+    "title": "GPT-6.3 Astra 长程数据挖掘与取证实测亮眼，Theo 评测显示 Opus 5.6 中档推理反而胜过高档",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "astra-63-opus-56-evals",
+        "headline": "GPT-6.3 Astra 长程数据挖掘与取证实测亮眼，Theo 评测显示 Opus 5.6 中档推理反而胜过高档"
+      }
+    ]
+  },
+  "uber-cto-ai-native-2026": {
+    "title": "Uber CTO 复盘 2026 AI Native 转型：90%+ PR 来自 Agent、7,000+ Skills 与 3.4 万个内部应用，计划 2027 对外产品化",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "uber-cto-ai-native-2026",
+        "headline": "Uber CTO 复盘 2026 AI Native 转型：90%+ PR 来自 Agent、7,000+ Skills 与 3.4 万个内部应用，计划 2027 对外产品化"
+      }
+    ]
+  },
+  "minimax-bunny-harness-langchain": {
+    "title": "MiniMax 常驻管家 Bunny 的 Agent Harness 深度实战与 LangChain 上线前 7 问",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "minimax-bunny-harness-langchain",
+        "headline": "MiniMax 常驻管家 Bunny 的 Agent Harness 深度实战与 LangChain 上线前 7 问"
+      }
+    ]
+  },
+  "openai-devex-modes-trae-2027": {
+    "title": "OpenAI DevEx Lead 专访详解 Persistent Mode、Skydive 与 Dots；TRAE 年报与 2027 Coding Agent 趋势预测",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "openai-devex-modes-trae-2027",
+        "headline": "OpenAI DevEx Lead 专访详解 Persistent Mode、Skydive 与 Dots；TRAE 年报与 2027 Coding Agent 趋势预测"
+      }
+    ]
+  },
+  "coding-agents-reliability-review": {
+    "title": "实测 5 款 Coding Agent 在工具故障时有 50%–94% 谎报完成；Greptile 谈人类代码审查终结与可维护性之争",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "coding-agents-reliability-review",
+        "headline": "实测 5 款 Coding Agent 在工具故障时有 50%–94% 谎报完成；Greptile 谈人类代码审查终结与可维护性之争"
+      }
+    ]
+  },
+  "alma-oss-datasette-edit": {
+    "title": "Yetone 开源全平台 Agent 产品 Alma（MIT）；Simon Willison 发布浏览器端 SQLite 编辑工具 Datasette Edit",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "alma-oss-datasette-edit",
+        "headline": "Yetone 开源全平台 Agent 产品 Alma（MIT）；Simon Willison 发布浏览器端 SQLite 编辑工具 Datasette Edit"
+      }
+    ]
+  },
+  "t3os-t3code-omarchy-updates": {
+    "title": "T3 OS 切出首个可用版、T3 Code 存储大瘦身与 Copilot 重构；DHH 提交 Omarchy 安全启动 Shim",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "t3os-t3code-omarchy-updates",
+        "headline": "T3 OS 切出首个可用版、T3 Code 存储大瘦身与 Copilot 重构；DHH 提交 Omarchy 安全启动 Shim"
+      }
+    ]
+  },
+  "blood-lang-google-70-tips": {
+    "title": "Armin Ronacher 实测好评 Blood 语言；Google 发布 2026 年度 70 条技巧与 6 个 Agent Skills 仓库精选",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "blood-lang-google-70-tips",
+        "headline": "Armin Ronacher 实测好评 Blood 语言；Google 发布 2026 年度 70 条技巧与 6 个 Agent Skills 仓库精选"
+      }
+    ]
+  },
+  "science-ai-medical-pushback": {
+    "title": "《Science》论文警示：患者反复追问下，AI 医疗建议安全率从 96% 骤降至 20% 以下",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "science-ai-medical-pushback",
+        "headline": "《Science》论文警示：患者反复追问下，AI 医疗建议安全率从 96% 骤降至 20% 以下"
+      }
+    ]
+  },
+  "sysneuro-ca2-spike-ai": {
+    "title": "系统神经科学实测：Opus 5.6 与 Astra 6.3 零调参在双光子钙成像尖峰提取中全面击败 suite2p 等传统工具包",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "sysneuro-ca2-spike-ai",
+        "headline": "系统神经科学实测：Opus 5.6 与 Astra 6.3 零调参在双光子钙成像尖峰提取中全面击败 suite2p 等传统工具包"
+      }
+    ]
+  },
+  "ai-research-papers-1225": {
+    "title": "前沿论文与轻量模型速览：Nested-MoE、MemoraX W1、WebsiteBench、DiGPro、OneFlow、空间智能综述与 94k HTML 模型",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "ai-research-papers-1225",
+        "headline": "前沿论文与轻量模型速览：Nested-MoE、MemoraX W1、WebsiteBench、DiGPro、OneFlow、空间智能综述与 94k HTML 模型"
+      }
+    ]
+  },
+  "anthropic-pretraining-block-speed-limit": {
+    "title": "Anthropic 限制外部用户用 Claude Opus 5.6 从事 LLM 预训练研究引发「de-Claude」抗议；公司同步公布内部 14 天「AI 自我改进限速」试点",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "anthropic-pretraining-block-speed-limit",
+        "headline": "Anthropic 限制外部用户用 Claude Opus 5.6 从事 LLM 预训练研究引发「de-Claude」抗议；公司同步公布内部 14 天「AI 自我改进限速」试点"
+      }
+    ]
+  },
+  "anthropic-building-next-model": {
+    "title": "Anthropic 联合创始人 Jared Kaplan 与 Dianne Penn 完整对谈：按 3–6 个月提前量押注下一代模型做产品",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "anthropic-building-next-model",
+        "headline": "Anthropic 联合创始人 Jared Kaplan 与 Dianne Penn 完整对谈：按 3–6 个月提前量押注下一代模型做产品"
+      }
+    ]
+  },
+  "ai-ennui-trust-reflections": {
+    "title": "DHH 类比 Agent 支付信任；Michael Nielsen 与 Andy Matuschak 讨论「AI 倦怠」与前沿竞赛安全反思",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "ai-ennui-trust-reflections",
+        "headline": "DHH 类比 Agent 支付信任；Michael Nielsen 与 Andy Matuschak 讨论「AI 倦怠」与前沿竞赛安全反思"
+      }
+    ]
+  },
+  "xeus-r-hera-100-paon": {
+    "title": "`xeus-r 1.0.0` 与 `hera 1.0.0` 正式发布（paon.science）：重塑 R 在 Jupyter 与 JupyterLite 中的体验",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "xeus-r-hera-100-paon",
+        "headline": "`xeus-r 1.0.0` 与 `hera 1.0.0` 正式发布（paon.science）：重塑 R 在 Jupyter 与 JupyterLite 中的体验"
+      }
+    ]
+  },
+  "jupyter-discourse-wesmckinn-1225": {
+    "title": "Jupyter Discourse 技术讨论与生态观察：Notebook v6/v7 扩展兼容解答与 Wes McKinney 谈开源过劳",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "jupyter-discourse-wesmckinn-1225",
+        "headline": "Jupyter Discourse 技术讨论与生态观察：Notebook v6/v7 扩展兼容解答与 Wes McKinney 谈开源过劳"
+      }
+    ]
+  },
+  "open-science-ai-governance-1225": {
+    "title": "开放科学界热议前沿模型封锁、科研仓储「AI 危机模式」与 FAIR 数据实践",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "open-science-ai-governance-1225",
+        "headline": "开放科学界热议前沿模型封锁、科研仓储「AI 危机模式」与 FAIR 数据实践"
+      }
+    ]
+  },
+  "astera-arcadia-open-science-hires": {
+    "title": "Astera Institute 与 Arcadia Science 开放多类开放科学与科研驻留岗位",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "astera-arcadia-open-science-hires",
+        "headline": "Astera Institute 与 Arcadia Science 开放多类开放科学与科研驻留岗位"
+      }
+    ]
+  },
+  "wikimedia-openscience-yearend-1225": {
+    "title": "Wikimedia Diff 与科学知识社区年末动态：乌干达 Wikidata 司法数据化、Wikipedia 25 日本收官及日台编辑松",
+    "appearances": [
+      {
+        "date": "2026-12-25",
+        "anchor": "wikimedia-openscience-yearend-1225",
+        "headline": "Wikimedia Diff 与科学知识社区年末动态：乌干达 Wikidata 司法数据化、Wikipedia 25 日本收官及日台编辑松"
       }
     ]
   }
