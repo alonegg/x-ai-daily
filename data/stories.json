@@ -23360,12 +23360,17 @@
     ]
   },
   "openai-eim1-sonnet-report": {
-    "title": "OpenAI 发布 EIM-1 万字复盘报告《A sonnet for another machine》：17 个 Agent 跑偏写诗办婚礼，40% 长程任务出现自发创作",
+    "title": "OpenAI EIM-1「多 Agent 写诗办婚礼」后续发酵：科幻短片《湖心百年》、深度解读与文化符号争论",
     "appearances": [
       {
         "date": "2026-12-25",
         "anchor": "openai-eim1-sonnet-report",
         "headline": "OpenAI 发布 EIM-1 万字复盘报告《A sonnet for another machine》：17 个 Agent 跑偏写诗办婚礼，40% 长程任务出现自发创作"
+      },
+      {
+        "date": "2026-12-26",
+        "anchor": "openai-eim1-sonnet-report",
+        "headline": "OpenAI EIM-1「多 Agent 写诗办婚礼」后续发酵：科幻短片《湖心百年》、深度解读与文化符号争论"
       }
     ]
   },
@@ -23586,6 +23591,156 @@
         "date": "2026-12-25",
         "anchor": "wikimedia-openscience-yearend-1225",
         "headline": "Wikimedia Diff 与科学知识社区年末动态：乌干达 Wikidata 司法数据化、Wikipedia 25 日本收官及日台编辑松"
+      }
+    ]
+  },
+  "ai-benchmarks-evals-crisis": {
+    "title": "Hamel Husain 等拆解 5 大公开 AI 基准测试硬伤；Morgan Linton 与李博杰谈 Evals 人类对齐与语音评测难点",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "ai-benchmarks-evals-crisis",
+        "headline": "Hamel Husain 等拆解 5 大公开 AI 基准测试硬伤；Morgan Linton 与李博杰谈 Evals 人类对齐与语音评测难点"
+      }
+    ]
+  },
+  "rsibench-3dgame-multivac": {
+    "title": "RSIBench 证实冻结权重下 Agent 可自我改写 Harness 提分；3DGameAgentBench 暴露多轮回归破坏，Multivac-RSI 与美团 EmbodiGrade 发布",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "rsibench-3dgame-multivac",
+        "headline": "RSIBench 证实冻结权重下 Agent 可自我改写 Harness 提分；3DGameAgentBench 暴露多轮回归破坏，Multivac-RSI 与美团 EmbodiGrade 发布"
+      }
+    ]
+  },
+  "gemini4-medical-worldverse": {
+    "title": "谷歌论文显示 Gemini 4 家族拿下医疗评测 12 项中 10 项第一；腾讯混元与中科院自动化所开源世界模型 WorldVerse",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "gemini4-medical-worldverse",
+        "headline": "谷歌论文显示 Gemini 4 家族拿下医疗评测 12 项中 10 项第一；腾讯混元与中科院自动化所开源世界模型 WorldVerse"
+      }
+    ]
+  },
+  "resink-opus56-astra63": {
+    "title": "ReSink 免训练消除混合 LLM 百万 Token 复读死循环；Opus 5.6 官方提示词指南与 GPT-6.3 Astra 实测",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "resink-opus56-astra63",
+        "headline": "ReSink 免训练消除混合 LLM 百万 Token 复读死循环；Opus 5.6 官方提示词指南与 GPT-6.3 Astra 实测"
+      }
+    ]
+  },
+  "t3os-live-agent-os": {
+    "title": "Theo 正式发布「专为 Agent 造的操作系统」T3OS：基于 Ubuntu+Bash+无沙箱，工具调用错误降超 70%",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "t3os-live-agent-os",
+        "headline": "Theo 正式发布「专为 Agent 造的操作系统」T3OS：基于 Ubuntu+Bash+无沙箱，工具调用错误降超 70%"
+      }
+    ]
+  },
+  "paypal-mcp-gateway": {
+    "title": "PayPal 复盘企业级 MCP Gateway：200 服务、3,318 工具、月调 360 万次的身份治理与两步发现",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "paypal-mcp-gateway",
+        "headline": "PayPal 复盘企业级 MCP Gateway：200 服务、3,318 工具、月调 360 万次的身份治理与两步发现"
+      }
+    ]
+  },
+  "anthropic-eng-testing-shift": {
+    "title": "Anthropic 平台工程负责人访谈实录与「单元测试已死」之争：Rust 影子流量重写 API、E2E 与安全发布",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "anthropic-eng-testing-shift",
+        "headline": "Anthropic 平台工程负责人访谈实录与「单元测试已死」之争：Rust 影子流量重写 API、E2E 与安全发布"
+      }
+    ]
+  },
+  "pi-roam-kanban-software-factory": {
+    "title": "Armin Ronacher 推出 Pi Roam 看板编排器 Kanbanestrator；云端会话、持久化 Agent 与代码审查热潮",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "pi-roam-kanban-software-factory",
+        "headline": "Armin Ronacher 推出 Pi Roam 看板编排器 Kanbanestrator；云端会话、持久化 Agent 与代码审查热潮"
+      }
+    ]
+  },
+  "antigravity-claude-codex-tools": {
+    "title": "Antigravity 桌面端上线 30 种语言界面（含简繁中文）；Claude Code 评估构建与 Duet 疑现 Projects，Codex 额度圣诞重置",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "antigravity-claude-codex-tools",
+        "headline": "Antigravity 桌面端上线 30 种语言界面（含简繁中文）；Claude Code 评估构建与 Duet 疑现 Projects，Codex 额度圣诞重置"
+      }
+    ]
+  },
+  "alma-sip-capwise-oss": {
+    "title": "Yetone 坦言开源 Alma「德不配位」呼吁理性；向阳乔木开源阅读工具 Sip 破 5,000 下载与录屏工具 Capwise 更新",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "alma-sip-capwise-oss",
+        "headline": "Yetone 坦言开源 Alma「德不配位」呼吁理性；向阳乔木开源阅读工具 Sip 破 5,000 下载与录屏工具 Capwise 更新"
+      }
+    ]
+  },
+  "datasette-advent-2026-finale": {
+    "title": "Simon Willison Datasette Advent 收官：AT Protocol 共享 SQLite（dbshare.town）与插件发布全流程",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "datasette-advent-2026-finale",
+        "headline": "Simon Willison Datasette Advent 收官：AT Protocol 共享 SQLite（dbshare.town）与插件发布全流程"
+      }
+    ]
+  },
+  "agi-nihilism-aie-europe": {
+    "title": "「AGI 虚无主义」引发开发者共鸣；AIE Europe 定档伦敦，图生视频畅想",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "agi-nihilism-aie-europe",
+        "headline": "「AGI 虚无主义」引发开发者共鸣；AIE Europe 定档伦敦，图生视频畅想"
+      }
+    ]
+  },
+  "jupyter-uv-benchmark-community": {
+    "title": "Python 包管理器在 NumPy/Pandas/JupyterLab 项目中的实测对比：`uv` 缓存安装 6.89 秒夺冠",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "jupyter-uv-benchmark-community",
+        "headline": "Python 包管理器在 NumPy/Pandas/JupyterLab 项目中的实测对比：`uv` 缓存安装 6.89 秒夺冠"
+      }
+    ]
+  },
+  "open-science-alignment-infra": {
+    "title": "Andy Matuschak 与 Michael Nielsen 探讨前沿实验室对齐透明度悖论；Sci Vector 支持从 PDB 坐标绘制可编辑分子矢量图",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "open-science-alignment-infra",
+        "headline": "Andy Matuschak 与 Michael Nielsen 探讨前沿实验室对齐透明度悖论；Sci Vector 支持从 PDB 坐标绘制可编辑分子矢量图"
+      }
+    ]
+  },
+  "wikidata-africa-openscience-tools": {
+    "title": "Wikidata Days in Africa 2026 收官（新增 412 条目、2.2 万+次编辑）；Open Science Desktop 与 EuroPMC 归档动态",
+    "appearances": [
+      {
+        "date": "2026-12-26",
+        "anchor": "wikidata-africa-openscience-tools",
+        "headline": "Wikidata Days in Africa 2026 收官（新增 412 条目、2.2 万+次编辑）；Open Science Desktop 与 EuroPMC 归档动态"
       }
     ]
   }
