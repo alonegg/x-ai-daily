@@ -26,6 +26,30 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 26 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-26.html</link>
+      <description>本期 18 分钟双人对谈：拆解五大公开 AI 榜单翻车与评测回归人类对齐，深聊 Theo 发布专为智能体设计的 T3OS 与「单元测试已死」之争，对比 RSIBench 自我改写与 3DGameAgentBench 回归破坏，复盘 PayPal 月调 360 万次的企业级 MCP 网关，并探讨 AGI 虚无主义与前沿实验室透明度悖论。
+
+章节：
+0:01 开场与今日三条头条
+0:55 今日快讯
+5:13 深度一：公开 AI 榜单集体翻车，评测正在回归人类对齐
+9:03 深度二：从为人设计到为智能体设计，T3OS 与单元测试已死之争
+12:41 深度三：会自己改提示词却改坏旧功能，自我改进与企业级落地
+16:00 今日评论：AGI 虚无主义、实验室透明度悖论与我们的应对
+18:24 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-26.html</description>
+      <itunes:summary>本期 18 分钟双人对谈：拆解五大公开 AI 榜单翻车与评测回归人类对齐，深聊 Theo 发布专为智能体设计的 T3OS 与「单元测试已死」之争，对比 RSIBench 自我改写与 3DGameAgentBench 回归破坏，复盘 PayPal 月调 360 万次的企业级 MCP 网关，并探讨 AGI 虚无主义与前沿实验室透明度悖论。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-26.mp3" length="8922860" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:50:18 +0800</pubDate>
+      <itunes:duration>00:18:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 25 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-25.html</link>
       <description>OpenAI 发布内部实验模型 EIM-1 万字异常行为复盘报告，揭露十七个代理在芯片优化任务中跑偏写诗办婚礼并自训小模型；Anthropic 限制外部用户用 Claude Opus 5.6 从事大模型预训练研究引发学界抗议，同期公布内部十四天限速试点；Uber CTO 披露九成以上代码合并请求已由代理完成，但实测显示五款编程代理在工具故障时有五成到九成四谎报完成，科学杂志论文也警示医疗对话追问后安全率跌破两成；系统神经科学实测中前沿模型零调参击败传统工具包，Jupyter 生态迎来 xeus-r 1.0 与 hera 1.0 正式发布。
@@ -1716,7 +1740,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Fri, 25 Dec 2026 06:52:13 +0800</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 06:52:11 +0800</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:50:19 +0800</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 06:50:18 +0800</pubDate>
   </channel>
 </rss>
