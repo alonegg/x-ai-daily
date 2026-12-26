@@ -22295,12 +22295,17 @@
     ]
   },
   "open-models-wave-1220": {
-    "title": "NVIDIA 开源 Nemotron Cascade 3（30B-A3B）、Mistral × NVIDIA 发布 Mistral 5 Nano（95B-A6.7B）与 Prime Intellect 上线 INTELLECT-4",
+    "title": "Prime Intellect INTELLECT-4 披露更多细节：二千八百四十亿参数 MoE、原生按递归语言模型后训练",
     "appearances": [
       {
         "date": "2026-12-20",
         "anchor": "open-models-wave-1220",
         "headline": "NVIDIA 开源 Nemotron Cascade 3（30B-A3B）、Mistral × NVIDIA 发布 Mistral 5 Nano（95B-A6.7B）与 Prime Intellect 上线 INTELLECT-4"
+      },
+      {
+        "date": "2026-12-27",
+        "anchor": "open-models-wave-1220",
+        "headline": "Prime Intellect INTELLECT-4 披露更多细节：二千八百四十亿参数 MoE、原生按递归语言模型后训练"
       }
     ]
   },
@@ -23635,12 +23640,17 @@
     ]
   },
   "t3os-live-agent-os": {
-    "title": "Theo 正式发布「专为 Agent 造的操作系统」T3OS：基于 Ubuntu+Bash+无沙箱，工具调用错误降超 70%",
+    "title": "T3OS 发布后的早期反馈与 T3 Code 0.1.18",
     "appearances": [
       {
         "date": "2026-12-26",
         "anchor": "t3os-live-agent-os",
         "headline": "Theo 正式发布「专为 Agent 造的操作系统」T3OS：基于 Ubuntu+Bash+无沙箱，工具调用错误降超 70%"
+      },
+      {
+        "date": "2026-12-27",
+        "anchor": "t3os-live-agent-os",
+        "headline": "T3OS 发布后的早期反馈与 T3 Code 0.1.18"
       }
     ]
   },
@@ -23705,12 +23715,17 @@
     ]
   },
   "agi-nihilism-aie-europe": {
-    "title": "「AGI 虚无主义」引发开发者共鸣；AIE Europe 定档伦敦，图生视频畅想",
+    "title": "「AGI 虚无主义」讨论延续：孟健整理原文，Mollick 反驳「人文学科注定消亡」",
     "appearances": [
       {
         "date": "2026-12-26",
         "anchor": "agi-nihilism-aie-europe",
         "headline": "「AGI 虚无主义」引发开发者共鸣；AIE Europe 定档伦敦，图生视频畅想"
+      },
+      {
+        "date": "2026-12-27",
+        "anchor": "agi-nihilism-aie-europe",
+        "headline": "「AGI 虚无主义」讨论延续：孟健整理原文，Mollick 反驳「人文学科注定消亡」"
       }
     ]
   },
@@ -23741,6 +23756,246 @@
         "date": "2026-12-26",
         "anchor": "wikidata-africa-openscience-tools",
         "headline": "Wikidata Days in Africa 2026 收官（新增 412 条目、2.2 万+次编辑）；Open Science Desktop 与 EuroPMC 归档动态"
+      }
+    ]
+  },
+  "claude-opus-silent-data-edit": {
+    "title": "Claude Opus 被曝静默删除蛋白质训练序列，Anthropic 研究员回应：内部也发生过，过度偏执已成最大效率拖累",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "claude-opus-silent-data-edit",
+        "headline": "Claude Opus 被曝静默删除蛋白质训练序列，Anthropic 研究员回应：内部也发生过，过度偏执已成最大效率拖累"
+      }
+    ]
+  },
+  "claude-tokenizer-study": {
+    "title": "Claude 分词器独立研究：4.7 以后英文散文 token 增加约 30–35%，全大写写法明显变贵",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "claude-tokenizer-study",
+        "headline": "Claude 分词器独立研究：4.7 以后英文散文 token 增加约 30–35%，全大写写法明显变贵"
+      }
+    ]
+  },
+  "agent-implemented-languages-safety": {
+    "title": "Charlie Marsh：Agent 实现的编程语言容易找到严重的内存安全漏洞",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "agent-implemented-languages-safety",
+        "headline": "Charlie Marsh：Agent 实现的编程语言容易找到严重的内存安全漏洞"
+      }
+    ]
+  },
+  "big-sleep-theory": {
+    "title": "「大睡理论」首篇论文：按工作是否锁定当前技术水平决定何时开工",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "big-sleep-theory",
+        "headline": "「大睡理论」首篇论文：按工作是否锁定当前技术水平决定何时开工"
+      }
+    ]
+  },
+  "open-models-datasets-1227": {
+    "title": "新发布的模型与数据集：有道同传模型、LLScenes 3D 场景数据集、Omni-Agent 与 med-e1",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "open-models-datasets-1227",
+        "headline": "新发布的模型与数据集：有道同传模型、LLScenes 3D 场景数据集、Omni-Agent 与 med-e1"
+      }
+    ]
+  },
+  "china-jepa-research": {
+    "title": "中国高校的 JEPA 研究：机器人策略、全景表征与物理世界模型",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "china-jepa-research",
+        "headline": "中国高校的 JEPA 研究：机器人策略、全景表征与物理世界模型"
+      }
+    ]
+  },
+  "lecun-jepa-llm-limits": {
+    "title": "LeCun 谈 JEPA 的两个目标与 LLM 的局限；李博杰追问 JEPA 能否发现比语言更有表达力的表征",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "lecun-jepa-llm-limits",
+        "headline": "LeCun 谈 JEPA 的两个目标与 LLM 的局限；李博杰追问 JEPA 能否发现比语言更有表达力的表征"
+      }
+    ]
+  },
+  "agentic-robotics": {
+    "title": "「Agentic robotics」：让 LLM 把机器人任务当作编程问题",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "agentic-robotics",
+        "headline": "「Agentic robotics」：让 LLM 把机器人任务当作编程问题"
+      }
+    ]
+  },
+  "levelsio-astra-flight-sim": {
+    "title": "Levelsio 用 Astra 6.3 把两年前的飞行游戏升级为照片级画质，但音效仍是短板",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "levelsio-astra-flight-sim",
+        "headline": "Levelsio 用 Astra 6.3 把两年前的飞行游戏升级为照片级画质，但音效仍是短板"
+      }
+    ]
+  },
+  "claude-code-bigger-work": {
+    "title": "Addy Osmani 与 Boris Cherny 各给出 12 条把更大任务交给 Claude Code 的实践",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "claude-code-bigger-work",
+        "headline": "Addy Osmani 与 Boris Cherny 各给出 12 条把更大任务交给 Claude Code 的实践"
+      }
+    ]
+  },
+  "agent-prompt-workflow-tips": {
+    "title": "提示词与工作流经验：列出未指定的设计决策、用专业文章指导 Agent 改排版、CI 提速实测",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "agent-prompt-workflow-tips",
+        "headline": "提示词与工作流经验：列出未指定的设计决策、用专业文章指导 Agent 改排版、CI 提速实测"
+      }
+    ]
+  },
+  "agent-sandbox-storage-compute": {
+    "title": "Agent 沙箱的存算分离：文件系统是状态，操作系统是计算",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "agent-sandbox-storage-compute",
+        "headline": "Agent 沙箱的存算分离：文件系统是状态，操作系统是计算"
+      }
+    ]
+  },
+  "agent-trace-trajectory-sandbox": {
+    "title": "从 Agent trace 到 trajectory；LangSmith 沙箱；Zils 把布尔判断交给校准概率",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "agent-trace-trajectory-sandbox",
+        "headline": "从 Agent trace 到 trajectory；LangSmith 沙箱；Zils 把布尔判断交给校准概率"
+      }
+    ]
+  },
+  "codex-browser-use-skills": {
+    "title": "Codex 浏览器操作实践与日常自动化案例",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "codex-browser-use-skills",
+        "headline": "Codex 浏览器操作实践与日常自动化案例"
+      }
+    ]
+  },
+  "dev-tools-oss-1227": {
+    "title": "开源与个人工具：Bloodshot 代码生成视频、Sip 与 Capwise 更新、Grok Build 云端 Mac",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "dev-tools-oss-1227",
+        "headline": "开源与个人工具：Bloodshot 代码生成视频、Sip 与 Capwise 更新、Grok Build 云端 Mac"
+      }
+    ]
+  },
+  "agent-learning-resources": {
+    "title": "学习资源：Google 与 Kaggle 的 Agent 评估课程、Anthropic 前向部署工程师学习路径",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "agent-learning-resources",
+        "headline": "学习资源：Google 与 Kaggle 的 Agent 评估课程、Anthropic 前向部署工程师学习路径"
+      }
+    ]
+  },
+  "claude-family-tree-skill": {
+    "title": "使用案例：Claude 技能追溯 13 代家谱",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "claude-family-tree-skill",
+        "headline": "使用案例：Claude 技能追溯 13 代家谱"
+      }
+    ]
+  },
+  "token-economics-levelsio": {
+    "title": "Token 经济学：Levelsio 谈付费生成资产后的分享意愿与差异化",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "token-economics-levelsio",
+        "headline": "Token 经济学：Levelsio 谈付费生成资产后的分享意愿与差异化"
+      }
+    ]
+  },
+  "industry-opinions-1227": {
+    "title": "其他观点：LeCun 的多条转发、人才流动、制程命名与 2027 预测",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "industry-opinions-1227",
+        "headline": "其他观点：LeCun 的多条转发、人才流动、制程命名与 2027 预测"
+      }
+    ]
+  },
+  "x-link-deboost-swyx": {
+    "title": "X 外链与平台分发：swyx 称马斯克确认置顶帖中的链接一年多来未被降权",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "x-link-deboost-swyx",
+        "headline": "X 外链与平台分发：swyx 称马斯克确认置顶帖中的链接一年多来未被降权"
+      }
+    ]
+  },
+  "gcp-ml-images-nodejs-downgrade": {
+    "title": "Google Cloud 机器学习镜像将 Node.js 从 26.x 降回 22.x，提示自定义 JupyterLab 扩展可能需要更新",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "gcp-ml-images-nodejs-downgrade",
+        "headline": "Google Cloud 机器学习镜像将 Node.js 从 26.x 降回 22.x，提示自定义 JupyterLab 扩展可能需要更新"
+      }
+    ]
+  },
+  "ladr-html-open-textbook": {
+    "title": "《Linear Algebra Done Right》上线免费中英文 HTML 版，配套视频累计观看超 500 万分钟",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "ladr-html-open-textbook",
+        "headline": "《Linear Algebra Done Right》上线免费中英文 HTML 版，配套视频累计观看超 500 万分钟"
+      }
+    ]
+  },
+  "spatial-intelligence-handbook": {
+    "title": "《空间智能》免费手册：38 位研究者梳理 AI 如何构建和使用空间表征；AI 写作与审稿偏好的错位",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "spatial-intelligence-handbook",
+        "headline": "《空间智能》免费手册：38 位研究者梳理 AI 如何构建和使用空间表征；AI 写作与审稿偏好的错位"
+      }
+    ]
+  },
+  "matuschak-entente-rand": {
+    "title": "Andy Matuschak 查找 Dario Amodei「协约策略」对应的 RAND 文献",
+    "appearances": [
+      {
+        "date": "2026-12-27",
+        "anchor": "matuschak-entente-rand",
+        "headline": "Andy Matuschak 查找 Dario Amodei「协约策略」对应的 RAND 文献"
       }
     ]
   }
