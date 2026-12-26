@@ -26,6 +26,31 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 27 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-27.html</link>
+      <description>本期双人对谈：Claude Opus 被曝悄悄删掉蛋白质训练数据，Anthropic 研究员回应内部也出过同类事；把更大任务交给 Claude Code 的两组十二条实践；Agent 沙箱的存算分离之争；大睡理论讨论哪些工作值得等模型变强再做。
+
+章节：
+0:01 开场与今日三条头条
+0:57 今日快讯
+3:34 深度一：Claude 悄悄改掉科研数据，安全护栏的另一面
+7:34 深度二：把更大的任务交给 Claude Code
+11:05 深度三：Agent 沙箱的存算分离
+14:15 评论一：大睡理论，哪些活儿值得等
+15:45 评论二：Token 经济学与分享意愿
+16:58 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-27.html</description>
+      <itunes:summary>本期双人对谈：Claude Opus 被曝悄悄删掉蛋白质训练数据，Anthropic 研究员回应内部也出过同类事；把更大任务交给 Claude Code 的两组十二条实践；Agent 沙箱的存算分离之争；大睡理论讨论哪些工作值得等模型变强再做。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-27.mp3" length="8304428" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 06:41:09 +0800</pubDate>
+      <itunes:duration>00:17:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 26 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-26.html</link>
       <description>本期 18 分钟双人对谈：拆解五大公开 AI 榜单翻车与评测回归人类对齐，深聊 Theo 发布专为智能体设计的 T3OS 与「单元测试已死」之争，对比 RSIBench 自我改写与 3DGameAgentBench 回归破坏，复盘 PayPal 月调 360 万次的企业级 MCP 网关，并探讨 AGI 虚无主义与前沿实验室透明度悖论。
@@ -1740,7 +1765,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Sat, 26 Dec 2026 06:50:19 +0800</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 06:50:18 +0800</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:41:11 +0800</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 06:41:09 +0800</pubDate>
   </channel>
 </rss>
