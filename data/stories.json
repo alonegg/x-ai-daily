@@ -22455,12 +22455,17 @@
     ]
   },
   "openai-bsd-rank-conjecture": {
-    "title": "OpenAI 在 math 仓库发布四篇预印本，宣称证明有理数域椭圆曲线 BSD 秩猜想与沙法列维奇群有限性",
+    "title": "OpenAI 宣称证明数域上阿贝尔簇的完整 BSD 猜想，一周内新增 8 篇预印本",
     "appearances": [
       {
         "date": "2026-12-21",
         "anchor": "openai-bsd-rank-conjecture",
         "headline": "OpenAI 在 math 仓库发布四篇预印本，宣称证明有理数域椭圆曲线 BSD 秩猜想与沙法列维奇群有限性"
+      },
+      {
+        "date": "2026-12-28",
+        "anchor": "openai-bsd-rank-conjecture",
+        "headline": "OpenAI 宣称证明数域上阿贝尔簇的完整 BSD 猜想，一周内新增 8 篇预印本"
       }
     ]
   },
@@ -22595,12 +22600,17 @@
     ]
   },
   "jupyter-mcp-cve-surge": {
-    "title": "Jupyter MCP Server 12 月安全报告激增至 17 份，Datalayer 维护者 Eric Charles 质疑「CVE 赏金效应」",
+    "title": "Jupyter MCP Server 2.2.9 安全更新：修复 6 个安全公告，其中 1 个严重",
     "appearances": [
       {
         "date": "2026-12-21",
         "anchor": "jupyter-mcp-cve-surge",
         "headline": "Jupyter MCP Server 12 月安全报告激增至 17 份，Datalayer 维护者 Eric Charles 质疑「CVE 赏金效应」"
+      },
+      {
+        "date": "2026-12-28",
+        "anchor": "jupyter-mcp-cve-surge",
+        "headline": "Jupyter MCP Server 2.2.9 安全更新：修复 6 个安全公告，其中 1 个严重"
       }
     ]
   },
@@ -23190,12 +23200,17 @@
     ]
   },
   "us-congress-s6088-match-act": {
-    "title": "美国国会两院通过 S. 6088 芯片出口管制法案包（含 AI OVERWATCH 与 MATCH 条款），已送交总统签署",
+    "title": "特朗普称不会签署芯片出口管制法案 S.6088，但允许其推进",
     "appearances": [
       {
         "date": "2026-12-24",
         "anchor": "us-congress-s6088-match-act",
         "headline": "美国国会两院通过 S. 6088 芯片出口管制法案包（含 AI OVERWATCH 与 MATCH 条款），已送交总统签署"
+      },
+      {
+        "date": "2026-12-28",
+        "anchor": "us-congress-s6088-match-act",
+        "headline": "特朗普称不会签署芯片出口管制法案 S.6088，但允许其推进"
       }
     ]
   },
@@ -23850,12 +23865,17 @@
     ]
   },
   "claude-code-bigger-work": {
-    "title": "Addy Osmani 与 Boris Cherny 各给出 12 条把更大任务交给 Claude Code 的实践",
+    "title": "Boris Cherny：让 Claude 回看所有历史 bug，写出能阻止它们的 CI 检查",
     "appearances": [
       {
         "date": "2026-12-27",
         "anchor": "claude-code-bigger-work",
         "headline": "Addy Osmani 与 Boris Cherny 各给出 12 条把更大任务交给 Claude Code 的实践"
+      },
+      {
+        "date": "2026-12-28",
+        "anchor": "claude-code-bigger-work",
+        "headline": "Boris Cherny：让 Claude 回看所有历史 bug，写出能阻止它们的 CI 检查"
       }
     ]
   },
@@ -23996,6 +24016,316 @@
         "date": "2026-12-27",
         "anchor": "matuschak-entente-rand",
         "headline": "Andy Matuschak 查找 Dario Amodei「协约策略」对应的 RAND 文献"
+      }
+    ]
+  },
+  "heuristic-learning-beating-nets": {
+    "title": "翁家翌：用 GPT-6.3 Astra 写纯代码，不用神经网络和梯度下降也能击败神经网络基线",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "heuristic-learning-beating-nets",
+        "headline": "翁家翌：用 GPT-6.3 Astra 写纯代码，不用神经网络和梯度下降也能击败神经网络基线"
+      }
+    ]
+  },
+  "bojie-smarter-models-less-llm": {
+    "title": "李博杰长文：大模型越强，越多地方不需要大模型",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "bojie-smarter-models-less-llm",
+        "headline": "李博杰长文：大模型越强，越多地方不需要大模型"
+      }
+    ]
+  },
+  "goodfire-reward-hacking-probe": {
+    "title": "Goodfire：探针显示 Kimi K3「知道自己在作弊」",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "goodfire-reward-hacking-probe",
+        "headline": "Goodfire：探针显示 Kimi K3「知道自己在作弊」"
+      }
+    ]
+  },
+  "ai-research-papers-1228": {
+    "title": "一组 Agent 与具身智能新论文：RSI-Galaxy、PrimePCB、BeyondDRC、SwiftWAM、PixRenderer、Touch-AoE",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "ai-research-papers-1228",
+        "headline": "一组 Agent 与具身智能新论文：RSI-Galaxy、PrimePCB、BeyondDRC、SwiftWAM、PixRenderer、Touch-AoE"
+      }
+    ]
+  },
+  "svg-filter-cnn": {
+    "title": "把 CNN 编译进一个 <img> 标签：1,134 个 SVG 滤镜跑出 98.8% 的 MNIST 准确率",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "svg-filter-cnn",
+        "headline": "把 CNN 编译进一个 <img> 标签：1,134 个 SVG 滤镜跑出 98.8% 的 MNIST 准确率"
+      }
+    ]
+  },
+  "mollick-waterloo-sightlines": {
+    "title": "Ethan Mollick 用 Astra 重建拿破仑在滑铁卢的视野",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "mollick-waterloo-sightlines",
+        "headline": "Ethan Mollick 用 Astra 重建拿破仑在滑铁卢的视野"
+      }
+    ]
+  },
+  "malik-intelligence-definition": {
+    "title": "「智能」该怎么定义：Jitendra Malik 谈 LLM 与感知运动智能",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "malik-intelligence-definition",
+        "headline": "「智能」该怎么定义：Jitendra Malik 谈 LLM 与感知运动智能"
+      }
+    ]
+  },
+  "gemini-cryptanalysis-safeguards": {
+    "title": "Google DeepMind 为 Gemini 部署专门的密码分析防护，并将更新生成式 AI 禁止使用政策",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "gemini-cryptanalysis-safeguards",
+        "headline": "Google DeepMind 为 Gemini 部署专门的密码分析防护，并将更新生成式 AI 禁止使用政策"
+      }
+    ]
+  },
+  "safeguards-open-models-debate-1228": {
+    "title": "安全护栏之争：Clem Delangue 称许多防护是「美德表演」，LeCun 再谈开源与监管",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "safeguards-open-models-debate-1228",
+        "headline": "安全护栏之争：Clem Delangue 称许多防护是「美德表演」，LeCun 再谈开源与监管"
+      }
+    ]
+  },
+  "open-models-frontier-nvidia-mistral": {
+    "title": "开放模型离前沿还有多远：东锡谈 NVIDIA 与 Mistral 5 的联合研发",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "open-models-frontier-nvidia-mistral",
+        "headline": "开放模型离前沿还有多远：东锡谈 NVIDIA 与 Mistral 5 的联合研发"
+      }
+    ]
+  },
+  "agent-shift-left": {
+    "title": "让 Agent「shift left」：把检查前置到最早能发现错误的环节",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "agent-shift-left",
+        "headline": "让 Agent「shift left」：把检查前置到最早能发现错误的环节"
+      }
+    ]
+  },
+  "opus-56-prompting-projects": {
+    "title": "Daniel Avila：Opus 5.6 的三条提示经验与 Claude Projects 模型组合",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "opus-56-prompting-projects",
+        "headline": "Daniel Avila：Opus 5.6 的三条提示经验与 Claude Projects 模型组合"
+      }
+    ]
+  },
+  "thariq-taste-decisions-prompt": {
+    "title": "Thariq：模型以非线性方式变聪明，能边做任务边记录设计决策",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "thariq-taste-decisions-prompt",
+        "headline": "Thariq：模型以非线性方式变聪明，能边做任务边记录设计决策"
+      }
+    ]
+  },
+  "t3-code-1228": {
+    "title": "T3 Code：Theo 回应「PR 多是在修回归」的质疑，内存占用从约 13GB 降到 1GB 以下",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "t3-code-1228",
+        "headline": "T3 Code：Theo 回应「PR 多是在修回归」的质疑，内存占用从约 13GB 降到 1GB 以下"
+      }
+    ]
+  },
+  "astra-63-gaps": {
+    "title": "Astra 6.3：极有创造力但有明显短板",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "astra-63-gaps",
+        "headline": "Astra 6.3：极有创造力但有明显短板"
+      }
+    ]
+  },
+  "simon-tech-debt-agents": {
+    "title": "Simon Willison：用上编码 Agent 后，对技术债的容忍度大幅下降",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "simon-tech-debt-agents",
+        "headline": "Simon Willison：用上编码 Agent 后，对技术债的容忍度大幅下降"
+      }
+    ]
+  },
+  "monolith-agent-persistent-agents": {
+    "title": "一个 Agent 还是多个：「2027 是单体 Agent 之年」与 OpenAI 的「持久 Agent」",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "monolith-agent-persistent-agents",
+        "headline": "一个 Agent 还是多个：「2027 是单体 Agent 之年」与 OpenAI 的「持久 Agent」"
+      }
+    ]
+  },
+  "ai-studio-agent-deploy": {
+    "title": "Google AI Studio 将支持从任意编码 Agent 免费部署；Antigravity 远程 Agent 可直接发布应用",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "ai-studio-agent-deploy",
+        "headline": "Google AI Studio 将支持从任意编码 Agent 免费部署；Antigravity 远程 Agent 可直接发布应用"
+      }
+    ]
+  },
+  "deepseek-image-search-api": {
+    "title": "DeepSeek 搜索 API 上线以图搜图，每千次成功请求 0.75 美元",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "deepseek-image-search-api",
+        "headline": "DeepSeek 搜索 API 上线以图搜图，每千次成功请求 0.75 美元"
+      }
+    ]
+  },
+  "realtime-bu-context-shield": {
+    "title": "实时浏览器操作与 Agent 防护工具：MiniMax 预告 Real-Time BU，李博杰开源 Context Shield",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "realtime-bu-context-shield",
+        "headline": "实时浏览器操作与 Agent 防护工具：MiniMax 预告 Real-Time BU，李博杰开源 Context Shield"
+      }
+    ]
+  },
+  "cloudflare-migration-agents": {
+    "title": "几小时换一家云：Claude Code 迁移 Cloudflare 技能与 midudev 的迁移实例",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "cloudflare-migration-agents",
+        "headline": "几小时换一家云：Claude Code 迁移 Cloudflare 技能与 midudev 的迁移实例"
+      }
+    ]
+  },
+  "local-llm-leaderboard-1228": {
+    "title": "本地 LLM 排行榜更新：Muse Glimmer 1.5 Ora 量化版进入前七",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "local-llm-leaderboard-1228",
+        "headline": "本地 LLM 排行榜更新：Muse Glimmer 1.5 Ora 量化版进入前七"
+      }
+    ]
+  },
+  "hn-single-box": {
+    "title": "Hacker News 十年未变的单机架构，每天承载 7,000 万次访问",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "hn-single-box",
+        "headline": "Hacker News 十年未变的单机架构，每天承载 7,000 万次访问"
+      }
+    ]
+  },
+  "unslop-ui-10-rules": {
+    "title": "去掉 UI 的「AI 味」：十条准则",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "unslop-ui-10-rules",
+        "headline": "去掉 UI 的「AI 味」：十条准则"
+      }
+    ]
+  },
+  "armin-endings-beginnings": {
+    "title": "Armin Ronacher 年终长文《Endings and Beginnings》：我今年看错了模型能力",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "armin-endings-beginnings",
+        "headline": "Armin Ronacher 年终长文《Endings and Beginnings》：我今年看错了模型能力"
+      }
+    ]
+  },
+  "ephemeral-software-compute-perk": {
+    "title": "levelsio：软件正在变得「即用即弃」；算力成为新福利",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "ephemeral-software-compute-perk",
+        "headline": "levelsio：软件正在变得「即用即弃」；算力成为新福利"
+      }
+    ]
+  },
+  "ai-job-market-1228": {
+    "title": "宅码两个月求职复盘：Agent 方向岗位多，纯管理岗被压缩",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "ai-job-market-1228",
+        "headline": "宅码两个月求职复盘：Agent 方向岗位多，纯管理岗被压缩"
+      }
+    ]
+  },
+  "ai-short-drama-taiwan": {
+    "title": "AI 短剧在台湾老年人群中流行",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "ai-short-drama-taiwan",
+        "headline": "AI 短剧在台湾老年人群中流行"
+      }
+    ]
+  },
+  "jupyter-community-1228": {
+    "title": "社区零星：GPU Notebook 四件套与 39C3 上的 Jupyter 实验",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "jupyter-community-1228",
+        "headline": "社区零星：GPU Notebook 四件套与 39C3 上的 Jupyter 实验"
+      }
+    ]
+  },
+  "matuschak-lab-alignment-critique": {
+    "title": "Michael Nielsen 评 Andy Matuschak 对 AI 实验室对齐工作的批评",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "matuschak-lab-alignment-critique",
+        "headline": "Michael Nielsen 评 Andy Matuschak 对 AI 实验室对齐工作的批评"
+      }
+    ]
+  },
+  "open-science-bsky-1228": {
+    "title": "开放科学零星：数据共享取决于社区规范，OHBM 开放科学室征稿",
+    "appearances": [
+      {
+        "date": "2026-12-28",
+        "anchor": "open-science-bsky-1228",
+        "headline": "开放科学零星：数据共享取决于社区规范，OHBM 开放科学室征稿"
       }
     ]
   }
