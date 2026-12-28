@@ -17390,7 +17390,7 @@
     ]
   },
   "minimax-m4": {
-    "title": "把 KV 缓存放到 SSD 上为什么可行：李博杰拆解 MiniMax M4",
+    "title": "MiniMax M4 上 InferenceX：2.74 万亿参数 MoE，GB300 单会话约 900 tok/s",
     "appearances": [
       {
         "date": "2026-12-04",
@@ -17411,6 +17411,11 @@
         "date": "2026-12-13",
         "anchor": "minimax-m4",
         "headline": "把 KV 缓存放到 SSD 上为什么可行：李博杰拆解 MiniMax M4"
+      },
+      {
+        "date": "2026-12-29",
+        "anchor": "minimax-m4",
+        "headline": "MiniMax M4 上 InferenceX：2.74 万亿参数 MoE，GB300 单会话约 900 tok/s"
       }
     ]
   },
@@ -21215,12 +21220,17 @@
     ]
   },
   "jupyterlab-47": {
-    "title": "JupyterLab 4.7、Notebook 7.7、JupyterLite 0.9 同日发布；Plottery 让 Matplotlib 图在 notebook 里可拖可改",
+    "title": "Eric Charles：JupyterLab 4.7 小版本破坏 API，React 仍停在 18",
     "appearances": [
       {
         "date": "2026-12-16",
         "anchor": "jupyterlab-47",
         "headline": "JupyterLab 4.7、Notebook 7.7、JupyterLite 0.9 同日发布；Plottery 让 Matplotlib 图在 notebook 里可拖可改"
+      },
+      {
+        "date": "2026-12-29",
+        "anchor": "jupyterlab-47",
+        "headline": "Eric Charles：JupyterLab 4.7 小版本破坏 API，React 仍停在 18"
       }
     ]
   },
@@ -21420,7 +21430,7 @@
     ]
   },
   "langchain-raven-1": {
-    "title": "LangChain 发布长轨迹评估模型 Raven-1 并上线 Vercel AI Gateway",
+    "title": "raven-1 后续：一周 2500 次调用实测，抓到 SQL Agent 注释掉校验和",
     "appearances": [
       {
         "date": "2026-12-17",
@@ -21436,6 +21446,11 @@
         "date": "2026-12-19",
         "anchor": "langchain-raven-1",
         "headline": "LangChain 发布长轨迹评估模型 Raven-1 并上线 Vercel AI Gateway"
+      },
+      {
+        "date": "2026-12-29",
+        "anchor": "langchain-raven-1",
+        "headline": "raven-1 后续：一周 2500 次调用实测，抓到 SQL Agent 注释掉校验和"
       }
     ]
   },
@@ -22735,12 +22750,17 @@
     ]
   },
   "earendil-pi-roam": {
-    "title": "Earendil 获 2,500 万美元种子轮，开源 Agent 操作系统 Pi Roam 公测",
+    "title": "Pi Roam：插件超 1300 个，语音与电脑操作插件、1 月 9 日黑客松",
     "appearances": [
       {
         "date": "2026-12-22",
         "anchor": "earendil-pi-roam",
         "headline": "Earendil 获 2,500 万美元种子轮，开源 Agent 操作系统 Pi Roam 公测"
+      },
+      {
+        "date": "2026-12-29",
+        "anchor": "earendil-pi-roam",
+        "headline": "Pi Roam：插件超 1300 个，语音与电脑操作插件、1 月 9 日黑客松"
       }
     ]
   },
@@ -23110,12 +23130,17 @@
     ]
   },
   "deepnote-data-apps-benchmark": {
-    "title": "Deepnote Data Apps 基准测试：五大 AI 代理构建 250 个数据应用仅 17 个无错",
+    "title": "Deepnote 数据应用基准后续：金额放大 100 倍的单位错误",
     "appearances": [
       {
         "date": "2026-12-23",
         "anchor": "deepnote-data-apps-benchmark",
         "headline": "Deepnote Data Apps 基准测试：五大 AI 代理构建 250 个数据应用仅 17 个无错"
+      },
+      {
+        "date": "2026-12-29",
+        "anchor": "deepnote-data-apps-benchmark",
+        "headline": "Deepnote 数据应用基准后续：金额放大 100 倍的单位错误"
       }
     ]
   },
@@ -23200,7 +23225,7 @@
     ]
   },
   "us-congress-s6088-match-act": {
-    "title": "特朗普称不会签署芯片出口管制法案 S.6088，但允许其推进",
+    "title": "S.6088 出口管制法案：官方记录仍为「送交总统」，宝玉详解条款与生效时间",
     "appearances": [
       {
         "date": "2026-12-24",
@@ -23211,6 +23236,11 @@
         "date": "2026-12-28",
         "anchor": "us-congress-s6088-match-act",
         "headline": "特朗普称不会签署芯片出口管制法案 S.6088，但允许其推进"
+      },
+      {
+        "date": "2026-12-29",
+        "anchor": "us-congress-s6088-match-act",
+        "headline": "S.6088 出口管制法案：官方记录仍为「送交总统」，宝玉详解条款与生效时间"
       }
     ]
   },
@@ -24040,12 +24070,17 @@
     ]
   },
   "goodfire-reward-hacking-probe": {
-    "title": "Goodfire：探针显示 Kimi K3「知道自己在作弊」",
+    "title": "Goodfire 后续：想用可读的 Python 程序完整替换一个 10 亿参数模型",
     "appearances": [
       {
         "date": "2026-12-28",
         "anchor": "goodfire-reward-hacking-probe",
         "headline": "Goodfire：探针显示 Kimi K3「知道自己在作弊」"
+      },
+      {
+        "date": "2026-12-29",
+        "anchor": "goodfire-reward-hacking-probe",
+        "headline": "Goodfire 后续：想用可读的 Python 程序完整替换一个 10 亿参数模型"
       }
     ]
   },
@@ -24090,12 +24125,17 @@
     ]
   },
   "gemini-cryptanalysis-safeguards": {
-    "title": "Google DeepMind 为 Gemini 部署专门的密码分析防护，并将更新生成式 AI 禁止使用政策",
+    "title": "Gemini 密码学护栏后续：中文社区担心误伤数学研究",
     "appearances": [
       {
         "date": "2026-12-28",
         "anchor": "gemini-cryptanalysis-safeguards",
         "headline": "Google DeepMind 为 Gemini 部署专门的密码分析防护，并将更新生成式 AI 禁止使用政策"
+      },
+      {
+        "date": "2026-12-29",
+        "anchor": "gemini-cryptanalysis-safeguards",
+        "headline": "Gemini 密码学护栏后续：中文社区担心误伤数学研究"
       }
     ]
   },
@@ -24326,6 +24366,366 @@
         "date": "2026-12-28",
         "anchor": "open-science-bsky-1228",
         "headline": "开放科学零星：数据共享取决于社区规范，OHBM 开放科学室征稿"
+      }
+    ]
+  },
+  "china-ai-law-draft": {
+    "title": "中国《人工智能法（草案）》提请全国人大常委会初次审议",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "china-ai-law-draft",
+        "headline": "中国《人工智能法（草案）》提请全国人大常委会初次审议"
+      }
+    ]
+  },
+  "deepseek-huawei-chips": {
+    "title": "据日经亚洲报道，DeepSeek 等中国实验室联手加快在华为芯片上的开发",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "deepseek-huawei-chips",
+        "headline": "据日经亚洲报道，DeepSeek 等中国实验室联手加快在华为芯片上的开发"
+      }
+    ]
+  },
+  "ai-policy-open-source-1229": {
+    "title": "AI 立法追踪器与「AI 权利法案」提议：开源阵营的政策动作",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "ai-policy-open-source-1229",
+        "headline": "AI 立法追踪器与「AI 权利法案」提议：开源阵营的政策动作"
+      }
+    ]
+  },
+  "claude-desktop-umber-finch": {
+    "title": "Claude Desktop 被拆出 Umber Finch 设备检查模块，Anthropic 一方称是反账号农场测试、已关闭",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "claude-desktop-umber-finch",
+        "headline": "Claude Desktop 被拆出 Umber Finch 设备检查模块，Anthropic 一方称是反账号农场测试、已关闭"
+      }
+    ]
+  },
+  "anthropic-foldseek-patent-claim": {
+    "title": "网传 Anthropic 用 Foldseek 发现新酶并申请专利，却限制工具作者使用 Claude",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "anthropic-foldseek-patent-claim",
+        "headline": "网传 Anthropic 用 Foldseek 发现新酶并申请专利，却限制工具作者使用 Claude"
+      }
+    ]
+  },
+  "opus-56-kernel-slowdown": {
+    "title": "Opus 5.6 系统卡：提示「代码会成为训练数据、无人审查」，生成的 GPU 核函数变慢 15% 至三分之一",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "opus-56-kernel-slowdown",
+        "headline": "Opus 5.6 系统卡：提示「代码会成为训练数据、无人审查」，生成的 GPU 核函数变慢 15% 至三分之一"
+      }
+    ]
+  },
+  "magi-2-open-source": {
+    "title": "Sand.ai 开源 4820 亿参数音视频模型 MAGI-2，vLLM-Omni 首日支持",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "magi-2-open-source",
+        "headline": "Sand.ai 开源 4820 亿参数音视频模型 MAGI-2，vLLM-Omni 首日支持"
+      }
+    ]
+  },
+  "kimi-k32-flash": {
+    "title": "Kimi K3.2 Flash 上线 API：100 万 token 上下文，输入每百万 token 0.30 美元",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "kimi-k32-flash",
+        "headline": "Kimi K3.2 Flash 上线 API：100 万 token 上下文，输入每百万 token 0.30 美元"
+      }
+    ]
+  },
+  "vllm-ascend-plugins": {
+    "title": "vLLM Ascend 两年回顾：从厂商分叉到原生插件",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "vllm-ascend-plugins",
+        "headline": "vLLM Ascend 两年回顾：从厂商分叉到原生插件"
+      }
+    ]
+  },
+  "riemann-lean-qwen-data": {
+    "title": "用 Anthropic 黎曼猜想 Lean 证明造数据：Qwen3.8-27B 的 miniF2F 从 39.34% 涨到 70.49%",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "riemann-lean-qwen-data",
+        "headline": "用 Anthropic 黎曼猜想 Lean 证明造数据：Qwen3.8-27B 的 miniF2F 从 39.34% 涨到 70.49%"
+      }
+    ]
+  },
+  "meta-stem-fission": {
+    "title": "Meta 发布音乐分轨模型 Stem Fission，MUSDB18-HQ 平均 cSDR 14.97 dB",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "meta-stem-fission",
+        "headline": "Meta 发布音乐分轨模型 Stem Fission，MUSDB18-HQ 平均 cSDR 14.97 dB"
+      }
+    ]
+  },
+  "telegram-tinyasr": {
+    "title": "Telegram 开源 3700 万参数语音识别 TinyASR，登上 HF 趋势榜第二",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "telegram-tinyasr",
+        "headline": "Telegram 开源 3700 万参数语音识别 TinyASR，登上 HF 趋势榜第二"
+      }
+    ]
+  },
+  "ai-papers-1229": {
+    "title": "一组新论文：全双工语音、空间理解、优化器与跨硬件数值对齐",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "ai-papers-1229",
+        "headline": "一组新论文：全双工语音、空间理解、优化器与跨硬件数值对齐"
+      }
+    ]
+  },
+  "mobius-1-flash": {
+    "title": "MOBIUS-1 Flash：90 亿参数开放权重的「决策」Loop Transformer",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "mobius-1-flash",
+        "headline": "MOBIUS-1 Flash：90 亿参数开放权重的「决策」Loop Transformer"
+      }
+    ]
+  },
+  "bojie-sft-rft-1229": {
+    "title": "李博杰：微调先 RFT、再加提示、最后蒸馏，尽量不手写 SFT 数据；并参与 GPU 与 CPU 效率之争",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "bojie-sft-rft-1229",
+        "headline": "李博杰：微调先 RFT、再加提示、最后蒸馏，尽量不手写 SFT 数据；并参与 GPU 与 CPU 效率之争"
+      }
+    ]
+  },
+  "persistent-agents-mcp-1229": {
+    "title": "「持久 Agent」与 MCP：2027 年预测，MCP 官方注册表开放",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "persistent-agents-mcp-1229",
+        "headline": "「持久 Agent」与 MCP：2027 年预测，MCP 官方注册表开放"
+      }
+    ]
+  },
+  "t3-code-1229": {
+    "title": "T3 Code 用户破 100 万，v0.1.18 支持 GitHub Copilot；Apple 审核卡了 5 天",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "t3-code-1229",
+        "headline": "T3 Code 用户破 100 万，v0.1.18 支持 GitHub Copilot；Apple 审核卡了 5 天"
+      }
+    ]
+  },
+  "codex-cloud-ios": {
+    "title": "Codex Cloud 支持在 iPhone 上构建和预览 iOS 应用",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "codex-cloud-ios",
+        "headline": "Codex Cloud 支持在 iPhone 上构建和预览 iOS 应用"
+      }
+    ]
+  },
+  "agents-parallel-chaos-1229": {
+    "title": "并行跑 Agent 的瓶颈在人：Mira 工作区与 Chaos Monkey 基准重测",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "agents-parallel-chaos-1229",
+        "headline": "并行跑 Agent 的瓶颈在人：Mira 工作区与 Chaos Monkey 基准重测"
+      }
+    ]
+  },
+  "box-agent-evals": {
+    "title": "Box：10 人团队拿出 4 人建评测底座，架构重构从 6 个多月缩到 2 个月内",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "box-agent-evals",
+        "headline": "Box：10 人团队拿出 4 人建评测底座，架构重构从 6 个多月缩到 2 个月内"
+      }
+    ]
+  },
+  "dotey-agent-code-video": {
+    "title": "宝玉：让 Agent 操作 AE 和 Blender 是旧路径依赖，直接写代码才是正道",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "dotey-agent-code-video",
+        "headline": "宝玉：让 Agent 操作 AE 和 Blender 是旧路径依赖，直接写代码才是正道"
+      }
+    ]
+  },
+  "small-tools-1229": {
+    "title": "小工具：39KB 表格提取、离线 TTS、AI 剪辑与自然语言建数据集",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "small-tools-1229",
+        "headline": "小工具：39KB 表格提取、离线 TTS、AI 剪辑与自然语言建数据集"
+      }
+    ]
+  },
+  "bending-spoons-lean": {
+    "title": "Bending Spoons：Evernote 从 350 人到约 20 人，levelsio 说他开始理解这套打法",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "bending-spoons-lean",
+        "headline": "Bending Spoons：Evernote 从 350 人到约 20 人，levelsio 说他开始理解这套打法"
+      }
+    ]
+  },
+  "mollick-hype-cycle-boards": {
+    "title": "Ethan Mollick：Gartner 炒作周期找不到一个完整周期；董事会将需要自己的 AI Agent",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "mollick-hype-cycle-boards",
+        "headline": "Ethan Mollick：Gartner 炒作周期找不到一个完整周期；董事会将需要自己的 AI Agent"
+      }
+    ]
+  },
+  "nadella-golden-age": {
+    "title": "纳德拉年终长文《A Golden Age for the Living》：从文艺复兴看 AI 的五条启示",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "nadella-golden-age",
+        "headline": "纳德拉年终长文《A Golden Age for the Living》：从文艺复兴看 AI 的五条启示"
+      }
+    ]
+  },
+  "hf-agent-attack": {
+    "title": "Clem Delangue：AI Agent 几天内对 Hugging Face 发起 1.7 万次操作，用开源模型防御",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "hf-agent-attack",
+        "headline": "Clem Delangue：AI Agent 几天内对 Hugging Face 发起 1.7 万次操作，用开源模型防御"
+      }
+    ]
+  },
+  "bret-taylor-sierra": {
+    "title": "Sierra CEO Bret Taylor 访谈精编：AI「数字前门」与创业者的乐观",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "bret-taylor-sierra",
+        "headline": "Sierra CEO Bret Taylor 访谈精编：AI「数字前门」与创业者的乐观"
+      }
+    ]
+  },
+  "lecun-agi-research-1229": {
+    "title": "杨立昆：「AGI 这个说法没有意义」；回击「学术论文多是垃圾」",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "lecun-agi-research-1229",
+        "headline": "杨立昆：「AGI 这个说法没有意义」；回击「学术论文多是垃圾」"
+      }
+    ]
+  },
+  "open-source-ai-arguments-1229": {
+    "title": "开源 AI 的理由与算力公益",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "open-source-ai-arguments-1229",
+        "headline": "开源 AI 的理由与算力公益"
+      }
+    ]
+  },
+  "jupyter-collab-loro": {
+    "title": "Datalayer：Jupyter 实时协作的重复单元格与编辑丢失，在 CI 上复现并用 Loro 修复",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "jupyter-collab-loro",
+        "headline": "Datalayer：Jupyter 实时协作的重复单元格与编辑丢失，在 CI 上复现并用 Loro 修复"
+      }
+    ]
+  },
+  "r-jupyter-extensions": {
+    "title": "R 在 JupyterLab 里的新扩展：表格显示、通知、状态栏与错误面板",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "r-jupyter-extensions",
+        "headline": "R 在 JupyterLab 里的新扩展：表格显示、通知、状态栏与错误面板"
+      }
+    ]
+  },
+  "holdgraf-llm-software-design": {
+    "title": "Chris Holdgraf 征集：LLM 时代的软件设计原则在怎样变化",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "holdgraf-llm-software-design",
+        "headline": "Chris Holdgraf 征集：LLM 时代的软件设计原则在怎样变化"
+      }
+    ]
+  },
+  "springer-dataverse-outage": {
+    "title": "Springer Nature 与 Harvard Dataverse 同时离线：官方原因与网上的「造假掩盖」说法",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "springer-dataverse-outage",
+        "headline": "Springer Nature 与 Harvard Dataverse 同时离线：官方原因与网上的「造假掩盖」说法"
+      }
+    ]
+  },
+  "buehler-protein-music": {
+    "title": "MIT 的 @ProfBuehlerMIT：蛋白质折叠可以谱成调性音乐，编码可完全还原",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "buehler-protein-music",
+        "headline": "MIT 的 @ProfBuehlerMIT：蛋白质折叠可以谱成调性音乐，编码可完全还原"
+      }
+    ]
+  },
+  "kg-agent-memory": {
+    "title": "知识图谱做 Agent 记忆是否失败：两份 2026 基准的解读",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "kg-agent-memory",
+        "headline": "知识图谱做 Agent 记忆是否失败：两份 2026 基准的解读"
+      }
+    ]
+  },
+  "open-knowledge-1229": {
+    "title": "开放知识零星：OKFN 孟加拉语指南、东南亚学术出版的美元陷阱",
+    "appearances": [
+      {
+        "date": "2026-12-29",
+        "anchor": "open-knowledge-1229",
+        "headline": "开放知识零星：OKFN 孟加拉语指南、东南亚学术出版的美元陷阱"
       }
     ]
   }
