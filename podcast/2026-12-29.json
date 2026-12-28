@@ -1,0 +1,62 @@
+{
+ "title": "12 月 29 日 AI 播报",
+ "summary": "本期双人对谈：Claude Desktop 的设备检查模块；中国人工智能法草案初审；告诉模型没人审查它就写慢代码；Jupyter 协作的老毛病终于被复现；Nature 网站离线与造假传言；Agent 评测和小团队。",
+ "voice": "双人：女主持 + 男解读",
+ "voice_id": "longanlingxin+qwen-audio-3.0-tts-plus-longyulianrong",
+ "duration": 1118.184,
+ "size": 8945708,
+ "src": "https://audio.chunlin.ch/ep/2026-12-29.mp3",
+ "pubDate": "2026-12-29T06:50:18+08:00",
+ "chapters": [
+  {
+   "t": 0.6,
+   "title": "开场与今日三条头条",
+   "group": "今日快讯"
+  },
+  {
+   "t": 68.644,
+   "title": "今日快讯",
+   "group": "今日快讯"
+  },
+  {
+   "t": 297.08,
+   "title": "深度一：Claude 桌面版里的 Umber Finch",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 439.53,
+   "title": "深度二：中国人工智能法草案初审",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 581.164,
+   "title": "深度三：说一句没人审查，Claude 就写慢代码",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 711.422,
+   "title": "深度四：Jupyter 协作的老毛病，被复现了",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 855.336,
+   "title": "评论一：Nature 打不开，就是在掩盖造假吗",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 954.502,
+   "title": "评论二：Agent 评测，比 Agent 本身更难",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1036.704,
+   "title": "评论三：二十个人管一个 Evernote",
+   "group": "值得评论 · 一起讨论"
+  },
+  {
+   "t": 1096.954,
+   "title": "收尾",
+   "group": "值得评论 · 一起讨论"
+  }
+ ]
+}
