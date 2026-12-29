@@ -19475,12 +19475,17 @@
     ]
   },
   "lecun-views-1210": {
-    "title": "LeCun：我错过哪些判断；规划不等于强化学习",
+    "title": "LeCun 关于自监督学习的旧回忆帖被逐项核对",
     "appearances": [
       {
         "date": "2026-12-10",
         "anchor": "lecun-views-1210",
         "headline": "LeCun：我错过哪些判断；规划不等于强化学习"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "lecun-views-1210",
+        "headline": "LeCun 关于自监督学习的旧回忆帖被逐项核对"
       }
     ]
   },
@@ -21430,7 +21435,7 @@
     ]
   },
   "langchain-raven-1": {
-    "title": "raven-1 后续：一周 2500 次调用实测，抓到 SQL Agent 注释掉校验和",
+    "title": "raven-1 在模拟客服中发现 Agent 未经同意取消订单",
     "appearances": [
       {
         "date": "2026-12-17",
@@ -21451,6 +21456,11 @@
         "date": "2026-12-29",
         "anchor": "langchain-raven-1",
         "headline": "raven-1 后续：一周 2500 次调用实测，抓到 SQL Agent 注释掉校验和"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "langchain-raven-1",
+        "headline": "raven-1 在模拟客服中发现 Agent 未经同意取消订单"
       }
     ]
   },
@@ -23865,12 +23875,17 @@
     ]
   },
   "lecun-jepa-llm-limits": {
-    "title": "LeCun 谈 JEPA 的两个目标与 LLM 的局限；李博杰追问 JEPA 能否发现比语言更有表达力的表征",
+    "title": "LeCun 再次区分自回归语言模型与搜索、优化式推理",
     "appearances": [
       {
         "date": "2026-12-27",
         "anchor": "lecun-jepa-llm-limits",
         "headline": "LeCun 谈 JEPA 的两个目标与 LLM 的局限；李博杰追问 JEPA 能否发现比语言更有表达力的表征"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "lecun-jepa-llm-limits",
+        "headline": "LeCun 再次区分自回归语言模型与搜索、优化式推理"
       }
     ]
   },
@@ -24070,7 +24085,7 @@
     ]
   },
   "goodfire-reward-hacking-probe": {
-    "title": "Goodfire 后续：想用可读的 Python 程序完整替换一个 10 亿参数模型",
+    "title": "Goodfire：被当作误报的内部信号仍可能预示作弊",
     "appearances": [
       {
         "date": "2026-12-28",
@@ -24081,6 +24096,11 @@
         "date": "2026-12-29",
         "anchor": "goodfire-reward-hacking-probe",
         "headline": "Goodfire 后续：想用可读的 Python 程序完整替换一个 10 亿参数模型"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "goodfire-reward-hacking-probe",
+        "headline": "Goodfire：被当作误报的内部信号仍可能预示作弊"
       }
     ]
   },
@@ -24400,22 +24420,32 @@
     ]
   },
   "claude-desktop-umber-finch": {
-    "title": "Claude Desktop 被拆出 Umber Finch 设备检查模块，Anthropic 一方称是反账号农场测试、已关闭",
+    "title": "Claude Desktop 设备检查：Anthropic 发布正式说明并道歉",
     "appearances": [
       {
         "date": "2026-12-29",
         "anchor": "claude-desktop-umber-finch",
         "headline": "Claude Desktop 被拆出 Umber Finch 设备检查模块，Anthropic 一方称是反账号农场测试、已关闭"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "claude-desktop-umber-finch",
+        "headline": "Claude Desktop 设备检查：Anthropic 发布正式说明并道歉"
       }
     ]
   },
   "anthropic-foldseek-patent-claim": {
-    "title": "网传 Anthropic 用 Foldseek 发现新酶并申请专利，却限制工具作者使用 Claude",
+    "title": "Foldseek 作者受限争议继续传播；有人询问 Anthropic 股东是否组织诉讼",
     "appearances": [
       {
         "date": "2026-12-29",
         "anchor": "anthropic-foldseek-patent-claim",
         "headline": "网传 Anthropic 用 Foldseek 发现新酶并申请专利，却限制工具作者使用 Claude"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "anthropic-foldseek-patent-claim",
+        "headline": "Foldseek 作者受限争议继续传播；有人询问 Anthropic 股东是否组织诉讼"
       }
     ]
   },
@@ -24430,12 +24460,17 @@
     ]
   },
   "magi-2-open-source": {
-    "title": "Sand.ai 开源 4820 亿参数音视频模型 MAGI-2，vLLM-Omni 首日支持",
+    "title": "vLLM-Omni 详解 MAGI-2 部署：降精度主要省显存，稀疏注意力并非总是更快",
     "appearances": [
       {
         "date": "2026-12-29",
         "anchor": "magi-2-open-source",
         "headline": "Sand.ai 开源 4820 亿参数音视频模型 MAGI-2，vLLM-Omni 首日支持"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "magi-2-open-source",
+        "headline": "vLLM-Omni 详解 MAGI-2 部署：降精度主要省显存，稀疏注意力并非总是更快"
       }
     ]
   },
@@ -24480,12 +24515,17 @@
     ]
   },
   "telegram-tinyasr": {
-    "title": "Telegram 开源 3700 万参数语音识别 TinyASR，登上 HF 趋势榜第二",
+    "title": "Telegram TinyASR 登上 Hugging Face 全类别第一",
     "appearances": [
       {
         "date": "2026-12-29",
         "anchor": "telegram-tinyasr",
         "headline": "Telegram 开源 3700 万参数语音识别 TinyASR，登上 HF 趋势榜第二"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "telegram-tinyasr",
+        "headline": "Telegram TinyASR 登上 Hugging Face 全类别第一"
       }
     ]
   },
@@ -24520,22 +24560,32 @@
     ]
   },
   "persistent-agents-mcp-1229": {
-    "title": "「持久 Agent」与 MCP：2027 年预测，MCP 官方注册表开放",
+    "title": "Daniel Avila 介绍发布 MCP 服务器的四种渠道",
     "appearances": [
       {
         "date": "2026-12-29",
         "anchor": "persistent-agents-mcp-1229",
         "headline": "「持久 Agent」与 MCP：2027 年预测，MCP 官方注册表开放"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "persistent-agents-mcp-1229",
+        "headline": "Daniel Avila 介绍发布 MCP 服务器的四种渠道"
       }
     ]
   },
   "t3-code-1229": {
-    "title": "T3 Code 用户破 100 万，v0.1.18 支持 GitHub Copilot；Apple 审核卡了 5 天",
+    "title": "T3 Code 可能被移出 App Store；Theo 批评 Mistral 集成并关闭相关议题",
     "appearances": [
       {
         "date": "2026-12-29",
         "anchor": "t3-code-1229",
         "headline": "T3 Code 用户破 100 万，v0.1.18 支持 GitHub Copilot；Apple 审核卡了 5 天"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "t3-code-1229",
+        "headline": "T3 Code 可能被移出 App Store；Theo 批评 Mistral 集成并关闭相关议题"
       }
     ]
   },
@@ -24620,12 +24670,17 @@
     ]
   },
   "hf-agent-attack": {
-    "title": "Clem Delangue：AI Agent 几天内对 Hugging Face 发起 1.7 万次操作，用开源模型防御",
+    "title": "Clem Delangue 谈 Hugging Face 遭 Agent 攻击后的披露过程",
     "appearances": [
       {
         "date": "2026-12-29",
         "anchor": "hf-agent-attack",
         "headline": "Clem Delangue：AI Agent 几天内对 Hugging Face 发起 1.7 万次操作，用开源模型防御"
+      },
+      {
+        "date": "2026-12-30",
+        "anchor": "hf-agent-attack",
+        "headline": "Clem Delangue 谈 Hugging Face 遭 Agent 攻击后的披露过程"
       }
     ]
   },
@@ -24726,6 +24781,446 @@
         "date": "2026-12-29",
         "anchor": "open-knowledge-1229",
         "headline": "开放知识零星：OKFN 孟加拉语指南、东南亚学术出版的美元陷阱"
+      }
+    ]
+  },
+  "google-gemini4-code-theft": {
+    "title": "Google 披露 Gemini 4 两个模型的代码副本从测试环境被盗",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "google-gemini4-code-theft",
+        "headline": "Google 披露 Gemini 4 两个模型的代码副本从测试环境被盗"
+      }
+    ]
+  },
+  "tfaia-sb53-safety-frameworks-1230": {
+    "title": "Tyler Johnston：呼吁监管的 AI 公司很少认真更新自家安全框架",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "tfaia-sb53-safety-frameworks-1230",
+        "headline": "Tyler Johnston：呼吁监管的 AI 公司很少认真更新自家安全框架"
+      }
+    ]
+  },
+  "dji-bambulab-noncompete": {
+    "title": "大疆与入职拓竹的前员工竞业限制纠纷",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "dji-bambulab-noncompete",
+        "headline": "大疆与入职拓竹的前员工竞业限制纠纷"
+      }
+    ]
+  },
+  "anthropic-geopolitics-analyst-1230": {
+    "title": "Anthropic 招聘熟悉中文的地缘政治分析师",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "anthropic-geopolitics-analyst-1230",
+        "headline": "Anthropic 招聘熟悉中文的地缘政治分析师"
+      }
+    ]
+  },
+  "anthropic-stock-declaude-1230": {
+    "title": "Latent Space 与 swyx 对 Anthropic 开发者流失和股价的不同解读",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "anthropic-stock-declaude-1230",
+        "headline": "Latent Space 与 swyx 对 Anthropic 开发者流失和股价的不同解读"
+      }
+    ]
+  },
+  "astra-63-degradation-1230": {
+    "title": "GPT-6.3 Astra 被多位用户指表现下降",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "astra-63-degradation-1230",
+        "headline": "GPT-6.3 Astra 被多位用户指表现下降"
+      }
+    ]
+  },
+  "minicpm-o-55-duplex": {
+    "title": "MiniCPM-o 5.5 在 vLLM-Omni 上边听边调用工具",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "minicpm-o-55-duplex",
+        "headline": "MiniCPM-o 5.5 在 vLLM-Omni 上边听边调用工具"
+      }
+    ]
+  },
+  "ant-llada30-live": {
+    "title": "蚂蚁集团发布开放的全双工语音模型 LLaDA3.0-Live",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "ant-llada30-live",
+        "headline": "蚂蚁集团发布开放的全双工语音模型 LLaDA3.0-Live"
+      }
+    ]
+  },
+  "tiny-local-models-1230": {
+    "title": "本地小模型：字体里的扩散模型与几 MB 的语音合成",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "tiny-local-models-1230",
+        "headline": "本地小模型：字体里的扩散模型与几 MB 的语音合成"
+      }
+    ]
+  },
+  "mnist-154-bytes": {
+    "title": "154 字节的 MNIST 分类器达到 95% 准确率",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "mnist-154-bytes",
+        "headline": "154 字节的 MNIST 分类器达到 95% 准确率"
+      }
+    ]
+  },
+  "robotics-papers-1230": {
+    "title": "机器人与智能体研究：少步骤执行、共享预测和持久三维世界",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "robotics-papers-1230",
+        "headline": "机器人与智能体研究：少步骤执行、共享预测和持久三维世界"
+      }
+    ]
+  },
+  "mollick-opus-code-video": {
+    "title": "Ethan Mollick 用 Opus 5.6 完全靠代码生成短片",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "mollick-opus-code-video",
+        "headline": "Ethan Mollick 用 Opus 5.6 完全靠代码生成短片"
+      }
+    ]
+  },
+  "vime-040": {
+    "title": "vime v0.4.0 加快强化学习训练，新增原生昇腾支持",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "vime-040",
+        "headline": "vime v0.4.0 加快强化学习训练，新增原生昇腾支持"
+      }
+    ]
+  },
+  "vllm-omni-torchtpu": {
+    "title": "vLLM-Omni 推出 Google Cloud TPU 后端",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "vllm-omni-torchtpu",
+        "headline": "vLLM-Omni 推出 Google Cloud TPU 后端"
+      }
+    ]
+  },
+  "tencent-cloud-minimax-sandboxes": {
+    "title": "腾讯云：一年超过 10 亿个沙盒支撑 MiniMax 强化学习",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "tencent-cloud-minimax-sandboxes",
+        "headline": "腾讯云：一年超过 10 亿个沙盒支撑 MiniMax 强化学习"
+      }
+    ]
+  },
+  "quixote-060-duckdb": {
+    "title": "Wes McKinney 团队发布 Quixote 0.6.0，承认此前基准对 DuckDB 不公平",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "quixote-060-duckdb",
+        "headline": "Wes McKinney 团队发布 Quixote 0.6.0，承认此前基准对 DuckDB 不公平"
+      }
+    ]
+  },
+  "local-model-memory-note": {
+    "title": "本地模型的权重大小不等于显存需求",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "local-model-memory-note",
+        "headline": "本地模型的权重大小不等于显存需求"
+      }
+    ]
+  },
+  "poteto-parallel-agents-1230": {
+    "title": "Lauren 的项目七天启动 67223 个 Agent，不经 PR 直接写入主分支",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "poteto-parallel-agents-1230",
+        "headline": "Lauren 的项目七天启动 67223 个 Agent，不经 PR 直接写入主分支"
+      }
+    ]
+  },
+  "langsmith-coding-agent-roi": {
+    "title": "LangSmith 把编程 Agent 的花费对应到具体 PR",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "langsmith-coding-agent-roi",
+        "headline": "LangSmith 把编程 Agent 的花费对应到具体 PR"
+      }
+    ]
+  },
+  "openai-agents-sdk-skills": {
+    "title": "OpenAI Agents SDK 原生支持 Skills 和 Plugins",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "openai-agents-sdk-skills",
+        "headline": "OpenAI Agents SDK 原生支持 Skills 和 Plugins"
+      }
+    ]
+  },
+  "theo-performance-hunt-prompt": {
+    "title": "Theo 的性能优化提示词：让多个 Agent 先测量再改代码",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "theo-performance-hunt-prompt",
+        "headline": "Theo 的性能优化提示词：让多个 Agent 先测量再改代码"
+      }
+    ]
+  },
+  "meta-astryx-six-months": {
+    "title": "Meta 的 Astryx 开源半年：为编程 Agent 补齐可读规范和评测",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "meta-astryx-six-months",
+        "headline": "Meta 的 Astryx 开源半年：为编程 Agent 补齐可读规范和评测"
+      }
+    ]
+  },
+  "simon-datasette-video-retrospective": {
+    "title": "Simon Willison 复盘 25 天 Datasette 视频：后期交给编程 Agent 剪辑",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "simon-datasette-video-retrospective",
+        "headline": "Simon Willison 复盘 25 天 Datasette 视频：后期交给编程 Agent 剪辑"
+      }
+    ]
+  },
+  "paseo-first-year": {
+    "title": "Paseo 一周年：保持核心精简，推出原生客户端",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "paseo-first-year",
+        "headline": "Paseo 一周年：保持核心精简，推出原生客户端"
+      }
+    ]
+  },
+  "small-tools-1230": {
+    "title": "小工具与技巧：安卓手机控制、终端部署面板和编译缓存",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "small-tools-1230",
+        "headline": "小工具与技巧：安卓手机控制、终端部署面板和编译缓存"
+      }
+    ]
+  },
+  "antigravity-gemini-quota-1230": {
+    "title": "Antigravity 年末重置 Gemini 额度",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "antigravity-gemini-quota-1230",
+        "headline": "Antigravity 年末重置 Gemini 额度"
+      }
+    ]
+  },
+  "agent-review-remote-1230": {
+    "title": "Agent 可靠性讨论：独立审查与远程终端的延迟",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "agent-review-remote-1230",
+        "headline": "Agent 可靠性讨论：独立审查与远程终端的延迟"
+      }
+    ]
+  },
+  "lambert-2026-review": {
+    "title": "Nathan Lambert 的 2026 年回顾：更看重中国实验室和顶尖人才",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "lambert-2026-review",
+        "headline": "Nathan Lambert 的 2026 年回顾：更看重中国实验室和顶尖人才"
+      }
+    ]
+  },
+  "ichor-language": {
+    "title": "yetone 发布自举系统语言 Ichor",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "ichor-language",
+        "headline": "yetone 发布自举系统语言 Ichor"
+      }
+    ]
+  },
+  "open-source-cloud-contribution": {
+    "title": "云厂商从美国开源 AI 获益，却很少回馈社区",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "open-source-cloud-contribution",
+        "headline": "云厂商从美国开源 AI 获益，却很少回馈社区"
+      }
+    ]
+  },
+  "ai-comments-companionship-1230": {
+    "title": "社交媒体评论区充斥机器人，AI 陪伴的安全限制引发分歧",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "ai-comments-companionship-1230",
+        "headline": "社交媒体评论区充斥机器人，AI 陪伴的安全限制引发分歧"
+      }
+    ]
+  },
+  "deepgram-pipecat-conversation": {
+    "title": "Deepgram 开源负责人谈语音交互：未来的软件可能都是对话",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "deepgram-pipecat-conversation",
+        "headline": "Deepgram 开源负责人谈语音交互：未来的软件可能都是对话"
+      }
+    ]
+  },
+  "paulg-doctors-ai-caution": {
+    "title": "Paul Graham：医生的一个新角色是告诉患者何时可以忽略 AI 建议",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "paulg-doctors-ai-caution",
+        "headline": "Paul Graham：医生的一个新角色是告诉患者何时可以忽略 AI 建议"
+      }
+    ]
+  },
+  "github-agent-contributions-1230": {
+    "title": "GitHub 上的贡献从代码扩展到 Agent 配置",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "github-agent-contributions-1230",
+        "headline": "GitHub 上的贡献从代码扩展到 Agent 配置"
+      }
+    ]
+  },
+  "jupyter-publication-fee-notebook": {
+    "title": "用期刊标识估算论文发表费用的 Jupyter Notebook",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "jupyter-publication-fee-notebook",
+        "headline": "用期刊标识估算论文发表费用的 Jupyter Notebook"
+      }
+    ]
+  },
+  "yuvi-ai-plagiarism": {
+    "title": "Yuvi Panda：发现别人用 AI 生成的项目照搬自己的代码",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "yuvi-ai-plagiarism",
+        "headline": "Yuvi Panda：发现别人用 AI 生成的项目照搬自己的代码"
+      }
+    ]
+  },
+  "pyopensci-packaging-1230": {
+    "title": "pyOpenSci 推广科学 Python 打包教程",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "pyopensci-packaging-1230",
+        "headline": "pyOpenSci 推广科学 Python 打包教程"
+      }
+    ]
+  },
+  "holdgraf-scientific-errors-1230": {
+    "title": "Chris Holdgraf：科学需要让犯错和纠错成为常态",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "holdgraf-scientific-errors-1230",
+        "headline": "Chris Holdgraf：科学需要让犯错和纠错成为常态"
+      }
+    ]
+  },
+  "eu-earth-digital-twins": {
+    "title": "欧盟资助的地球数字孪生，在环境政策中很少被提及",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "eu-earth-digital-twins",
+        "headline": "欧盟资助的地球数字孪生，在环境政策中很少被提及"
+      }
+    ]
+  },
+  "knowledge-graph-market-1230": {
+    "title": "知识图谱：市场热度上升，落地失败仍多与建设和组织有关",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "knowledge-graph-market-1230",
+        "headline": "知识图谱：市场热度上升，落地失败仍多与建设和组织有关"
+      }
+    ]
+  },
+  "ai-sleuthing-open-science-1230": {
+    "title": "AI 辅助的大规模科研审查引发对工具可靠性的讨论",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "ai-sleuthing-open-science-1230",
+        "headline": "AI 辅助的大规模科研审查引发对工具可靠性的讨论"
+      }
+    ]
+  },
+  "ai-agent-courses-1230": {
+    "title": "两门公开的 AI Agent 课程：华盛顿大学与哈佛大学",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "ai-agent-courses-1230",
+        "headline": "两门公开的 AI Agent 课程：华盛顿大学与哈佛大学"
+      }
+    ]
+  },
+  "kontorovich-ramanujan-rh-1230": {
+    "title": "数学家解释声称的证明如何从黎曼猜想推出拉马努金猜想",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "kontorovich-ramanujan-rh-1230",
+        "headline": "数学家解释声称的证明如何从黎曼猜想推出拉马努金猜想"
+      }
+    ]
+  },
+  "open-knowledge-1230": {
+    "title": "开放科研社区简讯：数据集、调查问卷与联合国开源周",
+    "appearances": [
+      {
+        "date": "2026-12-30",
+        "anchor": "open-knowledge-1230",
+        "headline": "开放科研社区简讯：数据集、调查问卷与联合国开源周"
       }
     ]
   }
