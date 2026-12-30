@@ -26,6 +26,37 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>12 月 31 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2026-12-31.html</link>
+      <description>本期双人对谈：Google 被盗事件中的模型权重疑问；SpaceX 蒸馏 Claude 的报道；微软 AI 负责人的 2027 年预测；韩国前沿 AI 合资计划；智能体记忆与测试验证；JupyterLab 安全漏洞。
+
+章节：
+0:01 开场与今日三条头条
+0:41 今日快讯：公司与模型
+4:06 今日快讯：开发工具与行业
+7:48 重点一：Google 被盗事件与模型权重疑问
+10:29 重点二：《纽约时报》报道 SpaceX 蒸馏 Claude
+13:18 重点三：微软 AI 负责人的 2027 年预测
+15:48 重点四：韩国批准前沿 AI 合资公司计划
+18:40 重点五：智能体的记忆是帮手还是干扰
+20:54 重点六：Warp 怎样改进编程智能体的检查流程
+23:35 重点七：JupyterLab 目录功能的安全漏洞
+25:46 评论一：开放模型能分散人工智能的权力吗
+27:34 评论二：智能一定要靠大模型的参数吗
+29:51 评论三：全自动写代码，人会不会跟丢项目
+31:35 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2026-12-31.html</description>
+      <itunes:summary>本期双人对谈：Google 被盗事件中的模型权重疑问；SpaceX 蒸馏 Claude 的报道；微软 AI 负责人的 2027 年预测；韩国前沿 AI 合资计划；智能体记忆与测试验证；JupyterLab 安全漏洞。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2026-12-31.mp3" length="15320876" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:51:08 +0800</pubDate>
+      <itunes:duration>00:31:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 30 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-30.html</link>
       <description>本期双人对谈：Google 披露 Gemini 代码副本被盗；Anthropic 为 Claude 桌面版设备检查道歉；全双工语音助手与大规模并行编程；AI 生成代码的署名问题与科学纠错。
@@ -1846,7 +1877,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Wed, 30 Dec 2026 06:54:04 +0800</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 06:54:02 +0800</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:51:09 +0800</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 06:51:08 +0800</pubDate>
   </channel>
 </rss>
