@@ -19475,7 +19475,7 @@
     ]
   },
   "lecun-views-1210": {
-    "title": "LeCun 关于自监督学习的旧回忆帖被逐项核对",
+    "title": "LeCun：思维链是“权宜之计”",
     "appearances": [
       {
         "date": "2026-12-10",
@@ -19486,6 +19486,11 @@
         "date": "2026-12-30",
         "anchor": "lecun-views-1210",
         "headline": "LeCun 关于自监督学习的旧回忆帖被逐项核对"
+      },
+      {
+        "date": "2026-12-31",
+        "anchor": "lecun-views-1210",
+        "headline": "LeCun：思维链是“权宜之计”"
       }
     ]
   },
@@ -24575,7 +24580,7 @@
     ]
   },
   "t3-code-1229": {
-    "title": "T3 Code 可能被移出 App Store；Theo 批评 Mistral 集成并关闭相关议题",
+    "title": "T3 Code：多数 Prompt 来自 Agent，App Store 下架风险未解",
     "appearances": [
       {
         "date": "2026-12-29",
@@ -24586,6 +24591,11 @@
         "date": "2026-12-30",
         "anchor": "t3-code-1229",
         "headline": "T3 Code 可能被移出 App Store；Theo 批评 Mistral 集成并关闭相关议题"
+      },
+      {
+        "date": "2026-12-31",
+        "anchor": "t3-code-1229",
+        "headline": "T3 Code：多数 Prompt 来自 Agent，App Store 下架风险未解"
       }
     ]
   },
@@ -24785,12 +24795,17 @@
     ]
   },
   "google-gemini4-code-theft": {
-    "title": "Google 披露 Gemini 4 两个模型的代码副本从测试环境被盗",
+    "title": "Google 被盗事件后续：8-K 已提交，权重是否泄露仍未说明",
     "appearances": [
       {
         "date": "2026-12-30",
         "anchor": "google-gemini4-code-theft",
         "headline": "Google 披露 Gemini 4 两个模型的代码副本从测试环境被盗"
+      },
+      {
+        "date": "2026-12-31",
+        "anchor": "google-gemini4-code-theft",
+        "headline": "Google 被盗事件后续：8-K 已提交，权重是否泄露仍未说明"
       }
     ]
   },
@@ -24835,12 +24850,17 @@
     ]
   },
   "astra-63-degradation-1230": {
-    "title": "GPT-6.3 Astra 被多位用户指表现下降",
+    "title": "Astra 6.3“变笨”争议：关掉记忆也没好转",
     "appearances": [
       {
         "date": "2026-12-30",
         "anchor": "astra-63-degradation-1230",
         "headline": "GPT-6.3 Astra 被多位用户指表现下降"
+      },
+      {
+        "date": "2026-12-31",
+        "anchor": "astra-63-degradation-1230",
+        "headline": "Astra 6.3“变笨”争议：关掉记忆也没好转"
       }
     ]
   },
@@ -24955,22 +24975,32 @@
     ]
   },
   "poteto-parallel-agents-1230": {
-    "title": "Lauren 的项目七天启动 67223 个 Agent，不经 PR 直接写入主分支",
+    "title": "Lauren 给团队“招了位 AI 工程经理”",
     "appearances": [
       {
         "date": "2026-12-30",
         "anchor": "poteto-parallel-agents-1230",
         "headline": "Lauren 的项目七天启动 67223 个 Agent，不经 PR 直接写入主分支"
+      },
+      {
+        "date": "2026-12-31",
+        "anchor": "poteto-parallel-agents-1230",
+        "headline": "Lauren 给团队“招了位 AI 工程经理”"
       }
     ]
   },
   "langsmith-coding-agent-roi": {
-    "title": "LangSmith 把编程 Agent 的花费对应到具体 PR",
+    "title": "LangChain 为 Coding Agent 重做 LangSmith CLI",
     "appearances": [
       {
         "date": "2026-12-30",
         "anchor": "langsmith-coding-agent-roi",
         "headline": "LangSmith 把编程 Agent 的花费对应到具体 PR"
+      },
+      {
+        "date": "2026-12-31",
+        "anchor": "langsmith-coding-agent-roi",
+        "headline": "LangChain 为 Coding Agent 重做 LangSmith CLI"
       }
     ]
   },
@@ -25065,12 +25095,17 @@
     ]
   },
   "ichor-language": {
-    "title": "yetone 发布自举系统语言 Ichor",
+    "title": "Ichor v0.8.0 用 Grace 的压测脚本反测",
     "appearances": [
       {
         "date": "2026-12-30",
         "anchor": "ichor-language",
         "headline": "yetone 发布自举系统语言 Ichor"
+      },
+      {
+        "date": "2026-12-31",
+        "anchor": "ichor-language",
+        "headline": "Ichor v0.8.0 用 Grace 的压测脚本反测"
       }
     ]
   },
@@ -25205,12 +25240,17 @@
     ]
   },
   "kontorovich-ramanujan-rh-1230": {
-    "title": "数学家解释声称的证明如何从黎曼猜想推出拉马努金猜想",
+    "title": "“数学大统一”代码库：1800 万行 Lean，真伪待核",
     "appearances": [
       {
         "date": "2026-12-30",
         "anchor": "kontorovich-ramanujan-rh-1230",
         "headline": "数学家解释声称的证明如何从黎曼猜想推出拉马努金猜想"
+      },
+      {
+        "date": "2026-12-31",
+        "anchor": "kontorovich-ramanujan-rh-1230",
+        "headline": "“数学大统一”代码库：1800 万行 Lean，真伪待核"
       }
     ]
   },
@@ -25221,6 +25261,326 @@
         "date": "2026-12-30",
         "anchor": "open-knowledge-1230",
         "headline": "开放科研社区简讯：数据集、调查问卷与联合国开源周"
+      }
+    ]
+  },
+  "nyt-spacex-claude-distillation": {
+    "title": "《纽约时报》：SpaceX 工程师蒸馏 Claude 训练 Grok，相关团队被永久拉黑",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "nyt-spacex-claude-distillation",
+        "headline": "《纽约时报》：SpaceX 工程师蒸馏 Claude 训练 Grok，相关团队被永久拉黑"
+      }
+    ]
+  },
+  "anthropic-open-source-feud-1231": {
+    "title": "开源阵营与 Anthropic 的口水战继续",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "anthropic-open-source-feud-1231",
+        "headline": "开源阵营与 Anthropic 的口水战继续"
+      }
+    ]
+  },
+  "korea-frontier-ai-jv": {
+    "title": "韩国批准至少 9 万亿韩元的前沿 AI 公私合营公司计划",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "korea-frontier-ai-jv",
+        "headline": "韩国批准至少 9 万亿韩元的前沿 AI 公私合营公司计划"
+      }
+    ]
+  },
+  "alexandr-wang-apology-1231": {
+    "title": "Alexandr Wang 为私下活动言论道歉",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "alexandr-wang-apology-1231",
+        "headline": "Alexandr Wang 为私下活动言论道歉"
+      }
+    ]
+  },
+  "suleyman-15-predictions-2027": {
+    "title": "Microsoft AI CEO：2027 年 AI 的 15 条预测",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "suleyman-15-predictions-2027",
+        "headline": "Microsoft AI CEO：2027 年 AI 的 15 条预测"
+      }
+    ]
+  },
+  "grok-48-testing": {
+    "title": "Grok 4.8 内部测试获好评",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "grok-48-testing",
+        "headline": "Grok 4.8 内部测试获好评"
+      }
+    ]
+  },
+  "heuristic-learning-1231": {
+    "title": "启发式学习：用几百字节代码解决“神经网络任务”",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "heuristic-learning-1231",
+        "headline": "启发式学习：用几百字节代码解决“神经网络任务”"
+      }
+    ]
+  },
+  "hf-papers-1231": {
+    "title": "Hugging Face 今日新模型与论文",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "hf-papers-1231",
+        "headline": "Hugging Face 今日新模型与论文"
+      }
+    ]
+  },
+  "ramp-deepseek-security": {
+    "title": "Ramp：同样 1000 美元预算，DeepSeek 标出的潜在安全漏洞是 OpenAI、Anthropic 顶级模型的三倍",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "ramp-deepseek-security",
+        "headline": "Ramp：同样 1000 美元预算，DeepSeek 标出的潜在安全漏洞是 OpenAI、Anthropic 顶级模型的三倍"
+      }
+    ]
+  },
+  "yandex-mmview": {
+    "title": "Yandex 开源 MMView：多视角处理多模态表格",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "yandex-mmview",
+        "headline": "Yandex 开源 MMView：多视角处理多模态表格"
+      }
+    ]
+  },
+  "gpt-tiktoken-chinese-vocab": {
+    "title": "GPT 中文词表污染老问题",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "gpt-tiktoken-chinese-vocab",
+        "headline": "GPT 中文词表污染老问题"
+      }
+    ]
+  },
+  "warp-agent-verification-loop": {
+    "title": "Warp：修好 Coding Agent 的验证循环",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "warp-agent-verification-loop",
+        "headline": "Warp：修好 Coding Agent 的验证循环"
+      }
+    ]
+  },
+  "manus-model-evaluation": {
+    "title": "Manus 公开跨任务模型评测方法",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "manus-model-evaluation",
+        "headline": "Manus 公开跨任务模型评测方法"
+      }
+    ]
+  },
+  "human-in-the-loop-1231": {
+    "title": "全自动 loop 还是人在回路",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "human-in-the-loop-1231",
+        "headline": "全自动 loop 还是人在回路"
+      }
+    ]
+  },
+  "cloudflare-agent-browser": {
+    "title": "Cloudflare 推出为 Agent 设计的无状态浏览器",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "cloudflare-agent-browser",
+        "headline": "Cloudflare 推出为 Agent 设计的无状态浏览器"
+      }
+    ]
+  },
+  "pi-roam-skydive-1231": {
+    "title": "Pi Roam 插件接近 2000 个，语音控制 3D 打印",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "pi-roam-skydive-1231",
+        "headline": "Pi Roam 插件接近 2000 个，语音控制 3D 打印"
+      }
+    ]
+  },
+  "book-translation-skill": {
+    "title": "开源书籍翻译 Skill",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "book-translation-skill",
+        "headline": "开源书籍翻译 Skill"
+      }
+    ]
+  },
+  "voice-agents-1231": {
+    "title": "语音 Agent 与行业落地",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "voice-agents-1231",
+        "headline": "语音 Agent 与行业落地"
+      }
+    ]
+  },
+  "small-tools-1231": {
+    "title": "小工具：ThreadDial 与 Sip",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "small-tools-1231",
+        "headline": "小工具：ThreadDial 与 Sip"
+      }
+    ]
+  },
+  "claude-projects-review": {
+    "title": "Claude Projects 使用体验",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "claude-projects-review",
+        "headline": "Claude Projects 使用体验"
+      }
+    ]
+  },
+  "devin-business-model": {
+    "title": "Devin 为什么估值超过 Cursor",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "devin-business-model",
+        "headline": "Devin 为什么估值超过 Cursor"
+      }
+    ]
+  },
+  "bytedance-ascend-950": {
+    "title": "字节辟谣“昇腾 950 跑 Seedance 推理”",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "bytedance-ascend-950",
+        "headline": "字节辟谣“昇腾 950 跑 Seedance 推理”"
+      }
+    ]
+  },
+  "sea-datacenter-sale": {
+    "title": "东南亚数据中心挂牌出售？",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "sea-datacenter-sale",
+        "headline": "东南亚数据中心挂牌出售？"
+      }
+    ]
+  },
+  "starcloud-2026": {
+    "title": "Starcloud 的 2026 年",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "starcloud-2026",
+        "headline": "Starcloud 的 2026 年"
+      }
+    ]
+  },
+  "nielsen-ai-concerns-1231": {
+    "title": "AI 与就业、安全的担忧",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "nielsen-ai-concerns-1231",
+        "headline": "AI 与就业、安全的担忧"
+      }
+    ]
+  },
+  "ai-humanities-1231": {
+    "title": "用 AI 做开源历史地图、用 LLM 读地方志",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "ai-humanities-1231",
+        "headline": "用 AI 做开源历史地图、用 LLM 读地方志"
+      }
+    ]
+  },
+  "amos-wenger-quote": {
+    "title": "Simon Willison 引 Amos Wenger：手写代码的乐趣",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "amos-wenger-quote",
+        "headline": "Simon Willison 引 Amos Wenger：手写代码的乐趣"
+      }
+    ]
+  },
+  "jupyterlab-toc-xss-cve": {
+    "title": "JupyterLab 目录功能 XSS 漏洞（CVE-2026-156098）",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "jupyterlab-toc-xss-cve",
+        "headline": "JupyterLab 目录功能 XSS 漏洞（CVE-2026-156098）"
+      }
+    ]
+  },
+  "jupyter-mcp-server-1231": {
+    "title": "Jupyter MCP Server 2.3.11 与 Datalayer 的 Agent Ready 审计",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "jupyter-mcp-server-1231",
+        "headline": "Jupyter MCP Server 2.3.11 与 Datalayer 的 Agent Ready 审计"
+      }
+    ]
+  },
+  "okfn-2026-recap": {
+    "title": "开放知识基金会：2026 年网络回顾",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "okfn-2026-recap",
+        "headline": "开放知识基金会：2026 年网络回顾"
+      }
+    ]
+  },
+  "early-christian-network-graph": {
+    "title": "用图分析早期基督教人物网络",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "early-christian-network-graph",
+        "headline": "用图分析早期基督教人物网络"
+      }
+    ]
+  },
+  "hf-2027-vision": {
+    "title": "Hugging Face 展望 2027",
+    "appearances": [
+      {
+        "date": "2026-12-31",
+        "anchor": "hf-2027-vision",
+        "headline": "Hugging Face 展望 2027"
       }
     ]
   }
