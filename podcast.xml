@@ -26,6 +26,38 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>1 月 1 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2027-01-01.html</link>
+      <description>本期双人对谈：Grok 5 发布；River AI 的开放权重大模型；国产模型训练曲线被复算；人工智能法草案征求意见；后量子密码迁移；被偷密钥的 AI 攻击；Jupyter 反应式单元格；开放数据发现服务。
+
+章节：
+0:01 开场与今日三条头条
+0:44 今日快讯：模型与研究
+2:43 今日快讯：工具与行业
+5:02 重点一：Grok 5 发布与第三方评测
+6:55 重点二：四个人训出的开放权重大模型
+8:37 重点三：训练曲线被复算出随机种子
+10:51 重点四：人工智能法草案公开征求意见
+12:47 重点五：美国后量子密码迁移的后续声明
+14:17 重点六：被偷密钥喂养的 AI 攻击
+15:52 重点七：Jupyter 的反应式单元格
+17:28 重点八：Hugging Face 让智能体找开放数据
+18:49 评论一：员工捐款和 AI 立法
+20:45 评论二：自己掌握工具链，还是用厂商的
+22:17 评论三：验证闭环和人的理解
+23:52 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2027-01-01.html</description>
+      <itunes:summary>本期双人对谈：Grok 5 发布；River AI 的开放权重大模型；国产模型训练曲线被复算；人工智能法草案征求意见；后量子密码迁移；被偷密钥的 AI 攻击；Jupyter 反应式单元格；开放数据发现服务。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2027-01-01.mp3" length="11629676" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:51:15 +0800</pubDate>
+      <itunes:duration>00:24:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>12 月 31 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2026-12-31.html</link>
       <description>本期双人对谈：Google 被盗事件中的模型权重疑问；SpaceX 蒸馏 Claude 的报道；微软 AI 负责人的 2027 年预测；韩国前沿 AI 合资计划；智能体记忆与测试验证；JupyterLab 安全漏洞。
@@ -1877,7 +1909,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Fri, 01 Jan 2027 06:38:30 +0800</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 06:51:08 +0800</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:51:17 +0800</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 06:51:15 +0800</pubDate>
   </channel>
 </rss>
