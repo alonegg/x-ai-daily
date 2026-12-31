@@ -17390,7 +17390,7 @@
     ]
   },
   "minimax-m4": {
-    "title": "MiniMax M4 上 InferenceX：2.74 万亿参数 MoE，GB300 单会话约 900 tok/s",
+    "title": "MiniMax M4 权重即将上 Hugging Face",
     "appearances": [
       {
         "date": "2026-12-04",
@@ -17416,6 +17416,11 @@
         "date": "2026-12-29",
         "anchor": "minimax-m4",
         "headline": "MiniMax M4 上 InferenceX：2.74 万亿参数 MoE，GB300 单会话约 900 tok/s"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "minimax-m4",
+        "headline": "MiniMax M4 权重即将上 Hugging Face"
       }
     ]
   },
@@ -19475,7 +19480,7 @@
     ]
   },
   "lecun-views-1210": {
-    "title": "LeCun：思维链是“权宜之计”",
+    "title": "LeCun：符号世界比想象中容易，物理世界比想象中难；JEPA 的「图」视角",
     "appearances": [
       {
         "date": "2026-12-10",
@@ -19491,6 +19496,11 @@
         "date": "2026-12-31",
         "anchor": "lecun-views-1210",
         "headline": "LeCun：思维链是“权宜之计”"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "lecun-views-1210",
+        "headline": "LeCun：符号世界比想象中容易，物理世界比想象中难；JEPA 的「图」视角"
       }
     ]
   },
@@ -24050,12 +24060,17 @@
     ]
   },
   "spatial-intelligence-handbook": {
-    "title": "《空间智能》免费手册：38 位研究者梳理 AI 如何构建和使用空间表征；AI 写作与审稿偏好的错位",
+    "title": "669 页《空间智能手册》",
     "appearances": [
       {
         "date": "2026-12-27",
         "anchor": "spatial-intelligence-handbook",
         "headline": "《空间智能》免费手册：38 位研究者梳理 AI 如何构建和使用空间表征；AI 写作与审稿偏好的错位"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "spatial-intelligence-handbook",
+        "headline": "669 页《空间智能手册》"
       }
     ]
   },
@@ -24395,12 +24410,17 @@
     ]
   },
   "china-ai-law-draft": {
-    "title": "中国《人工智能法（草案）》提请全国人大常委会初次审议",
+    "title": "中国《人工智能法（草案）》公开征求意见，截至 2027 年 1 月 29 日",
     "appearances": [
       {
         "date": "2026-12-29",
         "anchor": "china-ai-law-draft",
         "headline": "中国《人工智能法（草案）》提请全国人大常委会初次审议"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "china-ai-law-draft",
+        "headline": "中国《人工智能法（草案）》公开征求意见，截至 2027 年 1 月 29 日"
       }
     ]
   },
@@ -24580,7 +24600,7 @@
     ]
   },
   "t3-code-1229": {
-    "title": "T3 Code：多数 Prompt 来自 Agent，App Store 下架风险未解",
+    "title": "T3OS、T3 Code：App Store 重新过审、移动端提速",
     "appearances": [
       {
         "date": "2026-12-29",
@@ -24596,6 +24616,11 @@
         "date": "2026-12-31",
         "anchor": "t3-code-1229",
         "headline": "T3 Code：多数 Prompt 来自 Agent，App Store 下架风险未解"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "t3-code-1229",
+        "headline": "T3OS、T3 Code：App Store 重新过审、移动端提速"
       }
     ]
   },
@@ -25095,7 +25120,7 @@
     ]
   },
   "ichor-language": {
-    "title": "Ichor v0.8.0 用 Grace 的压测脚本反测",
+    "title": "Ichor v0.12 与 Grace 跑分核查",
     "appearances": [
       {
         "date": "2026-12-30",
@@ -25106,6 +25131,11 @@
         "date": "2026-12-31",
         "anchor": "ichor-language",
         "headline": "Ichor v0.8.0 用 Grace 的压测脚本反测"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "ichor-language",
+        "headline": "Ichor v0.12 与 Grace 跑分核查"
       }
     ]
   },
@@ -25275,12 +25305,17 @@
     ]
   },
   "anthropic-open-source-feud-1231": {
-    "title": "开源阵营与 Anthropic 的口水战继续",
+    "title": "开源与「安全」之争：Togelius、Sacks、Roemmele 的说法被转发",
     "appearances": [
       {
         "date": "2026-12-31",
         "anchor": "anthropic-open-source-feud-1231",
         "headline": "开源阵营与 Anthropic 的口水战继续"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "anthropic-open-source-feud-1231",
+        "headline": "开源与「安全」之争：Togelius、Sacks、Roemmele 的说法被转发"
       }
     ]
   },
@@ -25325,12 +25360,17 @@
     ]
   },
   "heuristic-learning-1231": {
-    "title": "启发式学习：用几百字节代码解决“神经网络任务”",
+    "title": "启发式学习之争继续：Cawl Inferior、CoLA 成绩与「归纳偏置」长文",
     "appearances": [
       {
         "date": "2026-12-31",
         "anchor": "heuristic-learning-1231",
         "headline": "启发式学习：用几百字节代码解决“神经网络任务”"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "heuristic-learning-1231",
+        "headline": "启发式学习之争继续：Cawl Inferior、CoLA 成绩与「归纳偏置」长文"
       }
     ]
   },
@@ -25375,12 +25415,17 @@
     ]
   },
   "warp-agent-verification-loop": {
-    "title": "Warp：修好 Coding Agent 的验证循环",
+    "title": "验证闭环：每漏一个 bug，就升级一次验证层",
     "appearances": [
       {
         "date": "2026-12-31",
         "anchor": "warp-agent-verification-loop",
         "headline": "Warp：修好 Coding Agent 的验证循环"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "warp-agent-verification-loop",
+        "headline": "验证闭环：每漏一个 bug，就升级一次验证层"
       }
     ]
   },
@@ -25545,12 +25590,17 @@
     ]
   },
   "jupyter-mcp-server-1231": {
-    "title": "Jupyter MCP Server 2.3.11 与 Datalayer 的 Agent Ready 审计",
+    "title": "Jupyter MCP Server 2.3.14：反应式单元格",
     "appearances": [
       {
         "date": "2026-12-31",
         "anchor": "jupyter-mcp-server-1231",
         "headline": "Jupyter MCP Server 2.3.11 与 Datalayer 的 Agent Ready 审计"
+      },
+      {
+        "date": "2027-01-01",
+        "anchor": "jupyter-mcp-server-1231",
+        "headline": "Jupyter MCP Server 2.3.14：反应式单元格"
       }
     ]
   },
@@ -25581,6 +25631,326 @@
         "date": "2026-12-31",
         "anchor": "hf-2027-vision",
         "headline": "Hugging Face 展望 2027"
+      }
+    ]
+  },
+  "grok-5": {
+    "title": "Grok 5 发布：Artificial Analysis 智能指数 60 分，目前按申请开放",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "grok-5",
+        "headline": "Grok 5 发布：Artificial Analysis 智能指数 60 分，目前按申请开放"
+      }
+    ]
+  },
+  "river-1-base": {
+    "title": "River AI 发布 River-1-Base：2.66 万亿参数开放权重，4 人 60 天从零预训练",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "river-1-base",
+        "headline": "River AI 发布 River-1-Base：2.66 万亿参数开放权重，4 人 60 天从零预训练"
+      }
+    ]
+  },
+  "kimi-minimax-curves": {
+    "title": "Kimi、MiniMax 技术报告的训练曲线被质疑为插值加噪合成",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "kimi-minimax-curves",
+        "headline": "Kimi、MiniMax 技术报告的训练曲线被质疑为插值加噪合成"
+      }
+    ]
+  },
+  "latent-space-programming": {
+    "title": "CMU「潜空间编程」：让大模型写代码改视频模型的内部状态",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "latent-space-programming",
+        "headline": "CMU「潜空间编程」：让大模型写代码改视频模型的内部状态"
+      }
+    ]
+  },
+  "hf-papers-0101": {
+    "title": "论文与基准速览：音视频 Agent、医疗世界模型、机器人 VLM",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "hf-papers-0101",
+        "headline": "论文与基准速览：音视频 Agent、医疗世界模型、机器人 VLM"
+      }
+    ]
+  },
+  "open-audio-models-0101": {
+    "title": "开源音频模型：Meta stem-fission 与 inclusionAI GroovaMusic",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "open-audio-models-0101",
+        "headline": "开源音频模型：Meta stem-fission 与 inclusionAI GroovaMusic"
+      }
+    ]
+  },
+  "optimus-gen3": {
+    "title": "Tesla Optimus Gen 3 首段视频：全自主踢球、抬沙发、理货",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "optimus-gen3",
+        "headline": "Tesla Optimus Gen 3 首段视频：全自主踢球、抬沙发、理货"
+      }
+    ]
+  },
+  "codex-reset-1231": {
+    "title": "Codex 新年额度再重置：Tibo 的「道歉」与 Luna 澄清",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "codex-reset-1231",
+        "headline": "Codex 新年额度再重置：Tibo 的「道歉」与 Luna 澄清"
+      }
+    ]
+  },
+  "chatgpt-pro-rumor": {
+    "title": "未证实：ChatGPT Pro 50 档传闻",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "chatgpt-pro-rumor",
+        "headline": "未证实：ChatGPT Pro 50 档传闻"
+      }
+    ]
+  },
+  "astra-demos-0101": {
+    "title": "用 Astra 6.3 做的作品",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "astra-demos-0101",
+        "headline": "用 Astra 6.3 做的作品"
+      }
+    ]
+  },
+  "usg-pqc-followup": {
+    "title": "美国五部门后量子密码迁移后续联合声明：列出需加速迁移的算法",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "usg-pqc-followup",
+        "headline": "美国五部门后量子密码迁移后续联合声明：列出需加速迁移的算法"
+      }
+    ]
+  },
+  "anthropic-employee-donations": {
+    "title": "Kevin Bass：Anthropic 员工等向同一批民主党议员集中捐款",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "anthropic-employee-donations",
+        "headline": "Kevin Bass：Anthropic 员工等向同一批民主党议员集中捐款"
+      }
+    ]
+  },
+  "anthropic-covered-models": {
+    "title": "Anthropic 把 30 天数据留存扩展到 Claude Opus 5.6",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "anthropic-covered-models",
+        "headline": "Anthropic 把 30 天数据留存扩展到 Claude Opus 5.6"
+      }
+    ]
+  },
+  "ai-agent-key-theft": {
+    "title": "「被中国 AI 病毒入侵」：旧 CMS 漏洞到 GitHub Actions 偷密钥",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "ai-agent-key-theft",
+        "headline": "「被中国 AI 病毒入侵」：旧 CMS 漏洞到 GitHub Actions 偷密钥"
+      }
+    ]
+  },
+  "harness-ownership-0101": {
+    "title": "Harrison Chase：自己掌握 harness、traces 和 evals；治理比上下文技巧更重要",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "harness-ownership-0101",
+        "headline": "Harrison Chase：自己掌握 harness、traces 和 evals；治理比上下文技巧更重要"
+      }
+    ]
+  },
+  "alma-evolution-search": {
+    "title": "Alma v0.4.3210：把 Karpathy 式「演化搜索」做进看板",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "alma-evolution-search",
+        "headline": "Alma v0.4.3210：把 Karpathy 式「演化搜索」做进看板"
+      }
+    ]
+  },
+  "omarchy-47": {
+    "title": "DHH：给每个智能家居设备写 CLI；Omarchy 4.7 预告",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "omarchy-47",
+        "headline": "DHH：给每个智能家居设备写 CLI；Omarchy 4.7 预告"
+      }
+    ]
+  },
+  "small-tools-0101": {
+    "title": "更多 Agent 工具与实践",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "small-tools-0101",
+        "headline": "更多 Agent 工具与实践"
+      }
+    ]
+  },
+  "dev-2026-review": {
+    "title": "2026 软件开发复盘：80 篇一线征文、工程管理预测与程序员议价权",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "dev-2026-review",
+        "headline": "2026 软件开发复盘：80 篇一线征文、工程管理预测与程序员议价权"
+      }
+    ]
+  },
+  "mollick-public-ai-0101": {
+    "title": "Mollick：AI 需要国家级公共投资；前沿模型访问权是科研政策问题",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "mollick-public-ai-0101",
+        "headline": "Mollick：AI 需要国家级公共投资；前沿模型访问权是科研政策问题"
+      }
+    ]
+  },
+  "views-0101": {
+    "title": "观点速览",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "views-0101",
+        "headline": "观点速览"
+      }
+    ]
+  },
+  "ai-companion-study-0101": {
+    "title": "斯坦福 HAI：AI 伴侣与幸福感",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "ai-companion-study-0101",
+        "headline": "斯坦福 HAI：AI 伴侣与幸福感"
+      }
+    ]
+  },
+  "thursdai-2026-awards": {
+    "title": "ThursdAI 年终：别用 Opus 5.6 的提醒与年度奖",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "thursdai-2026-awards",
+        "headline": "ThursdAI 年终：别用 Opus 5.6 的提醒与年度奖"
+      }
+    ]
+  },
+  "community-0101": {
+    "title": "社区与产品动态",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "community-0101",
+        "headline": "社区与产品动态"
+      }
+    ]
+  },
+  "ai-safety-donations-2026": {
+    "title": "Nathan Calvin 公开 2026 年 AI 安全捐赠清单",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "ai-safety-donations-2026",
+        "headline": "Nathan Calvin 公开 2026 年 AI 安全捐赠清单"
+      }
+    ]
+  },
+  "jupyter-ai-groundwork": {
+    "title": "Michał Krassowski：用 jupyter-ai 监督多个 Agent",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "jupyter-ai-groundwork",
+        "headline": "Michał Krassowski：用 jupyter-ai 监督多个 Agent"
+      }
+    ]
+  },
+  "r-jupyter-0101": {
+    "title": "R 与 Jupyter：重写 R 内核、jupyter.progress 0.1.0",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "r-jupyter-0101",
+        "headline": "R 与 Jupyter：重写 R 内核、jupyter.progress 0.1.0"
+      }
+    ]
+  },
+  "hf-banyan-ard": {
+    "title": "Hugging Face：ARD 1.0、开放知识格式 OKF 与开放数据发现服务 Banyan",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "hf-banyan-ard",
+        "headline": "Hugging Face：ARD 1.0、开放知识格式 OKF 与开放数据发现服务 Banyan"
+      }
+    ]
+  },
+  "epa-archive-delay": {
+    "title": "美国 EPA 推迟关闭 30 年网页档案",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "epa-archive-delay",
+        "headline": "美国 EPA 推迟关闭 30 年网页档案"
+      }
+    ]
+  },
+  "research-integrity-0101": {
+    "title": "科研诚信与学术会议",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "research-integrity-0101",
+        "headline": "科研诚信与学术会议"
+      }
+    ]
+  },
+  "holdgraf-human-understanding": {
+    "title": "Holdgraf 转发 Geoffrey Litt：人的理解会成为瓶颈",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "holdgraf-human-understanding",
+        "headline": "Holdgraf 转发 Geoffrey Litt：人的理解会成为瓶颈"
+      }
+    ]
+  },
+  "open-knowledge-0101": {
+    "title": "阅读增强、维基科学竞赛、开源资助与 OPDS",
+    "appearances": [
+      {
+        "date": "2027-01-01",
+        "anchor": "open-knowledge-0101",
+        "headline": "阅读增强、维基科学竞赛、开源资助与 OPDS"
       }
     ]
   }
