@@ -26,6 +26,31 @@
     </itunes:owner>
     <podcast:guid>fddffbf2-8be5-52be-8321-36f868f2b94e</podcast:guid>
     <item>
+      <title>1 月 2 日 AI 播报</title>
+      <link>https://daily.chunlin.ch/digests/2027-01-02.html</link>
+      <description>本期双人对谈：Anthropic 为两起隐私事件道歉；OpenAI 数学仓库一次更新五十五篇论文；Grok 5 的三档推理像三个模型；Arcee 用道歉体发布开放权重；Jupyter 的智能体适配器。
+
+章节：
+0:01 开场与今日三条头条
+0:42 今日快讯：模型与工具
+2:18 今日快讯：行业与社区
+3:27 深挖：Anthropic 的两起隐私事件
+6:27 深挖：OpenAI 数学仓库的五十五篇论文
+8:41 深挖：Grok 5 用起来怎么样
+10:17 讨论：道歉、开放权重，和文献越来越难筛
+12:54 收尾
+
+当天摘要与原帖链接：https://daily.chunlin.ch/digests/2027-01-02.html</description>
+      <itunes:summary>本期双人对谈：Anthropic 为两起隐私事件道歉；OpenAI 数学仓库一次更新五十五篇论文；Grok 5 的三档推理像三个模型；Arcee 用道歉体发布开放权重；Jupyter 的智能体适配器。</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=fddffbf2-8be5-52be-8321-36f868f2b94e/audio.chunlin.ch/ep/2027-01-02.mp3" length="6355244" type="audio/mpeg" />
+      <guid isPermaLink="false">https://daily.chunlin.ch/podcast/2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:48:06 +0800</pubDate>
+      <itunes:duration>00:13:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
+    </item>
+    <item>
       <title>1 月 1 日 AI 播报</title>
       <link>https://daily.chunlin.ch/digests/2027-01-01.html</link>
       <description>本期双人对谈：Grok 5 发布；River AI 的开放权重大模型；国产模型训练曲线被复算；人工智能法草案征求意见；后量子密码迁移；被偷密钥的 AI 攻击；Jupyter 反应式单元格；开放数据发现服务。
@@ -1909,7 +1934,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://daily.chunlin.ch/assets/podcast-cover.jpg" />
     </item>
-    <lastBuildDate>Fri, 01 Jan 2027 06:51:17 +0800</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 06:51:15 +0800</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:48:08 +0800</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 06:48:06 +0800</pubDate>
   </channel>
 </rss>
