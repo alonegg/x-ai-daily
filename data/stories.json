@@ -24600,7 +24600,7 @@
     ]
   },
   "t3-code-1229": {
-    "title": "T3OS、T3 Code：App Store 重新过审、移动端提速",
+    "title": "T3 Code 移动端提速，以及 t3os",
     "appearances": [
       {
         "date": "2026-12-29",
@@ -24621,6 +24621,11 @@
         "date": "2027-01-01",
         "anchor": "t3-code-1229",
         "headline": "T3OS、T3 Code：App Store 重新过审、移动端提速"
+      },
+      {
+        "date": "2027-01-02",
+        "anchor": "t3-code-1229",
+        "headline": "T3 Code 移动端提速，以及 t3os"
       }
     ]
   },
@@ -25635,22 +25640,32 @@
     ]
   },
   "grok-5": {
-    "title": "Grok 5 发布：Artificial Analysis 智能指数 60 分，目前按申请开放",
+    "title": "Grok 5 后续：三档推理、使用反馈与训练说明",
     "appearances": [
       {
         "date": "2027-01-01",
         "anchor": "grok-5",
         "headline": "Grok 5 发布：Artificial Analysis 智能指数 60 分，目前按申请开放"
+      },
+      {
+        "date": "2027-01-02",
+        "anchor": "grok-5",
+        "headline": "Grok 5 后续：三档推理、使用反馈与训练说明"
       }
     ]
   },
   "river-1-base": {
-    "title": "River AI 发布 River-1-Base：2.66 万亿参数开放权重，4 人 60 天从零预训练",
+    "title": "River-1-Base 后续：第三方观感和训练成本",
     "appearances": [
       {
         "date": "2027-01-01",
         "anchor": "river-1-base",
         "headline": "River AI 发布 River-1-Base：2.66 万亿参数开放权重，4 人 60 天从零预训练"
+      },
+      {
+        "date": "2027-01-02",
+        "anchor": "river-1-base",
+        "headline": "River-1-Base 后续：第三方观感和训练成本"
       }
     ]
   },
@@ -25665,12 +25680,17 @@
     ]
   },
   "latent-space-programming": {
-    "title": "CMU「潜空间编程」：让大模型写代码改视频模型的内部状态",
+    "title": "潜空间编程的一次自行验证",
     "appearances": [
       {
         "date": "2027-01-01",
         "anchor": "latent-space-programming",
         "headline": "CMU「潜空间编程」：让大模型写代码改视频模型的内部状态"
+      },
+      {
+        "date": "2027-01-02",
+        "anchor": "latent-space-programming",
+        "headline": "潜空间编程的一次自行验证"
       }
     ]
   },
@@ -25695,12 +25715,17 @@
     ]
   },
   "optimus-gen3": {
-    "title": "Tesla Optimus Gen 3 首段视频：全自主踢球、抬沙发、理货",
+    "title": "Optimus 演示之后：真实性说法与架构追问",
     "appearances": [
       {
         "date": "2027-01-01",
         "anchor": "optimus-gen3",
         "headline": "Tesla Optimus Gen 3 首段视频：全自主踢球、抬沙发、理货"
+      },
+      {
+        "date": "2027-01-02",
+        "anchor": "optimus-gen3",
+        "headline": "Optimus 演示之后：真实性说法与架构追问"
       }
     ]
   },
@@ -25775,12 +25800,17 @@
     ]
   },
   "harness-ownership-0101": {
-    "title": "Harrison Chase：自己掌握 harness、traces 和 evals；治理比上下文技巧更重要",
+    "title": "Harrison Chase：traces 和 evals 更应该自己掌握",
     "appearances": [
       {
         "date": "2027-01-01",
         "anchor": "harness-ownership-0101",
         "headline": "Harrison Chase：自己掌握 harness、traces 和 evals；治理比上下文技巧更重要"
+      },
+      {
+        "date": "2027-01-02",
+        "anchor": "harness-ownership-0101",
+        "headline": "Harrison Chase：traces 和 evals 更应该自己掌握"
       }
     ]
   },
@@ -25885,12 +25915,17 @@
     ]
   },
   "jupyter-ai-groundwork": {
-    "title": "Michał Krassowski：用 jupyter-ai 监督多个 Agent",
+    "title": "Whybook：在笔记本里监督多个 AI Agent",
     "appearances": [
       {
         "date": "2027-01-01",
         "anchor": "jupyter-ai-groundwork",
         "headline": "Michał Krassowski：用 jupyter-ai 监督多个 Agent"
+      },
+      {
+        "date": "2027-01-02",
+        "anchor": "jupyter-ai-groundwork",
+        "headline": "Whybook：在笔记本里监督多个 AI Agent"
       }
     ]
   },
@@ -25951,6 +25986,296 @@
         "date": "2027-01-01",
         "anchor": "open-knowledge-0101",
         "headline": "阅读增强、维基科学竞赛、开源资助与 OPDS"
+      }
+    ]
+  },
+  "openai-math-1231": {
+    "title": "OpenAI 数学仓库 12 月 31 日新增 55 篇论文",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "openai-math-1231",
+        "headline": "OpenAI 数学仓库 12 月 31 日新增 55 篇论文"
+      }
+    ]
+  },
+  "arcee-neo": {
+    "title": "Arcee 发布 Neo-Flash-Base 与 Neo-Lite-Base",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "arcee-neo",
+        "headline": "Arcee 发布 Neo-Flash-Base 与 Neo-Lite-Base"
+      }
+    ]
+  },
+  "trellis-3": {
+    "title": "微软开源 TRELLIS.3：可局部精修的 3D 生成",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "trellis-3",
+        "headline": "微软开源 TRELLIS.3：可局部精修的 3D 生成"
+      }
+    ]
+  },
+  "hf-papers-0102": {
+    "title": "论文与基准：网页复刻、实时电脑操作、机器人与视频生成",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "hf-papers-0102",
+        "headline": "论文与基准：网页复刻、实时电脑操作、机器人与视频生成"
+      }
+    ]
+  },
+  "ai-writing-novel": {
+    "title": "AI 能不能写出获奖长篇小说",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "ai-writing-novel",
+        "headline": "AI 能不能写出获奖长篇小说"
+      }
+    ]
+  },
+  "raschka-state-llms-2026": {
+    "title": "Sebastian Raschka《The State of LLMs 2026》",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "raschka-state-llms-2026",
+        "headline": "Sebastian Raschka《The State of LLMs 2026》"
+      }
+    ]
+  },
+  "music-jepa": {
+    "title": "Music-JEPA：从动作学习声音的世界模型",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "music-jepa",
+        "headline": "Music-JEPA：从动作学习声音的世界模型"
+      }
+    ]
+  },
+  "benchmark-audit": {
+    "title": "大 Bench 理论的经验审计",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "benchmark-audit",
+        "headline": "大 Bench 理论的经验审计"
+      }
+    ]
+  },
+  "anthropic-privacy-apology": {
+    "title": "Anthropic 工程负责人为两起隐私事件道歉",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "anthropic-privacy-apology",
+        "headline": "Anthropic 工程负责人为两起隐私事件道歉"
+      }
+    ]
+  },
+  "fizzy-billing-leak": {
+    "title": "37signals 复盘 Fizzy 计费密钥泄露",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "fizzy-billing-leak",
+        "headline": "37signals 复盘 Fizzy 计费密钥泄露"
+      }
+    ]
+  },
+  "legora-growth": {
+    "title": "Legora：不到 18 个月从 100 万美元 ARR 到 1 亿美元，12 月到 3 亿美元",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "legora-growth",
+        "headline": "Legora：不到 18 个月从 100 万美元 ARR 到 1 亿美元，12 月到 3 亿美元"
+      }
+    ]
+  },
+  "lecun-meta-exit": {
+    "title": "LeCun 澄清离开 Meta 的原因，并回顾 Mistral 的来源",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "lecun-meta-exit",
+        "headline": "LeCun 澄清离开 Meta 的原因，并回顾 Mistral 的来源"
+      }
+    ]
+  },
+  "gemini-glasses": {
+    "title": "Google 与三星的 Gemini 智能眼镜",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "gemini-glasses",
+        "headline": "Google 与三星的 Gemini 智能眼镜"
+      }
+    ]
+  },
+  "warp-open-factory": {
+    "title": "Warp 开源 Open Factory Spec：用代码定义多 Agent 研发流水线",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "warp-open-factory",
+        "headline": "Warp 开源 Open Factory Spec：用代码定义多 Agent 研发流水线"
+      }
+    ]
+  },
+  "piccolo-rtc": {
+    "title": "Stream 开源 PiccoloRTC：用 Rust 和 QUIC 替代语音 Agent 里的 WebRTC",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "piccolo-rtc",
+        "headline": "Stream 开源 PiccoloRTC：用 Rust 和 QUIC 替代语音 Agent 里的 WebRTC"
+      }
+    ]
+  },
+  "agents-dont-hallucinate": {
+    "title": "Armin Ronacher：编码 Agent 并不「幻觉」，模型的猜测可以用来逆向",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "agents-dont-hallucinate",
+        "headline": "Armin Ronacher：编码 Agent 并不「幻觉」，模型的猜测可以用来逆向"
+      }
+    ]
+  },
+  "uber-infra-singularity": {
+    "title": "Uber CTO：软件奇点需要基础设施革命",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "uber-infra-singularity",
+        "headline": "Uber CTO：软件奇点需要基础设施革命"
+      }
+    ]
+  },
+  "levie-enterprise-ai-2027": {
+    "title": "Box CEO Aaron Levie 谈 2027 年企业 AI",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "levie-enterprise-ai-2027",
+        "headline": "Box CEO Aaron Levie 谈 2027 年企业 AI"
+      }
+    ]
+  },
+  "small-tools-0102": {
+    "title": "其他工具与课程",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "small-tools-0102",
+        "headline": "其他工具与课程"
+      }
+    ]
+  },
+  "unkernel": {
+    "title": "Simon Willison 介绍 unkernel",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "unkernel",
+        "headline": "Simon Willison 介绍 unkernel"
+      }
+    ]
+  },
+  "shengpai-ai-traffic": {
+    "title": "声湃：AI Agent 导流增长最快",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "shengpai-ai-traffic",
+        "headline": "声湃：AI Agent 导流增长最快"
+      }
+    ]
+  },
+  "jupyter-acp-adapters": {
+    "title": "Jupyter 的 ACP 适配器改用 pip 安装",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "jupyter-acp-adapters",
+        "headline": "Jupyter 的 ACP 适配器改用 pip 安装"
+      }
+    ]
+  },
+  "jupyterlab-r-errors-020": {
+    "title": "jupyterlab-r-errors 0.2.0：先显示错误消息，回溯按需展开",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "jupyterlab-r-errors-020",
+        "headline": "jupyterlab-r-errors 0.2.0：先显示错误消息，回溯按需展开"
+      }
+    ]
+  },
+  "jupyter-misc-0102": {
+    "title": "其他 Jupyter 相关发布",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "jupyter-misc-0102",
+        "headline": "其他 Jupyter 相关发布"
+      }
+    ]
+  },
+  "holdgraf-science-snr": {
+    "title": "Holdgraf：科研文献的信噪比问题由来已久",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "holdgraf-science-snr",
+        "headline": "Holdgraf：科研文献的信噪比问题由来已久"
+      }
+    ]
+  },
+  "mollick-academic-ai": {
+    "title": "Mollick：对想理解世界的学者，可能是启蒙运动以来最好的时候",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "mollick-academic-ai",
+        "headline": "Mollick：对想理解世界的学者，可能是启蒙运动以来最好的时候"
+      }
+    ]
+  },
+  "nielsen-ai-math-trading": {
+    "title": "Nielsen：2026 年的 AI 数学进展可能预示交易上的优势",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "nielsen-ai-math-trading",
+        "headline": "Nielsen：2026 年的 AI 数学进展可能预示交易上的优势"
+      }
+    ]
+  },
+  "open-knowledge-0102": {
+    "title": "阅读时向模型提问会打断心流；WikiScience 竞赛获奖者",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "open-knowledge-0102",
+        "headline": "阅读时向模型提问会打断心流；WikiScience 竞赛获奖者"
+      }
+    ]
+  },
+  "alignment-soothing-word": {
+    "title": "Nielsen：「对齐」是一个让人安心、但含义不清的词",
+    "appearances": [
+      {
+        "date": "2027-01-02",
+        "anchor": "alignment-soothing-word",
+        "headline": "Nielsen：「对齐」是一个让人安心、但含义不清的词"
       }
     ]
   }
